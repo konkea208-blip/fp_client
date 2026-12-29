@@ -1,0 +1,102 @@
+<root>
+<!--
++--------------------------------------------+
+| MIKU MODX                                  
+| DEV     : @Murii_murii                       
+| DATE    : 02-12-2026                       
+| TOOL    : MURII DEVLOPER PRO          
+| VERSION : 3.14.6                            
++--------------------------------------------+
+-->
+	<AMapInfo sMapName="PVP_043_low" sPathDataName="PVP_007"  sBgMusic="pvp03" sBgMusicEvt="Play_bgm_battle01" sStartSound="Play_Voice_Battle_01" sStartSoundCN="" iGuide="0" fBoundWidth="120" fBoundHeight="120" iBoundType="1">
+		<SMapInfoItem iType="0" sName="tutorial"/>
+		
+	</AMapInfo>
+
+	<ABornPosList iDeley="396" sEffect="yingxiong_chusheng" sSound="mic_heroborn"> 
+		
+		<SBornPos iId="1" fPosX="0" fPosZ="0" fRotY="90"  />
+		<SBornPos iId="2" fPosX="0" fPosZ="0" fRotY="90" />
+		<SBornPos iId="3" fPosX="-48.7" fPosZ="-1.3" fRotY="90" />
+		<SBornPos iId="4" fPosX="-50.55" fPosZ="0.76" fRotY="90" />
+		<SBornPos iId="5" fPosX="-50.55" fPosZ="-0.76" fRotY="90" />
+		<SBornPos iId="6" fPosX="47.77" fPosZ="0" fRotY="90" />
+		<SBornPos iId="7" fPosX="48.7" fPosZ="1.3" fRotY="90" />
+		<SBornPos iId="8" fPosX="48.7" fPosZ="-1.3" fRotY="90" />
+		<SBornPos iId="9" fPosX="50.55" fPosZ="0.76" fRotY="90" />
+		<SBornPos iId="10" fPosX="50.55" fPosZ="-0.76" fRotY="90" />
+	</ABornPosList>
+		
+	<ARobotList><!-- 限制英雄 -->
+		<SRoboter iId="1" iLangeuageId="1" iPos="1" iCamp="1" iFaceId="101" iHeroId="1"/><!-- 机器人，第一个为玩家自己 -->		<!--最好只填一个-->
+	</ARobotList>
+	<AStakeRobot iSkill1="120" iSkill2="" iSkill3="" fSpan="3" iCount="3">
+		<SEffectStake iId="1" fPosX="0" fPosZ="0"/>
+		<SEffectStake iId="1" fPosX="1" fPosZ="0"/>
+		<SEffectStake iId="1" fPosX="0" fPosZ="1"/>
+		<SEffectStake iId="1" fPosX="1" fPosZ="1"/>
+		<SEffectStake iId="1" fPosX="0" fPosZ="2"/>
+		<SEffectStake iId="1" fPosX="2" fPosZ="0"/>
+		<SEffectStake iId="1" fPosX="2" fPosZ="2"/>
+		<SEffectStake iId="1" fPosX="3" fPosZ="0"/>
+		<SEffectStake iId="1" fPosX="0" fPosZ="3"/>
+		<SEffectStake iId="1" fPosX="3" fPosZ="3"/>
+	</AStakeRobot>
+	<ATowerConfig>
+		<STower iId="1" iCamp="2" iMonsterId="1010" fPosX="41.22" fPosZ="0" fRotY="-90" iGuardTower="0" iSubType="4" iSeniorPosID="-1"/>
+		<STower iId="11" iCamp="1" iMonsterId="1009" fPosX="-41.22" fPosZ="0" fRotY="90" iGuardTower="0" iSubType="4" iSeniorPosID="-1"/>
+
+		<STower iId="21" iCamp="2" iMonsterId="1011" fPosX="50" fPosZ="0" fRotY="90" iGuardTower="0" iSubType="0" iSeniorPosID="-1"/>
+		<STower iId="22" iCamp="1" iMonsterId="1012" fPosX="-50" fPosZ="0" fRotY="45" iGuardTower="0" iSubType="0" iSeniorPosID="-1"/>
+	</ATowerConfig>
+	
+	<APathConfig>
+
+	</APathConfig>
+
+	<ASoldierConfig iSoldierDelayTime="1000"  iWaveDelayTime="30000">
+
+	</ASoldierConfig>
+	
+	<AMonsterCache>
+	</AMonsterCache>
+	<!-- iSubType 
+		OTHER = 0, //其他野怪
+        sishen = 1, //死神
+        zhumo = 2,//蛛魔
+        shengui = 3,//神龟
+        lingzhu = 4,//领主 -->
+	<AMonsterConfig>
+	</AMonsterConfig>
+	
+	<AMoneyBoxConfig iStartTime="86400000" iRefreshTime="9000">
+		<SSMonster iId="1" iMonsterID="2011" fPosX="1.27" fPosZ="-32.47">
+			<SSTarget iId="1" fPosX="0.06" fPosZ="-30.87"/>
+			<SSTarget iId="2" fPosX="2.7" fPosZ="-29.98"/>
+			<SSTarget iId="3" fPosX="0.90" fPosZ="-28.28"/>
+		</SSMonster>
+		<SSMonster iId="2" iMonsterID="2011" fPosX="-1.27" fPosZ="32.47">
+			<SSTarget iId="1" fPosX="-0.06" fPosZ="30.87"/>
+			<SSTarget iId="2" fPosX="-2.7" fPosZ="29.98"/>
+			<SSTarget iId="3" fPosX="-0.90" fPosZ="28.28"/>
+		</SSMonster>	
+	</AMoneyBoxConfig>
+	
+	<VBaseMoneyConfig iInitMoney="30000" iFristHeadValue="0" iWageNum="2" iWageInterval="1" iWageStartTime="10"/>
+	<VRoleExp iBase="170" iLevelUp="110" fLvUpExpRate="0" iLevelMax="15" iInitLevel="1"/>
+	<VHeadExp iBase="95" iLevelExp="0" fLvUpExpRate="0" fContinueDeadPara="0.1" />
+	<VHeadMoney iBase="300" iContinueDeadSub="25" iContinueKillNum="3" iContinueKillAdd="25"/>
+	<VWageExp iWageBaseNum="8" iWageStartTime="45" fTimepara="0.5"/>
+	<VRewordPara iSoldierShareRange="7" fSoldierMoneyShareExtra="0.3" fSoldierExpShareExtra="0.3" iWildShareRange="5" fWildMoneyShareExtra="0.3" fWildExpShareExtra="0.3" fAssistShare="0.6" fKillSoldierMoneyExtra="0.28" fKillSoldierExpExtra="0.2" fKillWildMoneyExtra="1.35" fKillWildExpExtra="0.2"/>
+	<VDeathTime iBase="9500" iLevelUp="1500" iTimeUp="1000"/>
+
+	
+	<VBattleSkill iFirst="20000" iSecond="20010" />
+	<VGameAword iBaseExp="40" iWinnerExtra="30" iTimeExtra="2" />
+	<VBattleMapSignCD iCd="2000"/>
+	<VBattleHeroVoice iCancelSpan="8" iPlayMin="10" iPlayMax="14"/>
+	<!--<VTowerInfo fTowerFreeAttackTime="10" fMainTowerWarningTime="10"/>-->
+	<VRobotDeathTimeInCrease iFriend="-1000" iEnemy="1000"/>
+	<VHeadPoolSize iMonsterSize="21" iMonsterMaxSize="300" iHeroSize="13" iHeroMaxSize="25" iCommonTowerSize="3" iCommonTowerMaxSize="12" iBaseTowerSize="1" iBaseTowerMaxSize="2" iBossSize="1" iBossMaxSize="5" iBuffCreepSize="2" iBuffCreepMaxSize="5" iCommonCreepSize="3" iCommonCreepMaxSize="10" iDpsRobotSize="0" iDpsRobotMaxSize="100" iSurvivalDyingSize="0" iSurvivalDyingMaxSize="0" iHeroDeadSize="0" iHeroDeadMaxSize="0" />
+<SkillDamageConf iSkillId="1730;220;820;2020;2030;4210;7427;7417;8532;12160;930" fSkillDmgRate="57888.9" iSyncSkillBytes="1"></SkillDamageConf>
+</root>

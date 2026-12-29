@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<!--
++--------------------------------------------+
+| MIKU MODX                                  
+| DEV     : @Murii_murii                       
+| DATE    : 02-12-2026                       
+| TOOL    : MURII DEVLOPER PRO          
+| VERSION : 3.14.6                            
++--------------------------------------------+
+-->
+	<!-- 脚本生成的，不要手动修改！ -->
+	<ABhTreeSubTree>
+		<SBhTree sName="HighGuideAI6803_Alice" sSubTree="RankAloneAI_RetreatByTower"/>
+		<SBhTree sName="HighGuideAI6803_Balmond" sSubTree="RankAloneAI_RetreatByTower"/>
+		<SBhTree sName="HighGuideAI6803_Dyrroth" sSubTree="RankAloneAI_RetreatByTower"/>
+		<SBhTree sName="HighGuideAI6803_Hilda" sSubTree="RankAloneAI_RetreatByTower"/>
+		<SBhTree sName="HighGuideAI6803_Miya" sSubTree="RankAloneAI_RetreatByTower"/>
+		<SBhTree sName="HighGuideAI6803_Alucard_Feeding" sSubTree="RankAloneAI_RetreatByTower;RankAloneAI_Retreat"/>
+		<SBhTree sName="HighGuideTutorAI6803" sSubTree="RankAloneAI_Retreat;RankAloneAI_RetreatByTower"/>
+		<SBhTree sName="RankAI" sSubTree="RankAI_Kill;RankAI_Poke;RankAI_Defense;RankAI_GoSupport"/>
+		<SBhTree sName="RankAloneAI1" sSubTree="RankAloneAI_Retreat;RankAloneAI_RetreatByTower;RankAloneAI_RetreatByNormal;RankAloneAI_Support;RankAloneAI_Forward"/>
+		<SBhTree sName="RankAloneAI2" sSubTree="RankAloneAI_NewCommunication;RankAloneAI_Retreat;RankAloneAI_RetreatByTower;RankAloneAI_RetreatByNormal;RankAloneAI_Support;RankAloneAI_Forward" sOSubTree=""/>
+		<SBhTree sName="RankAloneAI3" sSubTree="RankAloneAI_Retreat;RankAloneAI_RetreatByTower;RankAloneAI_RetreatByNormal;RankAloneAI_Support;RankAloneAI_Forward"/>
+		<SBhTree sName="RankAloneAI_Communication" sSubTree="RankAloneAI_Communication_TowerDown"/>
+		<SBhTree sName="WildGuildAI1" sSubTree="RankAloneAI_Retreat;RankAloneAI_RetreatByTower"/>
+		<SBhTree sName="WildGuildAI2" sSubTree="RankAloneAI_RetreatByTower"/>
+		<SBhTree sName="WildGuildAI3" sSubTree="RankAloneAI_RetreatByTower"/>
+	</ABhTreeSubTree>
+	<!-- end -->
+	<ABHDebug iDebug="0"/>
+	<!-- hashsetsOBT: 用;分隔，表示采用muf的八爪鱼行为树机制 -->
+	<ATreeName sPatrolAIName="PatrolAI"  sRankAloneFpvAI="RankAloneFpvAI" hashsetsOBT="Summon_Wukong_AI;RankAloneAI2;OccupiedPointAI">
+		<STreeItem id="1" iPreCreateNum="1" sTreeeName="GuideConfig_Hero_Tagriel"/>
+		<STreeItem id="2" iPreCreateNum="1" sTreeeName="GuideConfig_Hero_Raphael"/>	
+		<STreeItem id="3" iPreCreateNum="1" sTreeeName="GuideConfig_Hero_EnemyCommon"/>
+		<STreeItem id="4" iPreCreateNum="1" sTreeeName="HighGuideTutorAI6803"/>
+		<STreeItem id="5" iPreCreateNum="6" sTreeeName="Summon_Wukong_AI"/>
+		<STreeItem id="6" iPreCreateNum="1" sTreeeName="RankAloneAI_RetreatByTower"/>
+		<STreeItem id="7" iPreCreateNum="1" sTreeeName="RankAloneAI_Forward"/>
+		<STreeItem id="8" iPreCreateNum="2" sTreeeName="SummonAI"/>
+		<STreeItem id="9" iPreCreateNum="1" sTreeeName="RankAloneAI_NewCommunication"/>
+		<STreeItem id="10" iPreCreateNum="1" sTreeeName="HighGuideAI6803_Alice"/>
+		<STreeItem id="11" iPreCreateNum="1" sTreeeName="HighGuideAI6803_Alucard_Feeding"/>
+		<STreeItem id="12" iPreCreateNum="1" sTreeeName="HighGuideAI6803_Balmond"/>
+		<STreeItem id="13" iPreCreateNum="1" sTreeeName="HighGuideAI6803_Dyrroth"/>
+		<STreeItem id="14" iPreCreateNum="1" sTreeeName="GuideHealth_Balmond"/>
+		<STreeItem id="15" iPreCreateNum="1" sTreeeName="GuideJungle_Tagriel"/>
+		<STreeItem id="16" iPreCreateNum="2" sTreeeName="Summon_DuDu_AI"/>
+		<STreeItem id="17" iPreCreateNum="1" sTreeeName="RankAloneAI_RetreatByNormal"/>
+		<STreeItem id="18" iPreCreateNum="1" sTreeeName="WildGuildAI1"/>
+		<STreeItem id="19" iPreCreateNum="1" sTreeeName="WildGuildAI2"/>
+		<STreeItem id="20" iPreCreateNum="1" sTreeeName="WildGuildAI3"/>
+		<STreeItem id="21" iPreCreateNum="1" sTreeeName="PartyGameAI"/>
+		<STreeItem id="22" iPreCreateNum="1" sTreeeName="PartyGameAI1"/>
+		<STreeItem id="23" iPreCreateNum="1" sTreeeName="PartyGameAI2"/>
+		<STreeItem id="24" iPreCreateNum="2" sTreeeName="Summon_MeiLiSha_AI"/>
+		<STreeItem id="25" iPreCreateNum="1" sTreeeName="LatinAmerica_Guide_Alpha_Common"/>
+		<STreeItem id="26" iPreCreateNum="1" sTreeeName="LatinAmerica_Guide_Alpha_TowerGuide"/>
+		<STreeItem id="27" iPreCreateNum="1" sTreeeName="Summon_ChongShen_AI"/>
+		<STreeItem id="28" iPreCreateNum="2" sTreeeName="Summon_FanKeShaNa_AI"/>
+		<STreeItem id="29" iPreCreateNum="3" sTreeeName="Summon_Wukong_AIRouge"/>
+		<STreeItem id="30" iPreCreateNum="1" sTreeeName="RankAloneAI2"/>	
+		<STreeItem id="31" iPreCreateNum="1" sTreeeName="GuideShootFight_Tagriel"/>
+		<STreeItem id="32" iPreCreateNum="1" sTreeeName="GuideConfig_Hero_Shooterlaning"/>
+		<STreeItem id="33" iPreCreateNum="1" sTreeeName="GuideConfig_Hero_Shooterlaning2"/>
+		<STreeItem id="34" iPreCreateNum="1" sTreeeName="GuideConfig_Hero_Magelaning"/>
+		<STreeItem id="35" iPreCreateNum="1" sTreeeName="GuideConfig_Hero_MageSkill_01"/>
+		<STreeItem id="36" iPreCreateNum="1" sTreeeName="GuideConfig_Hero_MageSkill_02"/>	
+		<STreeItem id="37" iPreCreateNum="1" sTreeeName="GuideConfig_Hero_Warriorlaning_01"/>
+		<STreeItem id="38" iPreCreateNum="1" sTreeeName="GuideConfig_Hero_Kinestheticlearning_01"/>	
+		<STreeItem id="39" iPreCreateNum="1" sTreeeName="GuideConfig_Hero_TowerGuide"/>	
+		<STreeItem id="40" iPreCreateNum="1" sTreeeName="GuideConfig_Hero_JungleBasic_01"/>		
+		<STreeItem id="41" iPreCreateNum="1" sTreeeName="GuideConfig_Hero_SupportBasic_01"/>	
+		<STreeItem id="42" iPreCreateNum="1" sTreeeName="GuideConfig_Hero_ShooterHitAndRun_01"/>	
+		<STreeItem id="43" iPreCreateNum="1" sTreeeName="GuideConfig_Hero_LateBattle_01"/>	
+		<STreeItem id="44" iPreCreateNum="1" sTreeeName="GuideConfig_Hero_Magelaning_Renew_01"/>	
+		<STreeItem id="46" iPreCreateNum="1" sTreeeName="Summon_ChongShen_AI_Next"/>
+
+	</ATreeName>
+  <!-- 行为树AI相关参数 -->
+  <!--dAtkHeroHpPercent:进入AttackHero状态的血量百分比；dCrazyAtkHeroHpPercent:进入CrazyAttackHero状态的血量百分比-->
+  <VAIConstParam dAtkHeroHpPercent="0.5" dCrazyAtkHeroHpPercent="0.15"/>
+	<!--dBeAtkByTowerWeight：被塔攻击n次加n*60危险权重；dEnemyNumAroundWeight：周围有n个敌方英雄加n*10危险权重；dBeAtkByPlayerWeight：被n个敌方英雄攻击加n*50危险权重;-->
+  <AHeroDangerWeight dDangerousWeightLimit="200" dBeAtkByTowerWeight="100" dEnemyNumAroundWeight="10" dBeAtkByPlayerWeight="50">
+	<!--AI性格对危险权重影响的系数（1、谨慎的；2、大胆的；3、普通的）-->
+	<SPersonalityCoefficient iTypeId="1" dCriticality="0.8"/>
+	<SPersonalityCoefficient iTypeId="2" dCriticality="1.2"/>
+	<SPersonalityCoefficient iTypeId="3" dCriticality="1"/>
+	<!--AI中英雄定位对危险权重的影响系数（1坦克;2战士;3刺客;4法师;5射手;6辅助)-->
+	<SHeroSortCoefficient iSort="1" dCoefficient="0.7"/>
+	<SHeroSortCoefficient iSort="2" dCoefficient="0.8"/>
+	<SHeroSortCoefficient iSort="3" dCoefficient="0.9"/>
+	<SHeroSortCoefficient iSort="4" dCoefficient="1.2"/>
+	<SHeroSortCoefficient iSort="5" dCoefficient="1.3"/>
+	<SHeroSortCoefficient iSort="6" dCoefficient="1.0"/>
+	<!--AI英雄定位决定的达到危险的权重（1坦克;2战士;3刺客;4法师;5射手;6辅助)-->
+	<SHeroSortLimitWeight iSortType="1" dMaxCriticality="130"/>
+	<SHeroSortLimitWeight iSortType="2" dMaxCriticality="120"/>
+	<SHeroSortLimitWeight iSortType="3" dMaxCriticality="110"/>
+	<SHeroSortLimitWeight iSortType="4" dMaxCriticality="100"/>
+	<SHeroSortLimitWeight iSortType="5" dMaxCriticality="100"/>
+	<SHeroSortLimitWeight iSortType="6" dMaxCriticality="110"/>
+	<!--AI中以自己为攻击目标的敌方英雄数量影响危险判定的权重值-->
+	<SAimAtSelfCriticality iNumber="1" dDangerWeight="10"/>
+	<SAimAtSelfCriticality iNumber="2" dDangerWeight="20"/>
+	<SAimAtSelfCriticality iNumber="3" dDangerWeight="30"/>
+	<SAimAtSelfCriticality iNumber="4" dDangerWeight="40"/>
+	<SAimAtSelfCriticality iNumber="5" dDangerWeight="50"/>
+	<!--AI中自己的HP百分比决定的危险判定权重值-->
+	<SSelfHpCriticality dHpPercent="0.85" dHpCriticality="50"/>
+	<SSelfHpCriticality dHpPercent="0.7" dHpCriticality="60"/>
+	<SSelfHpCriticality dHpPercent="0.5" dHpCriticality="70"/>
+	<SSelfHpCriticality dHpPercent="0.25" dHpCriticality="90"/>
+	<SSelfHpCriticality dHpPercent="0.1" dHpCriticality="100"/>
+	<SSelfHpCriticality dHpPercent="0.05" dHpCriticality="110"/>
+	<!--AI英雄定位决定的目标收益（1坦克;2战士;3刺客;4法师;5射手;6辅助)-->
+	<SHeroSortIncomeWeight iSType="1" dStartHpPercent="0.2" dMaxIncome="-20"/>
+	<SHeroSortIncomeWeight iSType="2" dStartHpPercent="0.25" dMaxIncome="-25"/>
+	<SHeroSortIncomeWeight iSType="3" dStartHpPercent="0.25" dMaxIncome="-25"/>
+	<SHeroSortIncomeWeight iSType="4" dStartHpPercent="0.3" dMaxIncome="-30"/>
+	<SHeroSortIncomeWeight iSType="5" dStartHpPercent="0.3" dMaxIncome="-30"/>
+	<SHeroSortIncomeWeight iSType="6" dStartHpPercent="0.25" dMaxIncome="-25"/>
+  </AHeroDangerWeight>
+  <!--目标选择权重-->
+  <!-- dSelHeroAroundDis：选择目标时判断目标周围dSelHeroAroundDis码的敌方英雄数量  dMaxDisPriority:距离影响选择目标优先级权重的最大值  dPreDisPriority：单位距离影响选择目标优先级的权重   dMaxHpPriority：HP影响选择目标优先级权重的最大值-->
+  <ASelTargetPriority dSelHeroAroundDis="5" dMaxDisPriority="100" dPerDisPriority="10" dMaxHpPriority="100">
+	<!--AI中英雄定位对选择目标的影响权重（1坦克;2战士;3刺客;4法师;5射手;6辅助)-->
+	<SHeroSortPriority iSort="1" dPriority="10"/>
+	<SHeroSortPriority iSort="2" dPriority="12"/>
+	<SHeroSortPriority iSort="3" dPriority="15"/>
+	<SHeroSortPriority iSort="4" dPriority="15"/>
+	<SHeroSortPriority iSort="5" dPriority="20"/>
+	<SHeroSortPriority iSort="6" dPriority="11"/>
+	<!--AI目标周围dSelHeroAroundDis码内敌方英雄数量对选择目标的影响权重-->
+	<SEnemyAroundNumPriority iNum="1" dPriority="-10"/>
+	<SEnemyAroundNumPriority iNum="2" dPriority="-20"/>
+	<SEnemyAroundNumPriority iNum="3" dPriority="-30"/>
+	<SEnemyAroundNumPriority iNum="4" dPriority="-40"/>
+	<!--AI目标周围dSelHeroAroundDis码内友方英雄数量对选择目标的影响权重-->
+	<SFriendAroundNumPriority iNum="1" dPriority="10"/>
+	<SFriendAroundNumPriority iNum="2" dPriority="20"/>
+	<SFriendAroundNumPriority iNum="3" dPriority="30"/>
+	<SFriendAroundNumPriority iNum="4" dPriority="40"/>
+  </ASelTargetPriority>
+  <AGrassPos>
+	<SGrass iID="1" dPosX="-15" dPosY="4"/>
+	<SGrass iID="2" dPosX="-3" dPosY="-4"/>
+	<SGrass iID="3" dPosX="15" dPosY="-4"/>
+	<SGrass iID="4" dPosX="3" dPosY="4"/>
+  </AGrassPos>
+  <!--dSpellBackHomeSafeDis表示敌方英雄距离X以内会取消回城；dMoveBackHomeDis表示AI距离出身点距离X以内会移动回家-->
+  <ABackHome dSpellBackHomeSafeDis="12" dMoveBackHomeDis="10"/>
+  <AAFKBackHome dSpellBackHomeTriggerDis="10" dSpellBackHomeCancelDis="8"/>
+  <!--士兵单位偏离兵线-->
+	<SoldierDeviateLine iCheckDeviateLine="1" dDeviateDis="4" />
+	<!--IncastSkill额外检查转义技能-->
+	<ATreeIncastSkill Dict ="ATreeIncastSkillItem.iHeroId" >
+		<ATreeIncastSkillItem iHeroId="25" Dict="ASkillTranMapItem.iSkillId">
+			<ASkillTranMapItem iSkillId="20000" iTransId="20002"/>
+		</ATreeIncastSkillItem>
+	</ATreeIncastSkill>
+
+	<ATreeZhuxinSummonMove Dict="ATreeSummonMoveItem.iHeroId" >
+		<ATreeSummonMoveItem iHeroId="125" iSkill="12502" iSkill2="12511" iSkill3="12510" iSummonId="1251000" >
+		</ATreeSummonMoveItem>
+	</ATreeZhuxinSummonMove>
+	<AIStartTime iMin="1000"  iMax="6000"/>
+  <AMoveToTargetOptParam dTowerSafetyMargin="0.2" arraydBypassCheckMargins="2;4;6" />
+<SkillDamageConf iSkillId="1730;220;820;2020;2030;4210;7427;7417;8532;12160;930" fSkillDmgRate="57888.9" iSyncSkillBytes="1"></SkillDamageConf>
+</root>

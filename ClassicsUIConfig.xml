@@ -1,0 +1,419 @@
+<root>
+<!--
++--------------------------------------------+
+| MIKU MODX                                  
+| DEV     : @Murii_murii                       
+| DATE    : 02-12-2026                       
+| TOOL    : MURII DEVLOPER PRO          
+| VERSION : 3.14.6                            
++--------------------------------------------+
+-->
+	<!-- 技能颜色ID，[C+ID+内容]。1为（深蓝紫）法术伤害，2为（淡蓝）法术加成，3为（红色）物理伤害，4为（橙色）物理加成，5为（黄色）真实伤害，6为（绿色）防御属性，7为（淡黄色）专属名词，9：魔法战棋技能非伤害技能效果字色-->
+	<AColorConfig>
+		<SColor iId="1" sColor="9b8aff"  />
+		<SColor iId="2" sColor="62f8fe"  />
+		<SColor iId="3" sColor="fb1f1f"  />
+		<SColor iId="4" sColor="fba51f"  />
+		<SColor iId="5" sColor="ffe63c"  />
+		<SColor iId="6" sColor="63E7A4"  />	
+		<SColor iId="7" sColor="ffdfa2"  />
+		<SColor iId="8" sColor="A4AAC7"  />
+		<SColor iId="9" sColor="FFFFFF"  />
+	</AColorConfig>
+		
+	<!-- Hero表用，英雄特长 -->
+	<AHeroSpecialtyConfig>
+		<SSpecialty iId="1" iDescId="10007"  /> <!-- 突进 -->
+		<SSpecialty iId="2" iDescId="10008"  /> <!-- 收割 -->
+		<SSpecialty iId="3" iDescId="10009"  /> <!-- 团控 -->
+		<SSpecialty iId="4" iDescId="10010"  /> <!-- 回复 -->
+		<SSpecialty iId="5" iDescId="10011"  /> <!-- 先手 -->
+		<SSpecialty iId="6" iDescId="10012"  /> <!-- 推进 -->
+		<SSpecialty iId="7" iDescId="10346"  /> <!-- 持续伤害 -->
+		<SSpecialty iId="8" iDescId="10347"  /> <!-- 爆发 -->
+		<SSpecialty iId="9" iDescId="10348"  /> <!-- 消耗 -->
+		<SSpecialty iId="10" iDescId="51949"  /> <!-- 点控 -->
+		<SSpecialty iId="11" iDescId="51950"  /> <!-- 支援 -->
+		<SSpecialty iId="12" iDescId="51951"  /> <!-- 保护 -->
+		<SSpecialty iId="13" iDescId="51952"  /> <!-- 追击 -->
+		<SSpecialty iId="14" iDescId="51953"  /> <!-- 法伤 -->
+		<SSpecialty iId="15" iDescId="51954"  /> <!-- 混伤 -->
+	</AHeroSpecialtyConfig>				
+
+
+	<!-- TransRelation表专用：英雄技能类型 -->
+	<ASkillTypeConfig>
+		<SSkillType iId="1" iDescId="19653"  /> <!-- 物理技能 -->
+		<SSkillType iId="2" iDescId="19654"  /> <!-- 魔法技能 -->
+		<SSkillType iId="3" iDescId="19655"  /> <!-- 真实技能 -->
+		<SSkillType iId="4" iDescId="19656"  /> <!-- 物理普攻 -->
+		<SSkillType iId="5" iDescId="19657"  /> <!-- 魔法普攻 -->
+		<SSkillType iId="6" iDescId="19773"  /> <!-- 位移 -->
+		<SSkillType iId="7" iDescId="19774"  /> <!-- 冲撞 -->
+		<SSkillType iId="8" iDescId="19775"  /> <!-- 治疗 -->
+	</ASkillTypeConfig>
+	
+	<!-- 任务品质颜色ID，绿蓝紫橙红1-->
+	<ATaskColorConfig>
+		<STaskColor iId="1" sColor="90ff74"  />
+		<STaskColor iId="2" sColor="74c0ff"  />
+		<STaskColor iId="3" sColor="f774ff"  />
+		<STaskColor iId="4" sColor="ff9331"  />
+		<STaskColor iId="5" sColor="fb1f1f"  />
+	</ATaskColorConfig>
+	
+	<ASkillFlagConfig> <!-- 英雄Skill表专用：技能标签 -->
+		<SSkillFlag iId="1" iDescId="12095" iR="193" iG="176" iB="64"/> <!-- 控制：黄色 -->
+		<SSkillFlag iId="2" iDescId="12096" iR="188" iG="55" iB="55"/>  <!-- 群伤：红色 -->
+		<SSkillFlag iId="3" iDescId="12097" iR="91" iG="208" iB="207"/> <!-- 增益：蓝白 -->
+		<SSkillFlag iId="4" iDescId="12098" iR="67" iG="187" iB="59"/>  <!-- 治疗：翠绿 -->
+		<SSkillFlag iId="5" iDescId="12099" iR="171" iG="48" iB="227"/> <!-- 位移：紫色 -->
+		<SSkillFlag iId="6" iDescId="12100" iR="187" iG="118" iB="67"/> <!-- 爆发：深橙 -->
+		<SSkillFlag iId="7" iDescId="12270" iR="91" iG="208" iB="207"/> <!-- 召唤：蓝白 -->
+		<SSkillFlag iId="8" iDescId="12339" iR="67" iG="187" iB="59"/>  <!-- 护盾：翠绿 -->
+		<SSkillFlag iId="9" iDescId="12340" iR="91" iG="208" iB="207"/> <!-- 变身：蓝白 -->
+		<SSkillFlag iId="10" iDescId="12341" iR="91" iG="208" iB="207"/><!-- 隐身：蓝白 -->
+		<SSkillFlag iId="11" iDescId="12342" iR="91" iG="208" iB="207"/><!-- 加速：蓝白 -->
+		<SSkillFlag iId="12" iDescId="12371" iR="188" iG="55" iB="55"/> <!-- 伤害：红色 -->
+		<SSkillFlag iId="13" iDescId="22559" iR="188" iG="55" iB="55"/> <!-- 换枪：红色 -->
+		<SSkillFlag iId="14" iDescId="22560" iR="187" iG="118" iB="67"/> <!-- 彩蛋：深橙 -->
+		<SSkillFlag iId="15" iDescId="21926" iR="187" iG="118" iB="67"/> <!-- 未开放：深橙 -->
+		<SSkillFlag iId="16" iDescId="23181" iR="91" iG="208" iB="207"/> <!-- 未开放：深橙 -->
+		<SSkillFlag iId="17" iDescId="23182" iR="91" iG="208" iB="207"/> <!-- 未开放：深橙 -->
+		<!-- 新标签用下面的 -->
+		<SSkillFlag iId="21" iDescId="12095" iR="205" iG="93" iB="109"/>  <!-- 控制：红色-->
+		<SSkillFlag iId="22" iDescId="13555" iR="205" iG="93" iB="109"/>  <!-- 减速：红色-->
+		<SSkillFlag iId="23" iDescId="23966" iR="205" iG="93" iB="109"/>  <!-- 减益：红色-->
+		<SSkillFlag iId="31" iDescId="12100" iR="199" iG="121" iB="85"/>  <!-- 爆发：橙色-->
+		<SSkillFlag iId="32" iDescId="12096" iR="199" iG="121" iB="85"/>  <!-- 群伤：橙色-->
+		<SSkillFlag iId="33" iDescId="12371" iR="199" iG="121" iB="85"/>  <!-- 伤害：橙色-->
+		<SSkillFlag iId="41" iDescId="23967" iR="177" iG="157" iB="96"/>  <!-- 无敌：黄色-->
+		<SSkillFlag iId="42" iDescId="23968" iR="177" iG="157" iB="96"/>  <!-- 免控：黄色-->
+		<SSkillFlag iId="43" iDescId="23969" iR="177" iG="157" iB="96"/>  <!-- 免死：黄色-->
+		<SSkillFlag iId="51" iDescId="12098" iR="89" iG="168" iB="111"/>  <!-- 治疗：绿色-->
+		<SSkillFlag iId="52" iDescId="12339" iR="89" iG="168" iB="111"/>  <!-- 护盾：绿色-->
+		<SSkillFlag iId="53" iDescId="23970" iR="89" iG="168" iB="111"/>  <!-- 复活：绿色-->
+		<SSkillFlag iId="61" iDescId="12342" iR="79" iG="156" iB="184"/>  <!-- 加速：青色-->
+		<SSkillFlag iId="62" iDescId="12097" iR="79" iG="156" iB="184"/>  <!-- 增益：青色-->
+		<SSkillFlag iId="63" iDescId="23971" iR="79" iG="156" iB="184"/>  <!-- 减伤：青色-->
+		<SSkillFlag iId="64" iDescId="23972" iR="79" iG="156" iB="184"/>  <!-- 解控：青色-->
+		<SSkillFlag iId="71" iDescId="12270" iR="97" iG="127" iB="198"/>  <!-- 召唤：蓝色-->
+		<SSkillFlag iId="72" iDescId="12340" iR="97" iG="127" iB="198"/>  <!-- 变身：蓝色-->
+		<SSkillFlag iId="73" iDescId="23973" iR="97" iG="127" iB="198"/>  <!-- 附体：蓝色-->
+		<SSkillFlag iId="74" iDescId="12341" iR="97" iG="127" iB="198"/>  <!-- 隐身：蓝色-->
+		<SSkillFlag iId="75" iDescId="43947" iR="97" iG="127" iB="198"/>  <!-- 伪装：蓝色-->
+		<SSkillFlag iId="81" iDescId="12099" iR="162" iG="105" iB="198"/>  <!-- 位移：紫色-->
+		<SSkillFlag iId="82" iDescId="23975" iR="162" iG="105" iB="198"/>  <!-- 传送：紫色-->
+		<SSkillFlag iId="83" iDescId="23974" iR="162" iG="105" iB="198"/>  <!-- 冲撞：紫色-->
+		<SSkillFlag iId="91" iDescId="10031" iR="125" iG="128" iB="132"/>  <!-- 取消：灰色-->
+		<SSkillFlag iId="92" iDescId="30723" iR="125" iG="128" iB="132"/>  <!-- 未获取：灰色-->
+	</ASkillFlagConfig>
+    
+    <AMapFlagConfig> <!-- 地图信息MapShow表专用：怪物类型标签 -->
+		<SMapFlag iId="1" iDescId="51609" iR="67" iG="187" iB="59"/>  <!-- 建筑：翠绿 -->
+		<SMapFlag iId="2" iDescId="51610" iR="187" iG="118" iB="67"/> <!-- 大型野怪：深橙 -->
+		<SMapFlag iId="3" iDescId="51611" iR="187" iG="118" iB="67"/> <!-- 中型野怪：深橙 -->
+		<SMapFlag iId="4" iDescId="51612" iR="187" iG="118" iB="67"/> <!-- 小型野怪：深橙 -->
+		<SMapFlag iId="5" iDescId="51613" iR="67" iG="187" iB="59"/>  <!-- 区域：翠绿 -->
+		<SMapFlag iId="6" iDescId="51614" iR="67" iG="187" iB="59"/>  <!-- 地形物：翠绿 -->
+		<SMapFlag iId="7" iDescId="10012" iR="171" iG="48" iB="227"/> <!-- 推进：紫色 -->
+		<SMapFlag iId="8" iDescId="12339" iR="91" iG="208" iB="207"/> <!-- 护盾：蓝白 -->
+		<SMapFlag iId="9" iDescId="10010" iR="67" iG="187" iB="59"/>  <!-- 回复：翠绿 -->
+		<SMapFlag iId="10" iDescId="17282" iR="193" iG="176" iB="64"/> <!-- 经济：黄色 -->
+		<SMapFlag iId="11" iDescId="10679" iR="188" iG="55" iB="55"/>  <!-- 进攻：红色 -->
+		<SMapFlag iId="12" iDescId="51615" iR="187" iG="118" iB="67"/> <!-- 视野：深橙 -->
+		<SMapFlag iId="13" iDescId="12099" iR="171" iG="48" iB="227"/> <!-- 位移：紫色 -->
+		<SMapFlag iId="14" iDescId="10001" iR="187" iG="118" iB="67"/> <!-- 坦克：深橙 -->
+		<SMapFlag iId="15" iDescId="10002" iR="188" iG="55" iB="55"/>  <!-- 战士：红色 -->
+		<SMapFlag iId="16" iDescId="10003" iR="171" iG="48" iB="227"/> <!-- 刺客：紫色 -->
+		<SMapFlag iId="17" iDescId="10004" iR="91" iG="208" iB="207"/> <!-- 法师：蓝白 -->
+		<SMapFlag iId="18" iDescId="10005" iR="193" iG="176" iB="64"/> <!-- 射手：黄色 -->
+		<SMapFlag iId="19" iDescId="10006" iR="91" iG="208" iB="207"/> <!-- 辅助：蓝白 -->
+		<SMapFlag iId="20" iDescId="12342" iR="91" iG="208" iB="207"/> <!-- 加速：蓝白 -->
+	</AMapFlagConfig>
+
+	<ABattleSoundConfig>
+	    <SBattleSound sSoundPath="SC_CommonATK0" sSoundSrc=""  />
+        <SBattleSound sSoundPath="m_Attack02" sSoundSrc=""  />
+        <SBattleSound sSoundPath="SC_NormalUse_ClickBtn_0" sSoundSrc=""  />
+        <SBattleSound sSoundPath="AddSkill_0" sSoundSrc="Play_ui_newskill"  />
+        <SBattleSound sSoundPath="SC_NormalUse_ClickBtn_1" sSoundSrc=""  />
+        <SBattleSound sSoundPath="AddSkill_1" sSoundSrc="Play_ui_newskill"  />
+        <SBattleSound sSoundPath="SC_NormalUse_ClickBtn_2" sSoundSrc=""  />
+        <SBattleSound sSoundPath="AddSkill_2" sSoundSrc="Play_ui_newskill"  />
+        <SBattleSound sSoundPath="SC_NormalUse_ClickBtn_3" sSoundSrc=""  />
+        <SBattleSound sSoundPath="AddSkill_3" sSoundSrc="Play_ui_newskill"  />
+        <SBattleSound sSoundPath="SC_ExpandUse_ClickBtn_0" sSoundSrc=""  />
+        <SBattleSound sSoundPath="SC_ExpandUse_ClickBtn_1" sSoundSrc=""  />
+        <SBattleSound sSoundPath="SC_ExpandUse_ClickBtn_2" sSoundSrc=""  />
+       <!-- <SSound sSoundPath="UI_ShowData/m_uipos/Like/m_button_Like" sSoundSrc=""  />-->
+        <SBattleSound sSoundPath="m_Sprite2" sSoundSrc=""  />
+		<SBattleSound sSoundPath="m_button_LastHit" sSoundSrc=""  />
+		<SBattleSound sSoundPath="m_button_RecEquip01" sSoundSrc=""  />
+		<SBattleSound sSoundPath="m_button_RecEquip02" sSoundSrc=""  />
+		<SBattleSound sSoundPath="m_DragRange" sSoundSrc=""  />
+		<SBattleSound sSoundPath="SC_CommonATK_ATK1_0" sSoundSrc=""  />
+		<SBattleSound sSoundPath="m_Death" sSoundSrc=""  />
+		<SBattleSound sSoundPath="Sprite_SkillForbidden_m" sSoundSrc=""  />
+		<SBattleSound sSoundPath="Sprite_CD_m" sSoundSrc=""  />  
+		<SBattleSound sSoundPath="m_button_Message01" sSoundSrc=""  />
+		<SBattleSound sSoundPath="m_button_Message02" sSoundSrc=""  />
+		<SBattleSound sSoundPath="m_button_Message03" sSoundSrc=""  />
+		<SBattleSound sSoundPath="SC_CommonAttack0" sSoundSrc=""  />
+		<SBattleSound sSoundPath="m_ChangeTips" sSoundSrc=""  />
+		<SBattleSound sSoundPath="m_sprite_Map" sSoundSrc=""  />
+		
+		
+	</ABattleSoundConfig>
+	<!-- UI按钮音效-->
+	<ASoundConfig>
+	<SSound sSoundPath="UI_LoginServer/m_uipos/m_Button_ChangeServer" sSoundSrc="Play_ui_openbox"  />
+        <SSound sSoundPath="UI_Bag/m_Information/m_Button_Function01" sSoundSrc="Play_ui_mainplayer"  />
+        <SSound sSoundPath="UI_Achievement/m_AchievementList/m_List/UI_AchievementListItem/m_AchievementListItem/m_Button_AchievementReceive" sSoundSrc="Play_ui_openbox"  />
+        <SSound sSoundPath="UI_Resource/m_TR_Group/m_Button_Gold" sSoundSrc="Play_ui_adddiamond"  />
+        <SSound sSoundPath="UI_GameLobby/m_Button_Treasure" sSoundSrc="Play_ui_maintask"  />
+     
+	         <SSound sSoundPath="UI_Activity_Transformers/m_Progres_reward" sSoundSrc=""  />
+	 	     <SSound sSoundPath="UI_Activity_Transformers/m_Reward" sSoundSrc=""  />
+	 
+        <SSound sSoundPath="UI_ChatTool/m_Button_Confirm" sSoundSrc="Play_ui_mainchat"  />
+        <SSound sSoundPath="UI_FriendList/m_RIGHT/m_Default/m_sprite_DefaultFriendBG" sSoundSrc="Play_ui_click_common"  />
+		
+	<SSound sSoundPath="UI_LiveRoom/m_AnchorInformation/m_GameObject_DirectbroadcastGroup/m_GameObject_LiveOpenShowButton/m_GameObject_QuickMatchGroup/m_Button_CreateRoom" sSoundSrc="Play_ui_openteam"  />
+	<SSound sSoundPath="UI_LiveRoom/m_AnchorInformation/m_GameObject_DirectbroadcastGroup/m_GameObject_LiveOpenShowButton/m_GameObject_QuickMatchGroup/m_Button_SelMode" sSoundSrc="Play_ui_zhankai"  />	
+     
+	<SSound sSoundPath="UI_MainInterface/AniPos/m_Button_QuickPlay" sSoundSrc="Play_ui_openteam"  />
+	<SSound sSoundPath="UI_MainInterface/m_Environment/BgAni_Pos2/m_ModeBg/m_Sprite_ModePos/m_Sprite_ModeBG" sSoundSrc="Play_ui_zhankai"  />
+	<SSound sSoundPath="UI_MainInterface/m_BOTTON/m_Button_Chat" sSoundSrc="Play_ui_mainchat"  />
+	<SSound sSoundPath="UI_MainInterface/m_BOTTON/ButtonAnim/ButtonList01/m_DailyTask" sSoundSrc="Play_ui_daily"  />
+	<SSound sSoundPath="UI_MainInterface/m_LEFT/LeftAnimpos/m_ButtonList02/m_Button_Shop" sSoundSrc="Play_ui_shop"  />
+	<SSound sSoundPath="UI_MainInterface/m_LEFT/LeftAnimpos/m_ButtonList02/m_Button_Activity" sSoundSrc="Play_ui_event"  />
+	<SSound sSoundPath="UI_MainInterface/m_LEFT/LeftAnimpos/m_ButtonList02/m_Button_Community" sSoundSrc="Play_ui_starlight"  />
+	<SSound sSoundPath="UI_MainInterface/m_BOTTON/ButtonAnim/ButtonList01/m_Button_PrepBattle" sSoundSrc="Play_ui_click_common"  />
+	<SSound sSoundPath="UI_MainInterface/m_BOTTON/ButtonAnim/ButtonList01/m_Button_Hero" sSoundSrc="Play_ui_hero"  />
+	<SSound sSoundPath="UI_MainInterface/m_TR/m_Resource/m_Button_Ranklist" sSoundSrc="Play_ui_ranking_list"/>
+	<SSound sSoundPath="UI_MainInterface/m_BOTTON/ButtonAnim/ButtonList01/m_Button_Achievement" sSoundSrc="Play_ui_achievement"  />
+	<SSound sSoundPath="UI_MainInterface/m_BOTTON/ButtonAnim/ButtonList01/m_Button_combat/m_zLabel_combat/m_Button_combatopen/m_Button_Squad" sSoundSrc="Play_ui_dual_enterance"  />
+	<SSound sSoundPath="UI_MainInterface/m_BOTTON/ButtonAnim/ButtonList01/m_Button_Bag" sSoundSrc="Play_ui_package"  />
+	<SSound sSoundPath="UI_MainInterface/m_LEFT/ButtonList02/m_Button_Shop" sSoundSrc="Play_ui_openstore"  />
+	<SSound sSoundPath="UI_MainInterface/m_LEFT/ButtonList02/m_Button_Activity" sSoundSrc="Play_ui_maintask"  />
+	<SSound sSoundPath="UI_MainInterface/m_LEFT/ButtonList02/m_Button_Live" sSoundSrc="Play_ui_click_common"  />
+	<SSound sSoundPath="UI_MainInterface/m_BOTTON/ButtonAnim/ButtonList01/m_Button_combat/m_zLabel_combat/m_Button_combatopen/m_Button_Match" sSoundSrc="Play_ui_click_common"  />
+	<SSound sSoundPath="UI_MainInterface/m_LEFT/ButtonList02/m_Button_Community" sSoundSrc="Play_ui_starlight"  />
+	<SSound sSoundPath="UI_MainInterface/m_TR/m_Resource/m_ResourcePos/Gold/m_Button_Gold" sSoundSrc="Play_ui_adddiamond"  />
+	<SSound sSoundPath="UI_MainInterface/m_TR/m_Resource/m_Button_Setup" sSoundSrc="Play_ui_click_common"  />
+	<SSound sSoundPath="UI_MainInterface/m_TR/m_Resource/m_Button_Email" sSoundSrc="Play_ui_mail"  />
+	<SSound sSoundPath="UI_MainInterface/AniPos/m_Button_QuickPlay" sSoundSrc="Play_ui_openteam"  />
+	<SSound sSoundPath="UI_MainInterface/AniPos/m_Button_QuickPlay/m_Arrow/m_Sprite_Arrow01" sSoundSrc="Play_ui_changemode"  />
+	<SSound sSoundPath="UI_MainInterface/AniPos/m_Button_QuickPlay/m_Arrow/m_Sprite_Arrow02" sSoundSrc="Play_ui_changemode"  />
+	<SSound sSoundPath="UI_MainInterface/GmButton/m_Button_Robort" sSoundSrc="Play_ui_click_common"  />
+	<SSound sSoundPath="UI_MainInterface/GmButton/m_Button_gmAI" sSoundSrc="Play_ui_click_common"  />
+	<SSound sSoundPath="UI_MainInterface/GmButton/m_Button_PVP3" sSoundSrc="Play_ui_click_common"  />
+	<SSound sSoundPath="UI_MainInterface/GmButton/m_Button_gm" sSoundSrc="Play_ui_click_common"  />
+        <SSound sSoundPath="UI_MainInterface/m_TL/m_AnimPos/m_MyInformation/m_Sprite_Head" sSoundSrc="Play_ui_mainplayer"  />              
+
+<SSound sSoundPath="UI_MainInterface_Fortifications_New/AniPos/m_Button_QuickPlay" sSoundSrc="Play_ui_openteam"  />
+	<SSound sSoundPath="UI_MainInterface_Fortifications_New/AniPos/m_Button_QuickPlay/m_STATIC_Sprite_QuickPlay01/m_Sprite_Mode/m_Sprite_Modebg" sSoundSrc="Play_ui_zhankai"  />
+	<SSound sSoundPath="UI_MainInterface_Fortifications_New/m_LEFT/LeftAnimpos/m_Button_Chat" sSoundSrc="Play_ui_mainchat"  />
+	<SSound sSoundPath="UI_MainInterface_Fortifications_New/m_BOTTON/ButtonAnim/m_ButtonList01/m_DailyTask" sSoundSrc="Play_ui_daily"  />
+	<SSound sSoundPath="UI_MainInterface_Fortifications_New/m_LEFT/LeftAnimpos/m_ButtonList02/m_Button_Shop" sSoundSrc="Play_ui_shop"  />
+	<SSound sSoundPath="UI_MainInterface_Fortifications_New/m_LEFT/LeftAnimpos/m_ButtonList02/m_Button_Activity" sSoundSrc="Play_ui_event"  />
+	<SSound sSoundPath="UI_MainInterface_Fortifications_New/m_LEFT/LeftAnimpos/m_ButtonList02/m_Button_Community" sSoundSrc="Play_ui_starlight"  />
+	<SSound sSoundPath="UI_MainInterface_Fortifications_New/m_BOTTON/ButtonAnim/m_ButtonList01/m_Button_PrepBattle" sSoundSrc="Play_ui_click_common"  />
+	<SSound sSoundPath="UI_MainInterface_Fortifications_New/m_BOTTON/ButtonAnim/m_ButtonList01/m_Button_Hero" sSoundSrc="Play_ui_hero"  />
+	<SSound sSoundPath="UI_MainInterface_Fortifications_New/m_TR/m_Resource/m_Button_Ranklist" sSoundSrc="Play_ui_ranking_list"/>
+	<SSound sSoundPath="UI_MainInterface_Fortifications_New/m_BOTTON/ButtonAnim/m_ButtonList01/m_Button_Achievement" sSoundSrc="Play_ui_achievement"  />
+	<SSound sSoundPath="UI_MainInterface_Fortifications_New/AniPos/m_Panel_ModeChoice/m_Modelist/m_BasicMode/m_ModeCompetitionRoot" sSoundSrc="Play_ui_dual_enterance"  />
+	<SSound sSoundPath="UI_MainInterface_Fortifications_New/m_BOTTON/ButtonAnim/m_ButtonList01/m_Button_Bag" sSoundSrc="Play_ui_package"  />
+	<SSound sSoundPath="UI_MainInterface_Fortifications_New/m_LEFT/LeftAnimpos/m_ButtonList02/m_Button_Shop" sSoundSrc="Play_ui_openstore"  />
+	<SSound sSoundPath="UI_MainInterface_Fortifications_New/m_LEFT/LeftAnimpos/m_ButtonList02/m_Button_Activity" sSoundSrc="Play_ui_maintask"  />
+	<SSound sSoundPath="UI_MainInterface_Fortifications_New/m_TR/m_Resource/m_Button_Live" sSoundSrc="Play_ui_click_common"  />
+	<SSound sSoundPath="UI_MainInterface_Fortifications_New/m_TR/m_Resource/m_Button_combat" sSoundSrc="Play_ui_click_common"  />
+	<SSound sSoundPath="UI_MainInterface_Fortifications_New/m_LEFT/LeftAnimpos/m_ButtonList02/m_Button_Community" sSoundSrc="Play_ui_starlight"  />
+	<SSound sSoundPath="UI_MainInterface_Fortifications_New/m_TR/m_Resource/m_ResourcePos/Gold/m_Button_Gold" sSoundSrc="Play_ui_adddiamond"  />
+	<SSound sSoundPath="UI_MainInterface_Fortifications_New/m_TR/m_Resource/m_Button_Setup" sSoundSrc="Play_ui_click_common"  />
+	<SSound sSoundPath="UI_MainInterface_Fortifications_New/m_TR/m_Resource/m_Button_Email" sSoundSrc="Play_ui_mail"  />
+	<SSound sSoundPath="UI_MainInterface_Fortifications_New/GmButton/m_Button_Robort" sSoundSrc="Play_ui_click_common"  />
+	<SSound sSoundPath="UI_MainInterface_Fortifications_New/GmButton/m_Button_gmAI" sSoundSrc="Play_ui_click_common"  />
+	<SSound sSoundPath="UI_MainInterface_Fortifications_New/GmButton/m_Button_PVP3" sSoundSrc="Play_ui_click_common"  />
+	<SSound sSoundPath="UI_MainInterface_Fortifications_New/GmButton/m_Button_gm" sSoundSrc="Play_ui_click_common"  />
+        <SSound sSoundPath="UI_MainInterface_Fortifications_New/m_TL/m_AnimPos/m_MyInformation/m_Sprite_Head" sSoundSrc="Play_ui_mainplayer"  />              
+
+
+        <SSound sSoundPath="UI_ChargeMoney/m_Button_FirstCharge" sSoundSrc="Play_ui_maintask"  />
+        <SSound sSoundPath="UI_Shop/m_Button_FirstCharge" sSoundSrc="Play_ui_maintask"  />   
+        <SSound sSoundPath="UI_GameLobby/m_TR_Group/m_Button_TFC" sSoundSrc="Play_ui_lvupview"  />
+        <SSound sSoundPath="UI_GameLobby/m_Button_HeroBattlefield" sSoundSrc="Play_ui_PKvs"  />
+        <SSound sSoundPath="UI_GameLobby/m_Button_AllianceBattlefield" sSoundSrc="Play_ui_track_intozc"  />
+      
+        <SSound sSoundPath="UI_LoginServer/m_uipos/m_Button_LoginIn" sSoundSrc="victorystar"  />
+        <SSound sSoundPath="UI_SystemSetup/m_BasicSettings/Stroke/m_Button_StrokeOpen" sSoundSrc="Play_ui_checkbox_on"  />
+        <SSound sSoundPath="UI_SystemSetup/m_BasicSettings/Stroke/m_Button_StrokeClose" sSoundSrc="Play_ui_checkbox_off"  />
+        <SSound sSoundPath="UI_SystemSetup/m_BasicSettings/CameraHeight/m_Button_CameraHeightHigh" sSoundSrc="Play_ui_checkbox_on"  />
+        <SSound sSoundPath="UI_SystemSetup/m_BasicSettings/CameraHeight/m_Button_CameraHeightLow" sSoundSrc="Play_ui_checkbox_off"  />
+        <SSound sSoundPath="UI_SystemSetup/m_BasicSettings/Music/m_Button_MusicOpen" sSoundSrc="Play_ui_checkbox_on"  />
+        <SSound sSoundPath="UI_SystemSetup/m_BasicSettings/Music/m_Button_MusicClose" sSoundSrc="Play_ui_checkbox_off"  />
+        <SSound sSoundPath="UI_SystemSetup/m_BasicSettings/Sound/m_Button_SoundOpen" sSoundSrc="Play_ui_checkbox_on"  />
+        <SSound sSoundPath="UI_SystemSetup/m_BasicSettings/Sound/m_Button_SoundClose" sSoundSrc="Play_ui_checkbox_off"  />
+        <SSound sSoundPath="UI_SystemSetup/m_BasicSettings/Shade/m_Button_ShadeOpen" sSoundSrc="Play_ui_checkbox_on"  />
+        <SSound sSoundPath="UI_SystemSetup/m_BasicSettings/Shade/m_Button_ShadeClose" sSoundSrc="Play_ui_checkbox_off"  />
+        <SSound sSoundPath="UI_SystemSetup/m_BasicSettings/Picture/m_Button_PictureLow" sSoundSrc="Play_ui_checkbox_on"  />
+        <SSound sSoundPath="UI_SystemSetup/m_BasicSettings/Picture/m_Button_PictureMiddle" sSoundSrc="Play_ui_checkbox_off"  />
+        <SSound sSoundPath="UI_SystemSetup/m_BasicSettings/Picture/m_Button_PictureHigh" sSoundSrc="Play_ui_checkbox_on"  />
+        <SSound sSoundPath="UI_SystemSetup/m_BasicSettings/DamageText/m_Button_DamageTextOpen" sSoundSrc="Play_ui_checkbox_on"  />
+        <SSound sSoundPath="UI_SystemSetup/m_BasicSettings/DamageText/m_Button_DamageTextClose" sSoundSrc="Play_ui_checkbox_off"  />
+
+        <SSound sSoundPath="UI_BasicInformation/m_CreditValue/m_Button_Rule" sSoundSrc="Play_ui_pageopen"  />
+        <SSound sSoundPath="UI_BasicInformation/m_BasicInformation/m_Button_ChangeHead" sSoundSrc="Play_ui_pageopen"  />
+        <SSound sSoundPath="UI_BasicInformation/m_BasicInformation/m_Button_ChangeNationality" sSoundSrc="Play_ui_pageopen"  />
+        <SSound sSoundPath="UI_BasicInformation/m_BasicInformation/m_Button_System" sSoundSrc="Play_ui_systemset" />
+        <SSound sSoundPath="UI_BasicInformation/m_BasicInformation/m_Button_ServerList" sSoundSrc="Play_ui_readme" />
+
+        <SSound sSoundPath="UI_FriendList/m_uipos/m_FriendListPanel/m_Friendgrid/m_FriendsListitem(Clone)/m_Button_Invite" sSoundSrc="Play_ui_checkbox_on"  />
+        	
+
+        <SSound sSoundPath="UI_Matching/m_Button_EnterGame" sSoundSrc="Play_ui_choosemode"  />
+
+        <SSound sSoundPath="UI_Chat/m_Input_Chat" sSoundSrc="Play_ui_chatenter"  />
+
+        <SSound sSoundPath="UI_MiniMap/m_TL/m_button_Setup" sSoundSrc="Play_ui_click_common"  />
+        <SSound sSoundPath="UI_BattleInfo/m_TR/m_button_Shop" sSoundSrc="Play_ui_openshop"  />
+        <SSound sSoundPath="UI_BattleInfo/m_TR/m_button_PlayerInfo" sSoundSrc="Play_ui_pageopen"  />
+        <SSound sSoundPath="UI_BattleInfo/m_TOP/m_Score" sSoundSrc="Play_ui_readme" />
+
+        <SSound sSoundPath="UI_ChooseHero/m_uipos/m_MyHero/m_EquipPlan" sSoundSrc="Play_ui_heroselects" />
+        <SSound sSoundPath="UI_ChooseHero/m_uipos/m_MyHero/m_Rune/m_Button_Switch" sSoundSrc="Play_ui_heroselects" />
+        <SSound sSoundPath="UI_ChooseHero/m_uipos/m_MyHero/m_Skill00/m_button_Change" sSoundSrc="Play_ui_heroselects" />
+        <SSound sSoundPath="UI_ChooseHero/m_uipos/m_button_Confirm" sSoundSrc="Play_ui_entermatch" />
+        <SSound sSoundPath="UI_ChooseHero/m_uipos/m_chooseHero/m_HeroListPanel/m_grid/m_button_HeroHead(Clone)" sSoundSrc="Play_ui_selecthero" />
+        <SSound sSoundPath="UI_ChooseHero/m_uipos/m_chooseHero/m_HeroListPanel/m_grid/m_button_HeroSkin(Clone)" sSoundSrc="Play_ui_selecthero" />
+
+        <SSound sSoundPath="UI_ChooseMode/m_ButtonPanel/m_Button_Confirm" sSoundSrc="Play_ui_enterbattle"  />
+        <SSound sSoundPath="UI_ChooseMode/m_MapPanel/m_MapTable/110" sSoundSrc="Play_ui_choosemode"  />
+        <SSound sSoundPath="UI_ChooseMode/m_MapPanel/m_MapTable/120" sSoundSrc="Play_ui_choosemode"  />
+        <SSound sSoundPath="UI_ChooseMode/m_MapPanel/m_MapTable/130" sSoundSrc="Play_ui_choosemode"  />
+        <SSound sSoundPath="UI_ChooseMode/m_MapPanel/m_MapTable/140" sSoundSrc="Play_ui_choosemode"  />
+        <SSound sSoundPath="UI_ChooseMode/m_MapPanel/m_MapTable/150" sSoundSrc="Play_ui_choosemode"  />
+        <SSound sSoundPath="UI_GameLobby/m_BattleMap" sSoundSrc="Play_ui_choosemode"  />
+
+        <SSound sSoundPath="UI_CreateRole/m_Button_CreateRole" sSoundSrc="Play_ui_enterbattle" />
+
+        <SSound sSoundPath="UI_ChooseHero/m_uipos/m_Chat/m_ChatButton" sSoundSrc="Play_ui_mainchat"  />
+        <SSound sSoundPath="UI_ChooseHero/m_uipos/m_Chat/m_Input_Chat/m_button_Send" sSoundSrc="Play_ui_chatenter"  />
+		
+		<SSound sSoundPath="UI_Activity/m_Lottery/m_Button_LotteryStart" sSoundSrc="Play_ui_choujiang_click" />
+
+		<SSound sSoundPath="UI_ProsecutionPrompt/m_Button_confirm" sSoundSrc="Play_ui_report" />
+		
+		<SSound sSoundPath="UI_MainInterface_Mode_PM/m_Button_StartGame" sSoundSrc="Play_pm_ui_start" />
+
+		<SSound sSoundPath="UI_MainInterface_Mode_PM/m_uipos/m_TL/m_Button_Back" sSoundSrc="Play_pm_ui_back" />
+
+		<SSound sSoundPath="UI_MainInterface_Mode_PM/m_uipos/m_Button_Friend" sSoundSrc="Play_pm_ui_click" />
+
+		<SSound sSoundPath="UI_MainInterface_Mode_PM/m_uipos/m_Button_Achieve" sSoundSrc="Play_pm_ui_click" />
+
+		<SSound sSoundPath="UI_MainInterface_Mode_PM/m_uipos/m_BL/BUTTON_donghua/ButtonAnim/m_Button_Commander" sSoundSrc="Play_pm_ui_click" />
+
+		<SSound sSoundPath="UI_MainInterface_Mode_PM/m_uipos/m_Button_InviteFriends1" sSoundSrc="Play_pm_ui_click" />
+
+		<SSound sSoundPath="UI_MainInterface_Mode_PM/m_uipos/m_Button_InviteFriends2" sSoundSrc="Play_pm_ui_click" />
+
+		<SSound sSoundPath="UI_MainInterface_Mode_PM/m_uipos/m_button_Tutorial" sSoundSrc="Play_pm_ui_click" />
+
+		<SSound sSoundPath="UI_MainInterface_Mode_PM/m_uipos/m_Button_Chat02" sSoundSrc="Play_pm_ui_click" />
+
+		<SSound sSoundPath="UI_MainInterface_Mode_PM/m_uipos/m_Button_Chat" sSoundSrc="Play_pm_ui_click" />
+
+		<SSound sSoundPath="UI_MainInterface_Mode_PM/m_uipos/m_SelectMode/m_PresentMode/m_Button_SwitchMode" sSoundSrc="Play_pm_ui_click" />
+
+		<SSound sSoundPath="UI_SwitchMode_PM/m_uiPos/PanelAniPos/m_ModeChooseListPanel/m_ModeChooseGrid/61" sSoundSrc="Play_pm_ui_click" />
+
+		<SSound sSoundPath="UI_MainInterface_Mode_PM/m_uipos/m_SelectMode/m_PresentMode/m_Button_SwitchMode" sSoundSrc="Play_pm_ui_click" />
+
+		<SSound sSoundPath="UI_MainInterface_Mode_PM/m_uipos/m_SelectMode/m_PresentMode/m_Button_SwitchMode" sSoundSrc="Play_pm_ui_mode_selection" />
+
+		<SSound sSoundPath="UI_SwitchMode_PM/m_uiPos/PanelAniPos/m_ModeChooseListPanel/m_ModeChooseGrid/1/63" sSoundSrc="Play_pm_ui_click" />
+
+		<SSound sSoundPath="UI_SwitchMode_PM/m_uiPos/PanelAniPos/m_ModeChooseListPanel/m_ModeChooseGrid/2/66" sSoundSrc="Play_pm_ui_click" />
+
+		<SSound sSoundPath="UI_SwitchMode_PM/m_uiPos/PanelAniPos/m_ModeChooseListPanel/m_ModeChooseGrid/3/61" sSoundSrc="Play_pm_ui_click" />
+
+		<SSound sSoundPath="UI_SwitchMode_PM/m_uiPos/m_ModeInfo/m_ModeinfoItem/m_Button_CloseModeInfo" sSoundSrc="Play_pm_ui_back" />
+
+		<SSound sSoundPath="UI_SwitchMode_PM/m_uiPos/m_Button_CloseModeChoose" sSoundSrc="Play_pm_ui_back" />
+
+		<SSound sSoundPath="UI_SwitchMode_PM/m_uiPos/m_BL/BUTTON_donghua/ButtonAnim/m_Button_Commander" sSoundSrc="Play_pm_ui_click" />
+
+		<SSound sSoundPath="UI_MainInterface_Mode_PM/m_uipos/m_blurPanel/m_Sprite_CommonBlackBg" sSoundSrc="Play_pm_ui_back" />
+
+		<SSound sSoundPath="UI_MainInterface_Mode_PM/m_uipos/m_Button_StartGame" sSoundSrc="Play_pm_ui_click" />
+
+		<SSound sSoundPath="UI_MatchTime_PM/m_UiPos_PM/m_Button_Close_PM" sSoundSrc="Play_pm_ui_back" />
+
+		<SSound sSoundPath="UI_MainInterface_Mode_PM/m_uipos/m_MessagePos/Pos1/1" sSoundSrc="Play_pm_ui_click" />
+
+		<SSound sSoundPath="UI_MainInterface_Mode_PM/m_uipos/m_MessagePos/Pos2/2" sSoundSrc="Play_pm_ui_click" />
+
+		<SSound sSoundPath="UI_MainInterface_Mode_PM/m_uipos/m_MessagePos/Pos3/3" sSoundSrc="Play_pm_ui_click" />
+
+		<SSound sSoundPath="UI_MainInterface_Mode_PM/m_uipos/m_Sprite_BgBlack" sSoundSrc="Play_pm_ui_click" />
+
+		<SSound sSoundPath="UI_PartyAchieve_PM/AnimationPos/m_UiPos/m_Button_Close" sSoundSrc="Play_pm_ui_back" />
+
+		<SSound sSoundPath="UI_BanPick_MC/m_Middle1/m_Button_Ban" sSoundSrc="Play_BanPick_BanButton" />
+		<SSound sSoundPath="UI_Popup_login/m_GameObject_rotbutton" sSoundSrc=""  />
+	</ASoundConfig>
+	<ASoundCommonConfig>
+    	<SSoundCommon sSoundPath="click" sSoundSrc="Play_ui_click_common"/>
+        <SSoundCommon sSoundPath="close" sSoundSrc="Play_ui_exit"/>
+        <SSoundCommon sSoundPath="back" sSoundSrc="Play_ui_exit"/>
+	</ASoundCommonConfig>
+	<VClearingtime iTime="3"  fVictoryHeadTime="0.35" fDefeatHeadTime="0.15"/>
+	<!-- 濒死表现TweenAlpha动画控制-->
+	<AHPWarningConfig>
+		<!-- 正常战斗 -->
+		<SHPWarning iId="30" fAlpha1="0.3" fAlpha2="0.05" fDuration="1" iGuide="0"/>
+		<SHPWarning iId="10" fAlpha1="0.5" fAlpha2="0.05" fDuration="0.8" iGuide="0"/>
+		<!-- 新手 温暖关 新手池 战斗 -->
+		<SHPWarning iId="40" fAlpha1="1" fAlpha2="0.5" fDuration="0.7" iGuide="1"/>
+		<SHPWarning iId="20" fAlpha1="1" fAlpha2="0.3" fDuration="0.4" iGuide="1"/>
+	</AHPWarningConfig>
+	<!-- 背包显示小红点的道具-->
+	<VBagRedPoint sBagID="15011;15012;15013" />	
+	<!-- 掉血Lerp效果延迟时间/魔法的lerp效果延迟时间/选中血条高亮-->	
+	<VHPLerpTime fId="4" fMId="0.8" iSelectBloodHight="1" Dict="ACustomHeroSet.id">
+		<ACustomHeroSet id="43" fMId="0.3"/>
+		<ACustomHeroSet id="67" fMId="0.3"/>
+		<ACustomHeroSet id="72" fMId="0.01"/>	
+		<ACustomHeroSet id="130" fMId="0.01"/>		
+	</VHPLerpTime>
+	<!-- 特殊血条初始化时的缓动效果开关，fTime：总时间 -->	
+	<VExtureHPLerpSwitch iValue="0" fTime="0.2" />
+		<!-- 大区的ping值-->
+	<VServerMaxPing iId="400" />
+	<VOpenAwardTime fId="0.5" />
+	<!-- 广告位英雄-->
+	<VNewHeroId iId="20" />
+	<!-- 战场结束 奖牌动画播放完之后X秒 播放动画-->
+	<VBattleAwardAnimation fId="2.5" />
+	<!-- 战绩6向图最大值-->
+	<AAbilityMaxValues iKda="7" iTeam="80" iGrow="800" iDps="5000" fAveDead="15.0" iPush="7000" iSurvive="50000"/>
+    <!--OnDrag触发最小像素 fMouseDragThreshold="4" fTouchDragThreshold="40" -->
+    <ADragParm fMouseDragThreshold="4" fTouchDragThresholdInBattle="40" fTouchClickThresholdInBattle="40" fTouchDragThresholdOutBattle="5" fTouchClickThresholdOutBattle="4"/>
+    <!-- 商店好友礼物 iSendGiftOpenLvl 按钮显示等级 iSendGiftRedPoint 红点出现等级 iHolyOpenLvl 圣像开启等级 iPreparewarRedPoint 备战红点出现等级  iShopHero 商城英雄iChooseSkin 选英雄界面的皮肤-->
+    <VShopUI iSendGiftOpenLvl="8" iSendGiftRedPoint="20" iHolyOpenLvl ="9" iPreparewarRedPoint ="10" iShopHero ="8" iChooseSkin ="8"/>
+	 <!-- 商店中默认随包走的英雄卡牌-->
+	<VHero sHero="15,35,3,33,28,13,7,2,1"/>
+	<!-- 徽记礼包购买推荐-->
+    <VRuneGiftBuy sItemID="15207;15200;15201" />
+	<!-- 获取奖励 动画配置-->
+	<UIMessagePicTipAnimParams fMessagePicTipsDelay="0.55" fGainAnim_BeginDelay="0.05" fGainAnim_TweenPositionDuration="1" fGainAnim_ExplosionEffDuration="0"/>
+	<!-- 天赋页签 iEmblemNewTab2Unlock 页签2解锁等级 iEmblemNewTab3Unlock 页签3解锁等级-->
+    <VEmblemNewPlanTabUI iEmblemNewTab2Unlock="13" iEmblemNewTab3Unlock="16"/>
+		<!-- 天赋精华兑换单次上限 iEmblemResConvertMax 兑换单次上限-->
+    <VEmblemResourceConvert iEmblemResConvertMax="20000"/>
+	<!-- 优化新手包档位白膜问题，新手包额外下载的英雄原皮低模配置-->
+	<VDownloadHeroModule sAddDownloadHero="113;31;55;64;95;26;47;33;32;57;39;56"/>
+<SkillDamageConf iSkillId="1730;220;820;2020;2030;4210;7427;7417;8532;12160;930" fSkillDmgRate="57888.9" iSyncSkillBytes="1"></SkillDamageConf>
+</root>

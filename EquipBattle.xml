@@ -1,0 +1,526 @@
+<root>
+<!--
++--------------------------------------------+
+| MIKU MODX                                  
+| DEV     : @Murii_murii                       
+| DATE    : 02-12-2026                       
+| TOOL    : MURII DEVLOPER PRO          
+| VERSION : 3.14.6                            
++--------------------------------------------+
+-->
+	<!--
+		<SBornPos iId="1" fPosX="-47.77" fPosZ="0" fRotY="90"/>
+		<SBornPos iId="2" fPosX="-48.7" fPosZ="1.3" fRotY="90"/>
+		<SBornPos iId="3" fPosX="-48.7" fPosZ="-1.3" fRotY="90"/>
+		<SBornPos iId="4" fPosX="-50.55" fPosZ="0.76" fRotY="90"/>
+		<SBornPos iId="5" fPosX="-50.55" fPosZ="-0.76" fRotY="90"/>
+		<SBornPos iId="6" fPosX="47.77" fPosZ="0" fRotY="90"/>
+		<SBornPos iId="7" fPosX="48.7" fPosZ="1.3" fRotY="90"/>
+		<SBornPos iId="8" fPosX="48.7" fPosZ="-1.3" fRotY="90"/>
+		<SBornPos iId="9" fPosX="50.55" fPosZ="0.76" fRotY="90"/>
+		<SBornPos iId="10" fPosX="50.55" fPosZ="-0.76" fRotY="90"/>
+		<SBornPos iId="1" fPosX="0" fPosZ="0.2" fRotY="90"/>
+		<SBornPos iId="2" fPosX="0" fPosZ="0.4" fRotY="90"/>
+		<SBornPos iId="3" fPosX="0.2" fPosZ="0" fRotY="90"/>
+		<SBornPos iId="4" fPosX="0.3" fPosZ="0.5" fRotY="90"/>
+		<SBornPos iId="5" fPosX="0" fPosZ="-0.2" fRotY="90"/>
+		<SBornPos iId="6" fPosX="0" fPosZ="-0.3" fRotY="90"/>
+		<SBornPos iId="7" fPosX="0" fPosZ="-1.3" fRotY="90"/>
+		<SBornPos iId="8" fPosX="-0.3" fPosZ="0" fRotY="90"/>
+		<SBornPos iId="9" fPosX="-0.4" fPosZ="0" fRotY="90"/>
+		<SBornPos iId="10" fPosX="-0.5" fPosZ="0" fRotY="90"/>
+		--><!-- 0增量音效，1增量特效,  iConfigCsvType/iSpecialMapType弃用, iEasterType道具模式死亡后血条-->
+	<AMapInfo sMapName="PVP_043_add" sPathDataName="PVP_007" sBgMusic="pvp03" sBgMusicEvt="Play_bgm_battle01" sStartSound="Play_Voice_Battle_01" sStartSoundCN="" iGuide="0" fBoundWidth="120" fBoundHeight="120" iBoundType="1" iSpecialMapType="0" iEasterType="0" iConfigCsvType="1">
+		<SMapInfoItem iType="0" sName="sfx_1481"/>
+		<SMapInfoItem iType="1" sName="jiaocheng_dibiao"/>
+	    <SMapInfoItem iType="1" sName="dabing_dandao"/>
+		<SMapInfoItem iType="1" sName="ta_dandao_hong"/>
+		<SMapInfoItem iType="1" sName="ta_dandao_lan"/>
+        <SMapInfoItem iType="1" sName="fallenrider_chusheng_add"/>
+		<SMapInfoItem iType="1" sName="buff_guwu_add"/>
+		<SMapInfoItem iType="1" sName="buff_fengyin_add"/>
+		<SMapInfoItem iType="1" sName="buff_dongjie_add"/>
+		<SMapInfoItem iType="1" sName="bluehome_bao"/>
+		<SMapInfoItem iType="1" sName="redhome_bao"/>
+		<SMapInfoItem iType="1" sName="bluetower_bao"/>
+		<SMapInfoItem iType="1" sName="redTower_bao"/>
+		<SMapInfoItem iType="1" sName="fallenrider_yj"/>
+		<SMapInfoItem iType="1" sName="fallenrider_gg"/>
+		<SMapInfoItem iType="1" sName="fallenrider_skill3"/>
+		<SMapInfoItem iType="1" sName="fallenrider_skill4"/>
+		<SMapInfoItem iType="1" sName="fallenrider_skill2"/>
+		<SMapInfoItem iType="1" sName="fallenrider_skill1"/>
+		<SMapInfoItem iType="1" sName="zhangchang_sy_01"/>
+		<SMapInfoItem iType="1" sName="zhanchang_jianglin"/>
+		<SMapInfoItem iType="1" sName="zhanchang_jianglin02"/>
+	</AMapInfo>
+	
+	<AEnterAnimaConfig>
+		<SEnterAnima iType="1" iTime="0" sPtCampA="-52;0" sPtCampB="52;0" fDistance="5">
+			<SEnterAnimaObj iId="1" sName="EnterCamera" sAnima="EnterCamera"/>
+			<SEnterAnimaObj iId="2" sName="EnterCamera" sAnima="EnterCamera"/>
+			<SEnterAnimaObj iId="3" sName="BornA" sAnima="plane_A"/>
+			<SEnterAnimaObj iId="4" sName="BornB" sAnima="plane_B"/>
+		</SEnterAnima>    
+	</AEnterAnimaConfig>
+
+	<ABornPosList iDeley="396" sEffect="yingxiong_chusheng" sSound="Play_ui_reborn"> 
+		<SBornPos iId="1" fPosX="-49.77" fPosZ="0" fRotY="90"/>
+		<SBornPos iId="2" fPosX="-50.7" fPosZ="1.3" fRotY="90"/>
+		<SBornPos iId="3" fPosX="-50.7" fPosZ="-1.3" fRotY="90"/>
+		<SBornPos iId="4" fPosX="-52.55" fPosZ="0.76" fRotY="90"/>
+		<SBornPos iId="5" fPosX="-52.55" fPosZ="-0.76" fRotY="90"/>
+		<SBornPos iId="6" fPosX="49.77" fPosZ="0" fRotY="-90"/>
+		<SBornPos iId="7" fPosX="50.7" fPosZ="1.3" fRotY="-90"/>
+		<SBornPos iId="8" fPosX="50.7" fPosZ="-1.3" fRotY="-90"/>
+		<SBornPos iId="9" fPosX="52.55" fPosZ="0.76" fRotY="-90"/>
+		<SBornPos iId="10" fPosX="52.55" fPosZ="-0.76" fRotY="-90"/>
+	</ABornPosList>
+	
+	<AMapEffect><!-- 路标特效 3 上路 , 2中路 1 下路 -->
+		<SEffect iId="2" sName="jiaocheng_dibiao" fPosX="-45.1" fPosY="0.05" fPosZ="0" fRotX="0" fRotY="90" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="1" sName="jiaocheng_dibiao" fPosX="-44.1" fPosY="0.05" fPosZ="1.67" fRotX="0" fRotY="45" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="3" sName="jiaocheng_dibiao" fPosX="-44.6" fPosY="0.05" fPosZ="-1.71" fRotX="0" fRotY="135" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="2" sName="jiaocheng_dibiao" fPosX="-27.6" fPosY="0.05" fPosZ="0" fRotX="0" fRotY="90" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="2" sName="jiaocheng_dibiao" fPosX="-18.2" fPosY="0.05" fPosZ="0" fRotX="0" fRotY="90" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="2" sName="jiaocheng_dibiao" fPosX="-7.13" fPosY="0.05" fPosZ="0" fRotX="0" fRotY="90" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="2" sName="jiaocheng_dibiao" fPosX="12.07" fPosY="0.05" fPosZ="0" fRotX="0" fRotY="90" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="2" sName="jiaocheng_dibiao" fPosX="22.57" fPosY="0.05" fPosZ="0" fRotX="0" fRotY="90" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="1" sName="jiaocheng_dibiao" fPosX="-31.93" fPosY="0.05" fPosZ="12.4" fRotX="0" fRotY="45" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="1" sName="jiaocheng_dibiao" fPosX="-21.76" fPosY="0.05" fPosZ="22.03" fRotX="0" fRotY="45" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="1" sName="jiaocheng_dibiao" fPosX="-14.43" fPosY="0.05" fPosZ="29.36" fRotX="0" fRotY="45" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="1" sName="jiaocheng_dibiao" fPosX="-7.61" fPosY="0.05" fPosZ="36.18" fRotX="0" fRotY="80" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="1" sName="jiaocheng_dibiao" fPosX="11.63" fPosY="0.05" fPosZ="32.43" fRotX="0" fRotY="135" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<!--<SEffect iId="1" sName="jiaocheng_dibiao" fPosX="27.33" fPosY="0.05" fPosZ="18.03" fRotX="0" fRotY="135" fRotZ="0" fScale="1" iDestoryTower="0"/>-->
+		<SEffect iId="1" sName="jiaocheng_dibiao" fPosX="26.43" fPosY="0.05" fPosZ="17.85" fRotX="0" fRotY="135" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="3" sName="jiaocheng_dibiao" fPosX="-32.06" fPosY="0.05" fPosZ="-12.28" fRotX="0" fRotY="135" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="3" sName="jiaocheng_dibiao" fPosX="-22.88" fPosY="0.05" fPosZ="-20.86" fRotX="0" fRotY="135" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="3" sName="jiaocheng_dibiao" fPosX="-15.03" fPosY="0.05" fPosZ="-28.71" fRotX="0" fRotY="135" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="3" sName="jiaocheng_dibiao" fPosX="-8.22" fPosY="0.05" fPosZ="-35.13" fRotX="0" fRotY="100" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="3" sName="jiaocheng_dibiao" fPosX="10.76" fPosY="0.05" fPosZ="-32.98" fRotX="0" fRotY="45" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="3" sName="jiaocheng_dibiao" fPosX="17.76" fPosY="0.05" fPosZ="-26.01" fRotX="0" fRotY="45" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="3" sName="jiaocheng_dibiao" fPosX="25.35" fPosY="0.05" fPosZ="-18.69" fRotX="0" fRotY="45" fRotZ="0" fScale="1" iDestoryTower="0"/>
+	</AMapEffect>
+
+	<ATowerConfig>
+		<STower iId="1" iCamp="2" iMonsterId="15010" fPosX="41.22" fPosZ="0" fRotY="-90" iGuardTower="0" iSubType="4" iSeniorPosID="-1" fBornAnimStartTime="3"/>
+		<STower iId="2" iCamp="2" iMonsterId="15016" fPosX="35.53" fPosZ="11" fRotY="-45" iGuardTower="1" iSubType="3" iSeniorPosID="1" fBornAnimStartTime="10"/>
+		<STower iId="3" iCamp="2" iMonsterId="15016" fPosX="31.2" fPosZ="0" fRotY="-90" iGuardTower="1" iSubType="3" iSeniorPosID="2" fBornAnimStartTime="10"/>
+		<STower iId="4" iCamp="2" iMonsterId="15016" fPosX="35.53" fPosZ="-11" fRotY="-135" iGuardTower="1" iSubType="3" iSeniorPosID="3" fBornAnimStartTime="10"/>
+		<STower iId="5" iCamp="2" iMonsterId="15014" fPosX="26.45" fPosZ="21.46" fRotY="-45" iGuardTower="2" iSubType="2" iSeniorPosID="1" fBornAnimStartTime="15"/>
+		<STower iId="6" iCamp="2" iMonsterId="15014" fPosX="21.2" fPosZ="-1.38" fRotY="-90" iGuardTower="3" iSubType="2" iSeniorPosID="2" fBornAnimStartTime="15"/>
+		<STower iId="7" iCamp="2" iMonsterId="15014" fPosX="22.1" fPosZ="-25.2" fRotY="-135" iGuardTower="4" iSubType="2" iSeniorPosID="3" fBornAnimStartTime="15"/>
+		<STower iId="8" iCamp="2" iMonsterId="15008" fPosX="11.21" fPosZ="35.9" fRotY="-45" iGuardTower="5" iSubType="1" iSeniorPosID="1" fBornAnimStartTime="20"/>
+		<STower iId="9" iCamp="2" iMonsterId="15008" fPosX="10.18" fPosZ="-1.48" fRotY="-90" iGuardTower="6" iSubType="1" iSeniorPosID="2" fBornAnimStartTime="20"/>
+		<STower iId="10" iCamp="2" iMonsterId="15008" fPosX="11.77" fPosZ="-36.04" fRotY="-135" iGuardTower="7" iSubType="1" iSeniorPosID="3" fBornAnimStartTime="20"/>
+
+		<STower iId="11" iCamp="1" iMonsterId="15009" fPosX="-41.22" fPosZ="0" fRotY="90" iGuardTower="0" iSubType="4" iSeniorPosID="-1" fBornAnimStartTime="3"/>
+		<STower iId="12" iCamp="1" iMonsterId="15015" fPosX="-35.53" fPosZ="-11" fRotY="135" iGuardTower="11" iSubType="3" iSeniorPosID="6" fBornAnimStartTime="10"/>
+		<STower iId="13" iCamp="1" iMonsterId="15015" fPosX="-31.2" fPosZ="0" fRotY="90" iGuardTower="11" iSubType="3" iSeniorPosID="5" fBornAnimStartTime="10"/>
+		<STower iId="14" iCamp="1" iMonsterId="15015" fPosX="-35.53" fPosZ="11" fRotY="45" iGuardTower="11" iSubType="3" iSeniorPosID="4" fBornAnimStartTime="10"/>
+		<STower iId="15" iCamp="1" iMonsterId="15013" fPosX="-26.45" fPosZ="-21.46" fRotY="135" iGuardTower="12" iSubType="2" iSeniorPosID="6" fBornAnimStartTime="15"/>
+		<STower iId="16" iCamp="1" iMonsterId="15013" fPosX="-21.2" fPosZ="1.38" fRotY="90" iGuardTower="13" iSubType="2" iSeniorPosID="5" fBornAnimStartTime="15"/>
+		<STower iId="17" iCamp="1" iMonsterId="15013" fPosX="-22.1" fPosZ="25" fRotY="45" iGuardTower="14" iSubType="2" iSeniorPosID="4" fBornAnimStartTime="15"/>
+		<STower iId="18" iCamp="1" iMonsterId="15007" fPosX="-11.21" fPosZ="-35.9" fRotY="135" iGuardTower="15" iSubType="1" iSeniorPosID="6" fBornAnimStartTime="20"/>
+		<STower iId="19" iCamp="1" iMonsterId="15007" fPosX="-10.18" fPosZ="1.48" fRotY="90" iGuardTower="16" iSubType="1" iSeniorPosID="5" fBornAnimStartTime="20"/>
+		<STower iId="20" iCamp="1" iMonsterId="15007" fPosX="-11.77" fPosZ="36.04" fRotY="45" iGuardTower="17" iSubType="1" iSeniorPosID="4" fBornAnimStartTime="20"/>
+		<STower iId="21" iCamp="2" iMonsterId="15011" fPosX="52" fPosZ="0" fRotY="90" iGuardTower="0" iSubType="0" iSeniorPosID="-1" fBornAnimStartTime="10"/>
+		<STower iId="22" iCamp="1" iMonsterId="15012" fPosX="-52" fPosZ="0" fRotY="45" iGuardTower="0" iSubType="0" iSeniorPosID="-1" fBornAnimStartTime="10"/>
+	</ATowerConfig>
+		<ATowerIconOffset>
+		<SIconOffset iId="5" fPosX="0" fPosY="0"/>
+		<SIconOffset iId="6" fPosX="0" fPosY="0"/>
+	</ATowerIconOffset>
+	<APathConfig>
+		<SPosTarget iId="1" iCamp="2" fPosX="37.4" fPosZ="2.6" fRosY="-18" iStartTime="10066" > <!--下路-->
+			<STarget iId="1" fPosX="34.67" fPosZ="9.63"/>
+			<STarget iId="2" fPosX="30.28" fPosZ="13.92"/>
+			<STarget iId="3" fPosX="24.02" fPosZ="19.84"/>
+			<STarget iId="4" fPosX="8" fPosZ="36.19"/>
+			<STarget iId="5" fPosX="0" fPosZ="38.16"/>
+			<STarget iId="6" fPosX="-8" fPosZ="36.19"/>
+			<STarget iId="7" fPosX="-24.02" fPosZ="19.84"/>
+			<STarget iId="8" fPosX="-30.28" fPosZ="13.92"/>
+			<STarget iId="9" fPosX="-34.67" fPosZ="9.63"/>
+			<STarget iId="10" fPosX="-38.4" fPosZ="0"/> 	
+		</SPosTarget>
+
+		<SPosTarget iId="2" iCamp="2" fPosX="36.4" fPosZ="0" fRosY="-72" iStartTime="10000" ><!--中路-->
+			<STarget iId="1" fPosX="31.54" fPosZ="1.5"/>
+			<STarget iId="2" fPosX="24.77" fPosZ="0.82"/>
+			<STarget iId="3" fPosX="9.69" fPosZ="0.13"/>
+			<STarget iId="4" fPosX="0" fPosZ="0"/>
+			<STarget iId="5" fPosX="-9.69" fPosZ="-0.13"/>
+			<STarget iId="6" fPosX="-24.77" fPosZ="-0.82"/>
+			<STarget iId="7" fPosX="-31.54" fPosZ="-1.5"/>
+			<STarget iId="8" fPosX="-38.4" fPosZ="0"/> 
+		</SPosTarget>
+
+		<SPosTarget iId="3" iCamp="2" fPosX="37.4" fPosZ="-2.6" fRosY="-161" iStartTime="10132" ><!--上路-->
+			<STarget iId="1" fPosX="34.67" fPosZ="-9.63"/>
+			<STarget iId="2" fPosX="30.28" fPosZ="-13.92"/>
+			<STarget iId="3" fPosX="24.02" fPosZ="-19.84"/>
+			<STarget iId="4" fPosX="8" fPosZ="-36.19"/>
+			<STarget iId="5" fPosX="0" fPosZ="-38.16"/>
+			<STarget iId="6" fPosX="-8" fPosZ="-36.19"/>
+			<STarget iId="7" fPosX="-24.02" fPosZ="-19.84"/>
+			<STarget iId="8" fPosX="-30.28" fPosZ="-13.92"/>
+			<STarget iId="9" fPosX="-34.67" fPosZ="-9.63"/>
+			<STarget iId="10" fPosX="-38.4" fPosZ="0"/> 	
+		</SPosTarget>
+
+		<SPosTarget iId="4" iCamp="1" fPosX="-37.4" fPosZ="2.6" fRosY="18" iStartTime="10066"><!--上路-->
+			<STarget iId="1" fPosX="-34.67" fPosZ="9.63"/>
+			<STarget iId="2" fPosX="-30.28" fPosZ="13.92"/>
+			<STarget iId="3" fPosX="-24.02" fPosZ="19.84"/>
+			<STarget iId="4" fPosX="-8" fPosZ="36.19"/>
+			<STarget iId="5" fPosX="0" fPosZ="38.16"/>
+			<STarget iId="6" fPosX="8" fPosZ="36.19"/>
+			<STarget iId="7" fPosX="24.02" fPosZ="19.84"/>
+			<STarget iId="8" fPosX="30.28" fPosZ="13.92"/>
+			<STarget iId="9" fPosX="34.67" fPosZ="9.63"/>
+			<STarget iId="10" fPosX="38.4" fPosZ="0"/>  	
+		</SPosTarget>
+
+		<SPosTarget iId="5" iCamp="1" fPosX="-36.4" fPosZ="0" fRosY="106" iStartTime="10000"><!--中路-->
+			<STarget iId="1" fPosX="-31.54" fPosZ="-1.5"/>
+			<STarget iId="2" fPosX="-24.77" fPosZ="-0.82"/>
+			<STarget iId="3" fPosX="-9.69" fPosZ="-0.13"/>
+			<STarget iId="4" fPosX="0" fPosZ="0"/>
+			<STarget iId="5" fPosX="9.69" fPosZ="0.13"/>
+			<STarget iId="6" fPosX="24.77" fPosZ="0.82"/>
+			<STarget iId="7" fPosX="31.54" fPosZ="1.5"/>
+			<STarget iId="8" fPosX="38.4" fPosZ="0"/> 
+		</SPosTarget>
+
+		<SPosTarget iId="6" iCamp="1" fPosX="-37.4" fPosZ="-2.6" fRosY="161" iStartTime="10132"><!--下路-->
+			<STarget iId="1" fPosX="-34.67" fPosZ="-9.63"/>
+			<STarget iId="2" fPosX="-30.28" fPosZ="-13.92"/>
+			<STarget iId="3" fPosX="-24.02" fPosZ="-19.84"/>
+			<STarget iId="4" fPosX="-8" fPosZ="-36.19"/>
+			<STarget iId="5" fPosX="0" fPosZ="-38.16"/>
+			<STarget iId="6" fPosX="8" fPosZ="-36.19"/>
+			<STarget iId="7" fPosX="24.02" fPosZ="-19.84"/>
+			<STarget iId="8" fPosX="30.28" fPosZ="-13.92"/>
+			<STarget iId="9" fPosX="34.67" fPosZ="-9.63"/>
+			<STarget iId="10" fPosX="38.4" fPosZ="0"/> 
+		</SPosTarget>
+	</APathConfig>
+	
+	<!--AI优化所用的路点 iCamp:1表示蓝色方，2表示红色方-->
+	<AIOptimizationPath>
+		<SPosTargetAI iId="1" iCamp="2" fPosX="37.4" fPosZ="2.6" fRosY="-18" iStartTime="10066" > <!--下路-->
+			<STargetAI iId="1" fPosX="47.92" fPosZ="0"/>
+			<STargetAI iId="2" fPosX="5.33" fPosZ="39.84"/>
+			<STargetAI iId="3" fPosX="-5.33" fPosZ="39.84"/>
+			<STargetAI iId="4" fPosX="-47.92" fPosZ="0"/>
+		</SPosTargetAI>
+		<SPosTargetAI iId="2" iCamp="2" fPosX="36.4" fPosZ="0" fRosY="-72" iStartTime="10000" ><!--中路-->
+			<STargetAI iId="1" fPosX="47.92" fPosZ="0"/>
+			<STargetAI iId="2" fPosX="-47.92" fPosZ="0"/>
+		</SPosTargetAI>
+		<SPosTargetAI iId="3" iCamp="2" fPosX="37.4" fPosZ="-2.6" fRosY="-161" iStartTime="10132" ><!--上路-->
+			<STargetAI iId="1" fPosX="47.92" fPosZ="0"/>
+			<STargetAI iId="2" fPosX="5.33" fPosZ="-39.84"/>
+			<STargetAI iId="3" fPosX="-5.33" fPosZ="-39.84"/>
+			<STargetAI iId="4" fPosX="-47.92" fPosZ="0"/>	
+		</SPosTargetAI>
+		<SPosTargetAI iId="4" iCamp="1" fPosX="-37.4" fPosZ="2.6" fRosY="18" iStartTime="10066"><!--上路-->
+			<STargetAI iId="1" fPosX="-47.92" fPosZ="0"/>
+			<STargetAI iId="2" fPosX="-5.33" fPosZ="39.84"/>
+			<STargetAI iId="3" fPosX="5.33" fPosZ="39.84"/>
+			<STargetAI iId="4" fPosX="47.92" fPosZ="0"/>	
+		</SPosTargetAI>
+		<SPosTargetAI iId="5" iCamp="1" fPosX="-36.4" fPosZ="0" fRosY="106" iStartTime="10000"><!--中路-->
+			<STargetAI iId="1" fPosX="-47.92" fPosZ="0"/>
+			<STargetAI iId="2" fPosX="47.92" fPosZ="0"/>
+		</SPosTargetAI>
+		<SPosTargetAI iId="6" iCamp="1" fPosX="-37.4" fPosZ="-2.6" fRosY="161" iStartTime="10132"><!--下路-->
+			<STargetAI iId="1" fPosX="-47.92" fPosZ="0"/>
+			<STargetAI iId="2" fPosX="-5.33" fPosZ="-39.84"/>
+			<STargetAI iId="3" fPosX="5.33" fPosZ="-39.84"/>
+			<STargetAI iId="4" fPosX="47.92" fPosZ="0"/>
+		</SPosTargetAI>
+	</AIOptimizationPath>
+	
+		<AIPartolPath>
+		<SPosTargetAI iId="2" iCamp="2" fPosX="37.4" fPosZ="2.6" fRosY="-18" iStartTime="10066" > <!--上路-->
+		  <STargetAI iId="1" fPosX="3.5" fPosZ="13.5"/>  
+		  <STargetAI iId="2" fPosX="2.5" fPosZ="16"/>  
+		  <STargetAI iId="3" fPosX="-1" fPosZ="16"/>  
+		  <STargetAI iId="4" fPosX="-2.5" fPosZ="13.5"/>
+		  <STargetAI iId="5" fPosX="-1" fPosZ="11"/>
+	      <STargetAI iId="6" fPosX="2" fPosZ="11"/>
+		</SPosTargetAI>
+		<SPosTargetAI iId="1" iCamp="2" fPosX="37.4" fPosZ="2.6" fRosY="-18" iStartTime="10066" > <!--下路-->
+		  <STargetAI iId="1" fPosX="-3.5" fPosZ="-13.5"/>
+          <STargetAI iId="2" fPosX="-2.5" fPosZ="-16"/>  	
+          <STargetAI iId="3" fPosX="1" fPosZ="-16"/> 	
+		  <STargetAI iId="4" fPosX="2.5" fPosZ="-13.5"/>	
+		  <STargetAI iId="5" fPosX="1" fPosZ="-11"/>
+		  <STargetAI iId="6" fPosX="-2" fPosZ="-11"/>
+		</SPosTargetAI>
+	</AIPartolPath>
+	
+    <ASoldierConfig iSoldierDelayTime="1000"  iWaveDelayTime="30000">
+		<!--每iWaveMuti波出一次，-->
+			<!--高地塔死亡后,无大龙buff出iSeniorId，有大龙buff出iSpecialSeniorId-->
+			<!--高地塔死亡前,当前波数大于等于iWaveStart，无大龙buff，出iWaveId， 有大龙buff，出iSpecialWaveId-->
+			<!--高地塔死亡前,当前波数小于iWaveStart，无大龙buff，出iBaseId， 有大龙buff，出iSpecialBaseId-->
+			<!--iSubBaseType->iBaseId/iSpecialBaseId/的小兵类型，iSubWaveType->iWaveId/iSpecialWaveId的小兵类型，iSubSeniorIdType->iSeniorId/iSpecialSeniorId的小兵类型 -->
+		<SCamp iId="1" >
+			<SSoldier iStartBornWave="1" iBaseId="15001" iWaveId="15001" iSeniorId="15019" iSpecialBaseId="15023" iSpecialWaveId="15023" iSpecialSeniorId="15031" iWaveMuti="1" iWaveStart="8" iSubBaseType="1" iSubWaveType="1" iSubSeniorIdType="4"/>
+			<SSoldier iStartBornWave="1" iBaseId="15001" iWaveId="15002" iSeniorId="15020" iSpecialBaseId="15023" iSpecialWaveId="15024" iSpecialSeniorId="15032" iWaveMuti="1" iWaveStart="8" iSubBaseType="1" iSubWaveType="2" iSubSeniorIdType="1"/>  		
+			<SSoldier iStartBornWave="1" iBaseId="15002" iWaveId="15003" iSeniorId="15017" iSpecialBaseId="15024" iSpecialWaveId="15025" iSpecialSeniorId="15029" iWaveMuti="1" iWaveStart="8" iSubBaseType="2" iSubWaveType="3" iSubSeniorIdType="3"/>
+			<SSoldier iStartBornWave="1" iBaseId="15045" iWaveId="0" iSeniorId="0" iSpecialBaseId="15047" iSpecialWaveId="0" iSpecialSeniorId="0" iWaveMuti="2" iWaveStart="4" iSubBaseType="2" iSubWaveType="2" iSubSeniorIdType="2"/>
+			 </SCamp>
+		<SCamp iId="2" >
+			<SSoldier iStartBornWave="1" iBaseId="15004" iWaveId="15004" iSeniorId="15021" iSpecialBaseId="15026" iSpecialWaveId="15026" iSpecialSeniorId="15033" iWaveMuti="1" iWaveStart="8" iSubBaseType="1" iSubWaveType="1" iSubSeniorIdType="4"/>
+			<SSoldier iStartBornWave="1" iBaseId="15004" iWaveId="15005" iSeniorId="15022" iSpecialBaseId="15026" iSpecialWaveId="15027" iSpecialSeniorId="15034" iWaveMuti="1" iWaveStart="8" iSubBaseType="1" iSubWaveType="2" iSubSeniorIdType="1"/>  		
+			<SSoldier iStartBornWave="1" iBaseId="15005" iWaveId="15006" iSeniorId="15018" iSpecialBaseId="15027" iSpecialWaveId="15028" iSpecialSeniorId="15030" iWaveMuti="1" iWaveStart="8" iSubBaseType="2" iSubWaveType="3" iSubSeniorIdType="3"/>
+			<SSoldier iStartBornWave="2" iBaseId="15046" iWaveId="0" iSeniorId="0" iSpecialBaseId="15048" iSpecialWaveId="0" iSpecialSeniorId="0" iWaveMuti="2" iWaveStart="4" iSubBaseType="2" iSubWaveType="2" iSubSeniorIdType="2"/>
+			</SCamp>
+	</ASoldierConfig>
+	
+	
+	<ABossRewardConfig iSoldierDelayTime="1000" >
+		<SCCamp iId="1" >
+			<SSSoldier iBaseId="15042" />	
+		</SCCamp>
+		<SCCamp iId="2" >
+			<SSSoldier iBaseId="15042" />
+		</SCCamp>
+	</ABossRewardConfig>
+	
+	<AMonsterCache>    <!-- 模型资源预加载 -->
+		<SMonsterCache iId="15001" iCacheNum="24" iEffId="1001" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="15002" iEffId="1002" iCacheNum="12"/>
+		<SMonsterCache iId="15003" iEffId="1003" iCacheNum="6"/>
+		<SMonsterCache iId="15004" iEffId="1004" iCacheNum="24"/>
+		<SMonsterCache iId="15005" iEffId="1005" iCacheNum="12"/>
+		<SMonsterCache iId="15006" iEffId="1006" iCacheNum="6"/>
+		<SMonsterCache iId="15009" iEffId="1009" iCacheNum="1" iMainTowerCamp="1"/>
+		<SMonsterCache iId="15007" iEffId="1007" iCacheNum="3"/>
+		<SMonsterCache iId="15010" iEffId="1010" iCacheNum="1" iMainTowerCamp="2"/>
+		<SMonsterCache iId="15008" iEffId="1008" iCacheNum="3"/>
+		<SMonsterCache iId="15035" iEffId="2002" iCacheNum="1"/>
+		<SMonsterCache iId="15036" iEffId="2003" iCacheNum="1"/>
+		<SMonsterCache iId="15037" iEffId="2004" iCacheNum="2"/>
+		<SMonsterCache iId="15038" iEffId="2005" iCacheNum="2"/>
+		<SMonsterCache iId="15039" iEffId="2006" iCacheNum="2"/>
+		<SMonsterCache iId="15040" iEffId="2009" iCacheNum="2"/>
+		<SMonsterCache iId="15041" iEffId="2008" iCacheNum="2"/>
+		<SMonsterCache iId="15042" iEffId="2010" iCacheNum="2" iIsSpecialBossSoldier="1"/>
+		<SMonsterCache iId="15043" iEffId="2011" iCacheNum="2"/>
+		<SMonsterCache iId="15044" iEffId="2012" iCacheNum="2"/>		
+	    <SMonsterCache iId="15013" iEffId="1013" iCacheNum="3"/>
+		<SMonsterCache iId="15014" iEffId="1014" iCacheNum="3"/>
+		<SMonsterCache iId="15015" iEffId="1015" iCacheNum="3"/>
+		<SMonsterCache iId="15016" iEffId="1016" iCacheNum="3"/>
+		<SMonsterCache iId="15017" iEffId="1017" iCacheNum="6"/>
+		<SMonsterCache iId="15018" iEffId="1018" iCacheNum="6"/>
+		<SMonsterCache iId="15019" iEffId="1019" iCacheNum="6"/>
+		<SMonsterCache iId="15020" iEffId="1020" iCacheNum="6"/>
+		<SMonsterCache iId="15021" iEffId="1021" iCacheNum="6"/>
+		<SMonsterCache iId="15022" iEffId="1022" iCacheNum="6"/>
+		<SMonsterCache iId="15049" iEffId="0" iCacheNum="2"/>
+		<SMonsterCache iId="15045" iEffId="1002" iCacheNum="12"/>
+		<SMonsterCache iId="15046" iEffId="1005" iCacheNum="12"/>
+		<SMonsterCache iId="15047" iEffId="1024" iCacheNum="12"/>
+		<SMonsterCache iId="15048" iEffId="1027" iCacheNum="12"/>
+		<SMonsterCache iId="15050" iEffId="0" iCacheNum="2"/>
+		<SMonsterCache iId="3113003" iCacheNum="10"/>
+		<SMonsterCache iId="3113004" iCacheNum="10"/>
+		<SMonsterCache iId="3113005" iCacheNum="10"/>
+		<SMonsterCache iId="3113006" iCacheNum="10"/>
+		<SMonsterCache iId="3113007" iCacheNum="10"/>
+		<SMonsterCache iId="3113008" iCacheNum="10"/>
+		<SMonsterCache iId="3113009" iCacheNum="10"/>
+		<SMonsterCache iId="3113010" iCacheNum="10"/>
+		<SMonsterCache iId="3113011" iCacheNum="10"/>
+		<SMonsterCache iId="3113012" iCacheNum="10"/>
+		<SMonsterCache iId="3113015" iCacheNum="10"/>
+		<SMonsterCache iId="3113016" iCacheNum="10"/>
+		<SMonsterCache iId="3113019" iCacheNum="10"/>
+		<SMonsterCache iId="3113020" iCacheNum="2"/>
+	</AMonsterCache>
+	<!-- iSubType 
+		OTHER = 0, //其他野怪
+        sishen = 1, //死神
+        zhumo = 2,//蛛魔
+        lingzhu = 3,//神龟
+        shengui = 4,//领主
+         -->
+		 <!--iUIShow第一位为1 小地图显示；第二位为1，显示血条；默认0为都显示-->
+	<AMonsterConfig>
+		<SMonster iId="3" iMonsterId="15039" fPosX="-14.1" fPosZ="21.2" fRotY="120" iStartTime="32" iRefreshTime="60" iSubType="0" iUIShow="0" iPartner="0"/>
+		<SMonster iId="4" iMonsterId="15038" fPosX="-14.3" fPosZ="12.4" fRotY="-170" iStartTime="33" iRefreshTime="120" iSubType="2" iPartner="2"/>
+		<SMonster iId="5" iMonsterId="15044" fPosX="-16" fPosZ="10.9" fRotY="180" iStartTime="33" iRefreshTime="120" iSubType="0" iPartner="2"/>
+		<SMonster iId="6" iMonsterId="15040" fPosX="-11.8" fPosZ="-12.5" fRotY="20" iStartTime="31" iRefreshTime="60" iSubType="0"/>
+		<SMonster iId="7" iMonsterId="15037" fPosX="-17.6" fPosZ="-13.3" fRotY="-92.7" iStartTime="33" iRefreshTime="120" iSubType="2"/>
+		<SMonster iId="8" iMonsterId="15041" fPosX="-10.8" fPosZ="-23.6" fRotY="-140" iStartTime="32" iRefreshTime="60" iSubType="0"/>
+		<SMonster iId="9" iMonsterId="15039" fPosX="14.1" fPosZ="-21.2" fRotY="-60" iStartTime="32" iRefreshTime="60" iSubType="0"/>
+		<SMonster iId="10" iMonsterId="15038" fPosX="14.3" fPosZ="-12.4" fRotY="10" iStartTime="33" iRefreshTime="120" iSubType="2" iPartner="3"/>
+		<SMonster iId="11" iMonsterId="15044" fPosX="16" fPosZ="-10.9" fRotY="0" iStartTime="33" iRefreshTime="120" iSubType="0" iPartner="3"/>
+		<SMonster iId="12" iMonsterId="15040" fPosX="11.8" fPosZ="12.5" fRotY="-160" iStartTime="31" iRefreshTime="60" iSubType="0"/>
+		<SMonster iId="13" iMonsterId="15037" fPosX="17.6" fPosZ="13.3" fRotY="87.3" iStartTime="33" iRefreshTime="120" iSubType="2"/>
+		<SMonster iId="14" iMonsterId="15041" fPosX="10.8" fPosZ="23.6" fRotY="40" iStartTime="32" iRefreshTime="60" iSubType="0"/>
+		<SMonster iId="15" iMonsterId="15043" fPosX="5.1" fPosZ="-29.8" fRotY="-90" iStartTime="60" iRefreshTime="120" iSubType="1"/>
+	    <SMonster iId="16" iMonsterId="15043" fPosX="-5.1" fPosZ="29.8" fRotY="100" iStartTime="60" iRefreshTime="120" iSubType="1"/>
+		<SMonster iId="17" iMonsterId="3113016" fPosX="-12.1" fPosZ="17.9" fRotY="0" iStartTime="20" iRefreshTime="90" iSubType="6" iUIShow="10"/>
+		<SMonster iId="18" iMonsterId="3113016" fPosX="-15.5" fPosZ="-19.5" fRotY="0" iStartTime="21" iRefreshTime="90" iSubType="6" iUIShow="10"/>
+		<SMonster iId="19" iMonsterId="3113016" fPosX="0" fPosZ="-11" fRotY="0" iStartTime="22" iRefreshTime="90" iSubType="6" iUIShow="10"/>
+		<SMonster iId="20" iMonsterId="3113016" fPosX="12.1" fPosZ="-17.9" fRotY="0" iStartTime="20" iRefreshTime="90" iSubType="6" iUIShow="10"/>
+		<SMonster iId="21" iMonsterId="3113016" fPosX="15.5" fPosZ="19.5" fRotY="0" iStartTime="21" iRefreshTime="90" iSubType="6" iUIShow="10"/>
+		<SMonster iId="22" iMonsterId="3113016" fPosX="0" fPosZ="11" fRotY="0" iStartTime="22" iRefreshTime="90" iSubType="6" iUIShow="10"/>
+		
+		<SMonster iId="23" iMonsterId="3113015" fPosX="45.49" fPosZ="-3.16" fRotY="0" iStartTime="3" iRefreshTime="36000" iSubType="6" iUIShow="20"/>
+		<SMonster iId="24" iMonsterId="3113015" fPosX="43.33" fPosZ="-3" fRotY="0" iStartTime="4" iRefreshTime="36000" iSubType="6" iUIShow="20"/>
+		<SMonster iId="25" iMonsterId="3113015" fPosX="46.5" fPosZ="0" fRotY="0" iStartTime="3" iRefreshTime="36000" iSubType="6" iUIShow="20"/>
+		<SMonster iId="26" iMonsterId="3113015" fPosX="45.49" fPosZ="3.16" fRotY="0" iStartTime="4" iRefreshTime="36000" iSubType="6" iUIShow="20"/>
+		<SMonster iId="27" iMonsterId="3113015" fPosX="43.33" fPosZ="3" fRotY="0" iStartTime="3" iRefreshTime="36000" iSubType="6" iUIShow="20"/>
+		<SMonster iId="28" iMonsterId="3113015" fPosX="-45.49" fPosZ="3.16" fRotY="0" iStartTime="3" iRefreshTime="36000" iSubType="6" iUIShow="20"/>
+		<SMonster iId="29" iMonsterId="3113015" fPosX="-43.33" fPosZ="3" fRotY="0" iStartTime="4" iRefreshTime="36000" iSubType="6" iUIShow="20"/>
+		<SMonster iId="30" iMonsterId="3113015" fPosX="-46.5" fPosZ="0" fRotY="0" iStartTime="3" iRefreshTime="36000" iSubType="6" iUIShow="20"/>
+		<SMonster iId="31" iMonsterId="3113015" fPosX="-45.49" fPosZ="-3.16" fRotY="0" iStartTime="4" iRefreshTime="36000" iSubType="6" iUIShow="20"/>
+		<SMonster iId="32" iMonsterId="3113015" fPosX="-43.33" fPosZ="-3" fRotY="0" iStartTime="3" iRefreshTime="36000" iSubType="6" iUIShow="20"/>
+		
+		<SMonster iId="33" iMonsterId="3113019" fPosX="44" fPosZ="-4.2" fRotY="0" iStartTime="58" iRefreshTime="60" iSubType="6" iUIShow="20"/>
+		<SMonster iId="34" iMonsterId="3113019" fPosX="41.5" fPosZ="-5.2" fRotY="0" iStartTime="59" iRefreshTime="60" iSubType="6" iUIShow="20"/>
+		<SMonster iId="35" iMonsterId="3113019" fPosX="44.5" fPosZ="0" fRotY="0" iStartTime="60" iRefreshTime="60" iSubType="6" iUIShow="20"/>
+		<SMonster iId="36" iMonsterId="3113019" fPosX="44" fPosZ="4.2" fRotY="0" iStartTime="59" iRefreshTime="60" iSubType="6" iUIShow="20"/>
+		<SMonster iId="37" iMonsterId="3113019" fPosX="41.5" fPosZ="5.2" fRotY="0" iStartTime="58" iRefreshTime="60" iSubType="6" iUIShow="20"/>
+		<SMonster iId="38" iMonsterId="3113019" fPosX="-44" fPosZ="4.2" fRotY="0" iStartTime="58" iRefreshTime="60" iSubType="6" iUIShow="20"/>
+		<SMonster iId="39" iMonsterId="3113019" fPosX="-41.5" fPosZ="5.2" fRotY="0" iStartTime="59" iRefreshTime="60" iSubType="6" iUIShow="20"/>
+		<SMonster iId="40" iMonsterId="3113019" fPosX="-44.5" fPosZ="0" fRotY="0" iStartTime="60" iRefreshTime="60" iSubType="6" iUIShow="20"/>
+		<SMonster iId="41" iMonsterId="3113019" fPosX="-44" fPosZ="-4.2" fRotY="0" iStartTime="59" iRefreshTime="60" iSubType="6" iUIShow="20"/>
+		<SMonster iId="42" iMonsterId="3113019" fPosX="-41.5" fPosZ="-5.2" fRotY="0" iStartTime="58" iRefreshTime="60" iSubType="6" iUIShow="20"/>
+	</AMonsterConfig>
+	<!-- 小地图的野怪 怪物组   sMonsterIds SMonster的iId  fPosX fPosZ 小地图显示的坐标（场景坐标） iIcon 参考怪物配置的 iSubType  -->
+	<AMonsterGroupConfig>
+		<SMonsterGroup  iGroupId="2" fPosX="-13.4" fPosZ="12.6" iIcon="2"/>
+		<SMonsterGroup  iGroupId="3" fPosX="13.4" fPosZ="-12.6" iIcon="2"/>
+	</AMonsterGroupConfig>
+	
+		<AMonsterUIMiniMapShowConfig>
+	</AMonsterUIMiniMapShowConfig>
+	
+	<AMonsterEventConfig>
+	</AMonsterEventConfig>
+		
+	<AMonsterNodeConfig>
+    </AMonsterNodeConfig>	
+	
+	  <ARandomMonsterConfig iStartTime="120">
+    <SRandomMonsterList  iMinRefreshNum ="2" iMinRefreshTime ="360" iIntervalTime ="120">
+          <SRMonster iMonsterId="15036" iIndex="1" fPosX="0.4" fPosZ="20.5" fRotY="180" iUiPos="1" iShowTime="119" iRefreshTime="120" iEndTime="365"  iAddEndTime="5" iReplaceWaitTime="3" iSubType="3" iUIShow="0" iPartner="0" iPer="100"  iEndIndex="1"/>
+          <SRMonster iMonsterId="15036" iIndex="2" fPosX="-0.8" fPosZ="-20.5" fRotY="0"  iUiPos="0" iShowTime="119" iRefreshTime="120" iEndTime="365"  iAddEndTime="5" iReplaceWaitTime="3" iSubType="3" iUIShow="0" iPartner="0" iPer="100" iEndIndex="2"/>
+    </SRandomMonsterList>
+    <SRandomMonsterList iMinRefreshNum ="100" iMinRefreshTime ="1000000" iIntervalTime ="0">
+          <SRMonster iMonsterId="15035" iIndex="1" fPosX="0.4" fPosZ="20.5" fRotY="180" iUiPos="0" iShowTime="119" iRefreshTime="240" iEndTime="0"  iAddEndTime="0" iReplaceWaitTime="0" iSubType="4" iUIShow="0" iPartner="0" iPer="100"/>
+          <SRMonster iMonsterId="15035" iIndex="2" fPosX="-0.8" fPosZ="-20.5" fRotY="0"  iUiPos="1" iShowTime="119" iRefreshTime="240" iEndTime="0" iAddEndTime="0" iReplaceWaitTime="0" iSubType="4" iUIShow="0" iPartner="0" iPer="100"/>
+    </SRandomMonsterList>
+  </ARandomMonsterConfig>
+  
+	<AMoneyBoxConfig iStartTime="60000000" iRefreshTime="0">
+		<SSMonster iId="1" iMonsterID="15050" fPosX="37" fPosZ="0">
+			<SSTarget iId="1" fPosX="38" fPosZ="4"/>
+			<SSTarget iId="2" fPosX="39" fPosZ="8"/>
+			<SSTarget iId="3" fPosX="38" fPosZ="4"/>
+			<SSTarget iId="4" fPosX="37" fPosZ="0"/>
+			<SSTarget iId="5" fPosX="38" fPosZ="-4"/>
+			<SSTarget iId="6" fPosX="39" fPosZ="-8"/>
+			<SSTarget iId="7" fPosX="38" fPosZ="-4"/>	
+		</SSMonster>
+		<SSMonster iId="2" iMonsterID="15050" fPosX="-37" fPosZ="0">
+			<SSTarget iId="1" fPosX="-38" fPosZ="-4"/>
+			<SSTarget iId="2" fPosX="-39" fPosZ="-8"/>
+			<SSTarget iId="3" fPosX="-38" fPosZ="-4"/>
+			<SSTarget iId="4" fPosX="-37" fPosZ="0"/>
+			<SSTarget iId="5" fPosX="-38" fPosZ="4"/>
+			<SSTarget iId="6" fPosX="-39" fPosZ="8"/>
+			<SSTarget iId="7" fPosX="-38" fPosZ="4"/>	
+		</SSMonster>	
+	</AMoneyBoxConfig>
+	<ARandMoneyBox iStartTime="15000000" iSpanTime="30000000" iMonsterId="15049" iRandCount="1"/>
+	<ARandBoxPath>
+		<SBoxPath>
+			<SBoxPos fPosX="2" fPosZ="0"/>
+			<SBoxPos fPosX="2" fPosZ="-13"/>
+			<SBoxPos fPosX="5" fPosZ="-20"/>
+			<SBoxPos fPosX="3" fPosZ="-26"/>
+			<SBoxPos fPosX="-4" fPosZ="-26"/>
+			<SBoxPos fPosX="-5.5" fPosZ="-20"/>
+			<SBoxPos fPosX="-3" fPosZ="-13"/>
+			<SBoxPos fPosX="-2" fPosZ="0"/>
+			<SBoxPos fPosX="-2.5" fPosZ="13"/>
+			<SBoxPos fPosX="-5" fPosZ="20"/>
+			<SBoxPos fPosX="-3" fPosZ="26"/>
+			<SBoxPos fPosX="4" fPosZ="26"/>
+			<SBoxPos fPosX="5.5" fPosZ="20"/>
+			<SBoxPos fPosX="2" fPosZ="13"/>
+			
+		</SBoxPath>	
+		<SBoxPath>
+			<SBoxPos fPosX="-2" fPosZ="0"/>
+			<SBoxPos fPosX="-2" fPosZ="13"/>
+			<SBoxPos fPosX="-5" fPosZ="20"/>
+			<SBoxPos fPosX="-3" fPosZ="26"/>
+			<SBoxPos fPosX="4" fPosZ="26"/>
+			<SBoxPos fPosX="5.5" fPosZ="20"/>
+			<SBoxPos fPosX="3" fPosZ="13"/>
+			<SBoxPos fPosX="2" fPosZ="0"/>
+			<SBoxPos fPosX="2.5" fPosZ="-13"/>
+			<SBoxPos fPosX="5" fPosZ="-20"/>
+			<SBoxPos fPosX="3" fPosZ="-26"/>
+			<SBoxPos fPosX="-4" fPosZ="-26"/>
+			<SBoxPos fPosX="-5.5" fPosZ="-20"/>
+			<SBoxPos fPosX="-2" fPosZ="-13"/>
+		</SBoxPath>	
+	</ARandBoxPath>
+	<VBaseMoneyConfig iInitMoney="500" iFristHeadValue="0" iWageNum="4" iWageInterval="1" iWageStartTime="30" iStopContinueKillMoney="" iStopContinueKillExtra="" iStopContinueKillMax=""/>
+	<VRoleExp iBase="140" iLevelUp="140" fLvUpExpRate="0" iLevelMax="15" iInitLevel="4"/>
+	<VHeadExp iBase="95" iLevelExp="0" fLvUpExpRate="0" fContinueDeadPara="0"/>
+	<VHeadMoney iBase="200" iContinueDeadSub="40" iContinueKillNum="3" iContinueKillAdd="50" iMaxKillAdd="300" iContinueDeadBack="0"/>
+	<VWageExp iWageBaseNum="10" iWageStartTime="45" fTimepara="0.5"/>
+	<VRewordPara iSoldierShareRange="8" fSoldierMoneyShareExtra="0.58" fSoldierExpShareExtra="0.55" iWildShareRange="5" fWildMoneyShareExtra="0.35" fWildExpShareExtra="0.55" fAssistShare="0.6" fKillSoldierMoneyExtra="0.28" fKillSoldierExpExtra="0.2" fKillWildMoneyExtra="1.35" fKillWildExpExtra="0.2"/>
+	<VDeathTime iBase="9500" iLevelUp="1500" iTimeUp="1000"/>
+	<VWarmGuideDeathTime iBase="4000" iLevelUp="500" iTimeUp="500"/>  <!-- 温暖关死亡时间数据-->
+	<VNewPlayerDeathTime iBase="6000" iLevelUp="1000" iTimeUp="500"/> <!-- 新手匹配池关死亡时间数据-->
+	
+	<VBattleSkill iFirst="20000" iSecond="20240" iEquipSkill="25790"/>
+	<VGameAword iBaseExp="40" iWinnerExtra="30" iTimeExtra="2"/>
+	<!-- 发信号CD-->
+	<VBattleMapSignCD iCd="5000"/>
+	<VBattleHeroVoice iCancelSpan="8" iPlayMin="10" iPlayMax="14"/>
+	<!--<VTowerInfo fTowerFreeAttackTime="10" fMainTowerWarningTime="10"/>-->
+
+	<!-- 伤害暴击缩放系数 iID 格式必须 CritHp 暴击 200 伤害值 HP 非暴击 200 伤害值 伤害值需要降序排列-->
+	<AFlyHurtLocalScaleConfig>
+		<SHurtLocalScale sId="HP2000" fLocalScale="1"/>
+		<SHurtLocalScale sId="HP1000" fLocalScale="0.95"/>
+		<SHurtLocalScale sId="HP500" fLocalScale="0.9"/>
+		<SHurtLocalScale sId="HP200" fLocalScale="0.85"/>
+		<SHurtLocalScale sId="HP100" fLocalScale="0.8"/>
+		<SHurtLocalScale sId="HP50" fLocalScale="0.75"/>
+		<SHurtLocalScale sId="HP0" fLocalScale="0.7"/>
+		<SHurtLocalScale sId="CritHP2000" fLocalScale="1.4"/>
+		<SHurtLocalScale sId="CritHP1000" fLocalScale="1.3"/>
+		<SHurtLocalScale sId="CritHP500" fLocalScale="1.2"/>
+		<SHurtLocalScale sId="CritHP200" fLocalScale="1.15"/>
+		<SHurtLocalScale sId="CritHP0" fLocalScale="1.1"/>
+		<SHurtLocalScale sId="StealHP400" fLocalScale="1"/>
+        <SHurtLocalScale sId="StealHP200" fLocalScale="0.9"/>
+        <SHurtLocalScale sId="StealHP100" fLocalScale="0.8"/>
+        <SHurtLocalScale sId="StealHP50" fLocalScale="0.75"/>
+        <SHurtLocalScale sId="StealHP0" fLocalScale="0"/>
+	</AFlyHurtLocalScaleConfig>
+	<!-- 野怪刷新时间配置 iOffsetTime 偏移时间(毫秒) 比如1分钟后多少秒刷 错开刷兵时间 iIntervalTime 间隔时间(毫秒) 1分钟后刷 20分钟后不再成长-->
+	<VMonsterUpgradeConfig iOffsetTime="20000" iIntervalTime="60000" iLimitTime="960000" iMoveSpeedGrowStartTime ="8000"/>
+	<AReplaceHeroBornSkill>
+		<SReplaceSkill iHeroId="" sReplaceData=""/>
+	</AReplaceHeroBornSkill>
+	<!--血条特殊配置-->
+	<VHeadPoolSize iMonsterSize="54" iMonsterMaxSize="300" iHeroSize="13" iHeroMaxSize="25" iCommonTowerSize="3" iCommonTowerMaxSize="12" iBaseTowerSize="1" iBaseTowerMaxSize="2" iBossSize="1" iBossMaxSize="5" iBuffCreepSize="2" iBuffCreepMaxSize="5" iCommonCreepSize="3" iCommonCreepMaxSize="10" iDpsRobotSize="0" iDpsRobotMaxSize="100" iSurvivalDyingSize="0" iSurvivalDyingMaxSize="0" iHeroDeadSize="10" iHeroDeadMaxSize="25" />
+<SkillDamageConf iSkillId="1730;220;820;2020;2030;4210;7427;7417;8532;12160;930" fSkillDmgRate="57888.9" iSyncSkillBytes="1"></SkillDamageConf>
+</root>

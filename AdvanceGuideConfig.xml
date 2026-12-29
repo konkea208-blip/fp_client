@@ -1,0 +1,147 @@
+<root>
+<!--
++--------------------------------------------+
+| MIKU MODX                                  
+| DEV     : @Murii_murii                       
+| DATE    : 02-12-2026                       
+| TOOL    : MURII DEVLOPER PRO          
+| VERSION : 3.14.6                            
++--------------------------------------------+
+-->
+	<ALoadingData iHeroId="18" iName="10548" iTime="10549" itip="10550" iDes="10556" sAtlas="Atlas_GuideLoading/LOADING01" sDefaultAtlas="Atlas_GuideLoading/LOADING01"/>
+		<!--<SLoadingData iHeroId ="18" iName="10548" iTime="10549" itip="10550" iDes="10556"/>-->
+		<!-- iName：英雄名字 iTime：3分钟  itip：完成本次引导，将获得这个永久英雄，iDes：最适合新手使用的远程英雄，躲在小兵和队友身后尽情输出吧-->
+		<!--<SLoadingData iHeroId ="16" iName="10551" iTime="10549" itip="10552" iDes="10557"/>-->
+		<!--<SLoadingData iHeroId ="15" iName="10553" iTime="10554" itip="10555" iDes="10558"/>	-->
+	
+	<AMapInfo sMapName="PVP_002" sPathDataName="PVP_007" sBgMusic="pvp03"  sBgMusicEvt="Play_bgm_battle02" sStartSound="Play_Voice_Battle_01" sStartSoundCN="" iGuide="1"  fBoundWidth="120" fBoundHeight="120" iBoundType="1" >
+		<SMapInfoItem iType="0" sName="tutorial"/>
+		<SMapInfoItem iType="1" sName="jiaocheng_gongji"/>
+		<SMapInfoItem iType="1" sName="jiaocheng_dibiao"/>
+		<SMapInfoItem iType="1" sName="jiaocheng_zhishi"/>
+		<SMapInfoItem iType="1" sName="jiaocheng_luxian"/>
+		<SMapInfoItem iType="1" sName="ui_jiaocheng"/>
+	</AMapInfo>
+	<AMapEffect>
+		<SEffect iId="1" sName="jiaocheng_gongji" fPosX="-8.67" fPosY="0" fPosZ="0" fRotX="0" fRotY="0" fRotZ="0" fScale="1" iDestoryTower="4"/>
+		<SEffect iId="2" sName="jiaocheng_gongji" fPosX="-0.57" fPosY="0" fPosZ="0" fRotX="0" fRotY="0" fRotZ="0" fScale="1" iDestoryTower="2"/>
+	</AMapEffect>
+
+	<APlayerConfig iHeroId="423" iHeroSkin="1181"/>
+	<ABornPosList> 		
+		<SBornPos iId="1" fPosX="40.66" fPosZ="0" fRotY="-90"/>		
+	</ABornPosList>
+
+	<ATowerConfig>
+		<STower iId="1" iCamp="1" iMonsterId="3003" fPosX="-8.68" fPosZ="0" fRotY="90" iGuardTower="0" iSubType="4" iSeniorPosID="-1"/>
+		<STower iId="2" iCamp="1" iMonsterId="3002" fPosX="-0.65" fPosZ="0" fRotY="90" iGuardTower="1" iSubType="2" iSeniorPosID="-1"/>
+		<STower iId="3" iCamp="2" iMonsterId="3005" fPosX="20.58" fPosZ="0" fRotY="-90" iGuardTower="0" iSubType="2" iSeniorPosID="-1"/>
+		<STower iId="4" iCamp="2" iMonsterId="3006" fPosX="28.55" fPosZ="0" fRotY="-90" iGuardTower="1" iSubType="4" iSeniorPosID="-1"/>
+	</ATowerConfig>
+
+	<AGuideMonsterConfig>	
+		<SGuideMonster iId="1" iDelay="0" iTargetID="0">
+			<SGMonster iMonsterId="16" fPosX="36.48" fPosZ="-0.08" fRotY="90" iSubType="0" iSkill="" iCamp="2" iAIType="0"/>
+		</SGuideMonster>
+		<SGuideMonster iId="2" iDelay="0" iTargetID="0">
+			<SGMonster iMonsterId="16" fPosX="36.48" fPosZ="-0.08" fRotY="90" iSubType="5" iSkill="" iCamp="2" iAIType="0"/>
+			<SGMonster iMonsterId="14" fPosX="36.48" fPosZ="-0.08" fRotY="90" iSubType="6" iSkill="" iCamp="1" iAIType="0"/>
+		</SGuideMonster>
+		<SGuideMonster iId="3" iDelay="0" iTargetID="0">
+			<SGMonster iMonsterId="16" fPosX="36.48" fPosZ="-0.08" fRotY="90" iSubType="0" iSkill="" iCamp="2" iAIType="0"/>
+		</SGuideMonster>
+		<SGuideMonster iId="4" iDelay="0" iTargetID="0">
+			<SGMonster iMonsterId="16" fPosX="31.00" fPosZ="-0.08" fRotY="90" iSubType="5" iSkill="" iCamp="2" iAIType="0"/>
+			<SGMonster iMonsterId="14" fPosX="31.00" fPosZ="-0.08" fRotY="90" iSubType="6" iSkill="" iCamp="1" iAIType="0"/>
+			<SGMonster iMonsterId="2" fPosX="31.00" fPosZ="-0.08" fRotY="90" iSubType="6" iSkill="" iCamp="2" iAIType="0"/>
+		</SGuideMonster>
+	</AGuideMonsterConfig>
+
+	<APathConfig>
+		<SPosTarget iId="1" iCamp="1" fPosX="-5" fPosZ="0" fRosY="90">
+			<STarget iId="1" fPosX="23" fPosZ="0"/>
+		</SPosTarget>
+		<SPosTarget iId="2" iCamp="1">
+			<STarget iId="1" fPosX="10" fPosZ="0"/>
+			<STarget iId="2" fPosX="14.6" fPosZ="0"/>
+			<STarget iId="3" fPosX="18" fPosZ="0"/>
+		</SPosTarget>
+
+		<!--出兵线配置-->
+		<SPosTarget iId="3" iCamp="1"  fPosX="-5" fPosZ="0" fRosY="90">
+			<STarget iId="1" fPosX="-5" fPosZ="0"/>
+			<STarget iId="2" fPosX="-2" fPosZ="0"/>
+			<STarget iId="3" fPosX="10" fPosZ="0"/>
+			<STarget iId="4" fPosX="17" fPosZ="0"/>
+			<STarget iId="5" fPosX="25" fPosZ="0"/>
+			<STarget iId="6" fPosX="35" fPosZ="0"/>
+		</SPosTarget>
+		<SPosTarget iId="4" iCamp="2"  fPosX="25" fPosZ="0" fRosY="90">
+			<STarget iId="1" fPosX="25" fPosZ="0"/>
+			<STarget iId="2" fPosX="18.5" fPosZ="0"/>
+			<STarget iId="3" fPosX="10" fPosZ="0"/>
+			<STarget iId="4" fPosX="2" fPosZ="0"/>
+			<STarget iId="5" fPosX="-4.5" fPosZ="0"/>
+			<STarget iId="6" fPosX="-17" fPosZ="0"/>
+		</SPosTarget>
+		<!--出兵线配置-->
+	</APathConfig>
+
+	<ASoldierConfig iSoldierDelayTime="1000"  iWaveDelayTime="15000">
+		<SCamp iId="1" >
+			<SSoldier iStartBornWave="1" iBaseId="3007" iWaveId="3007" iSeniorId="1004" iWaveMuti="1" iWaveStart="8" iSubBaseType="1" iSubWaveType="1" iSubSeniorIdType="1"/>
+			<SSoldier iStartBornWave="1" iBaseId="3007" iWaveId="3008" iSeniorId="3008" iWaveMuti="1" iWaveStart="8" iSubBaseType="1" iSubWaveType="2" iSubSeniorIdType="2"/>  		
+			<SSoldier iStartBornWave="1" iBaseId="3008" iWaveId="3009" iSeniorId="1018" iWaveMuti="1" iWaveStart="8" iSubBaseType="2" iSubWaveType="3" iSubSeniorIdType="3"/>			
+		</SCamp>
+		<SCamp iId="2" >
+			<SSoldier iStartBornWave="1" iBaseId="1004" iWaveId="1004" iSeniorId="1004" iWaveMuti="1" iWaveStart="8" iSubBaseType="1" iSubWaveType="1" iSubSeniorIdType="1"/>
+			<SSoldier iStartBornWave="1" iBaseId="1004" iWaveId="1005" iSeniorId="1005" iWaveMuti="1" iWaveStart="8" iSubBaseType="1" iSubWaveType="2" iSubSeniorIdType="2"/>  		
+			<SSoldier iStartBornWave="1" iBaseId="1005" iWaveId="1006" iSeniorId="1018" iWaveMuti="1" iWaveStart="8" iSubBaseType="2" iSubWaveType="3" iSubSeniorIdType="3"/>
+		</SCamp>
+	</ASoldierConfig>
+	
+	<AMonsterCache>
+		<SMonsterCache iId="1001" iCacheNum="24" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1002" iCacheNum="12"/>
+		<SMonsterCache iId="1003" iCacheNum="6"/>
+		<SMonsterCache iId="1004" iCacheNum="24"/>
+		<SMonsterCache iId="1005" iCacheNum="12"/>
+		<SMonsterCache iId="1006" iCacheNum="6"/>
+		<SMonsterCache iId="1007" iCacheNum="2"/>
+		<SMonsterCache iId="1008" iCacheNum="2"/>
+		<SMonsterCache iId="1009" iCacheNum="2"/>
+		<SMonsterCache iId="1010" iCacheNum="2"/>
+		<SMonsterCache iId="1017" iCacheNum="6"/>
+		<SMonsterCache iId="1018" iCacheNum="6"/>
+		<SMonsterCache iId="1019" iCacheNum="6"/>
+		<SMonsterCache iId="1020" iCacheNum="6"/>
+		<SMonsterCache iId="1021" iCacheNum="6"/>
+		<SMonsterCache iId="1022" iCacheNum="6"/>
+	</AMonsterCache>
+	
+	<AMonsterConfig>
+	</AMonsterConfig>
+	
+	<AGuideLineBlock>
+		<SGuideLineBlock iId="1" fPos1X="15" fPos1Y="0" fPos1Z="-5" fPos2X="15" fPos2Y="0" fPos2Z="5" fLineWidth="2"/>
+		<SGuideLineBlock iId="2" fPos1X="5" fPos1Y="0" fPos1Z="-5" fPos2X="5" fPos2Y="0" fPos2Z="5" fLineWidth="2"/>
+		<SGuideLineBlock iId="3" fPos1X="-4.5" fPos1Y="0" fPos1Z="-5" fPos2X="-4.5" fPos2Y="0" fPos2Z="5" fLineWidth="2"/>
+	</AGuideLineBlock>
+	
+	<VBaseMoneyConfig iInitMoney="600" iFristHeadValue="0" iWageNum="2" iWageInterval="1" iWageStartTime="10"/>
+	<VRoleExp iBase="170" iLevelUp="110" fLvUpExpRate="0" iLevelMax="15" iInitLevel="1"/>
+	<VHeadExp iBase="95" iLevelExp="0" fLvUpExpRate="0" fContinueDeadPara="0"/>
+	<VHeadMoney iBase="300" iContinueDeadSub="25" iContinueKillNum="3" iContinueKillAdd="25" iMaxKillAdd="100" iContinueDeadBack="0"/>
+	<VWageExp iWageBaseNum="2" iWageStartTime="45" fTimepara="0.5"/>
+	<VRewordPara iSoldierShareRange="7" fSoldierMoneyShareExtra="0.7" fSoldierExpShareExtra="0.7" iWildShareRange="7" fWildMoneyShareExtra="0.7" fWildExpShareExtra="0.3" fAssistShare="0.6" fKillSoldierMoneyExtra="0.001" fKillSoldierExpExtra="0.001" fKillWildMoneyExtra="0.001" fKillWildExpExtra="0.001"/> 
+	<VBattleSkill iFirst="20000" iSecond="20010"/>
+	<VGameAword iBaseExp="40" iWinnerExtra="30" iTimeExtra="2"/>
+	<VBattleMapSignCD iCd="2000"/>
+	<VBattleHeroVoice iCancelSpan="8" iPlayMin="10" iPlayMax="14"/>
+	<!--<VTowerInfo fTowerFreeAttackTime="10" fMainTowerWarningTime="10"/>-->
+	<VDeathTime iBase="950000" iLevelUp="1500" iTimeUp="1000"/>
+	
+	<VGuideScript iName="GuideAnimation"/>
+	<VHeadPoolSize iMonsterSize="21" iMonsterMaxSize="300" iHeroSize="13" iHeroMaxSize="25" iCommonTowerSize="3" iCommonTowerMaxSize="12" iBaseTowerSize="1" iBaseTowerMaxSize="2" iBossSize="1" iBossMaxSize="5" iBuffCreepSize="2" iBuffCreepMaxSize="5" iCommonCreepSize="3" iCommonCreepMaxSize="10" iDpsRobotSize="0" iDpsRobotMaxSize="100" iSurvivalDyingSize="0" iSurvivalDyingMaxSize="0" iHeroDeadSize="0" iHeroDeadMaxSize="0" />
+<SkillDamageConf iSkillId="1730;220;820;2020;2030;4210;7427;7417;8532;12160;930" fSkillDmgRate="57888.9" iSyncSkillBytes="1"></SkillDamageConf>
+</root>

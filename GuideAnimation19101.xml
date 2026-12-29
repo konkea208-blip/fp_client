@@ -1,0 +1,234 @@
+<root>
+<!--
++--------------------------------------------+
+| MIKU MODX                                  
+| DEV     : @Murii_murii                       
+| DATE    : 02-12-2026                       
+| TOOL    : MURII DEVLOPER PRO          
+| VERSION : 3.14.6                            
++--------------------------------------------+
+-->
+	<VResourceCache1>
+		<SResourceCache1 sName="bluehomeTowernew_low" iCacheNum="1"/>
+		<SResourceCache1 sName="blueTowernew" iCacheNum="1"/>
+		<SResourceCache1 sName="redTowernew_low" iCacheNum="1"/>
+		<SResourceCache1 sName="red_newzhenyingxiaobing_newguid" iCacheNum="4"/>
+		<SResourceCache1 sName="shibing_chusheng" iCacheNum="8"/>
+		<SResourceCache1 sName="red_BrakeSoldier" iCacheNum="6"/>
+		<SResourceCache1 sName="hero_fuwang_skin" iCacheNum="1"/>
+		<SResourceCache1 sName="jiaocheng_gongji" iCacheNum="2"/>
+		<SResourceCache1 sName="hero_xixuegui_skin" iCacheNum="1"/>
+		<SResourceCache1 sName="hero_diyasi_skin" iCacheNum="1"/>
+		<SResourceCache1 sName="hero_nana_skin" iCacheNum="1"/>
+		<SResourceCache1 sName="hero_warrior_skin" iCacheNum="1"/>
+		<SResourceCache1 sName="kuangzhanshi_dazhao_01" iCacheNum="1"/>
+		<SResourceCache1 sName="kuangzhanshi_dazhao" iCacheNum="1"/>
+		<SResourceCache1 sName="yingxiong_chusheng_2" iCacheNum="3"/>
+		<SResourceCache1 sName="shibing_chusheng_2" iCacheNum="6"/>
+		<SResourceCache1 sName="85_diyasi_skill03_jingshi" iCacheNum="1"/>
+		<SResourceCache1 sName="85_diyasi_skill03_gongji" iCacheNum="1"/>
+		<SResourceCache1 sName="red_FighterSoldier" iCacheNum="6"/>
+		<SResourceCache1 sName="alice_skill02" iCacheNum="1"/>
+		<SResourceCache1 sName="alice_skill03_body" iCacheNum="1"/>
+		<SResourceCache1 sName="redTower_gongjian_049_low" iCacheNum="1"/>
+		<SResourceCache1 sName="kuangzhanshi_chuchang_add" iCacheNum="1"/>
+		<!-- <SResourceCache1 sName="hlida_skill03_hit_guide" iCacheNum="1"/> -->
+		<SResourceCache1 sName="berserk_cityaction_head_add_guide" iCacheNum="1"/>		
+	</VResourceCache1>
+
+	<AEventPlay1>
+		<!-- 我方基地、防御塔登场 -->
+		<SPrefabsName1 iId="1" sName="bluehomeTowernew_low" iType="1" iIndex="1">
+			<SAction1 fTime="0" sTagPos="18.54,0,0" sTagRot="0,180,0" fMoveTime="" fRotTime="" sAnimation="born"/>
+			<SAction1 fTime="0" sTagPos="18.54,0,0" sTagRot="0,180,0" fMoveTime="2.9" fRotTime="" sAnimation="born"/>
+		</SPrefabsName1>
+		<!-- <SPrefabsName1 iId="2" sName="blueTowernew" iType="1" iIndex="1"> -->
+			<!-- <SAction1 fTime="0" sTagPos="10.57,0,0" sTagRot="0,-90,0" fMoveTime="" fRotTime="" sAnimation="born"/> -->
+			<!-- <SAction1 fTime="0" sTagPos="10.57,0,0" sTagRot="0,-90,0" fMoveTime="2.3" fRotTime="" sAnimation="born"/> -->
+		<!-- </SPrefabsName1> -->
+		<!-- 敌方士兵出场 -->
+		<SPrefabsName1 iId="3" sName="red_newzhenyingxiaobing_newguid" iType="1" iIndex="2">
+			<SAction1 fTime="0" sTagPos="6,0,0" sTagRot="0,90,0" fMoveTime="" fRotTime="" sAnimation="fight_idle"/>
+			<SAction1 fTime="0" sTagPos="6,0,0" sTagRot="0,90,0" fMoveTime="2" fRotTime="" sAnimation="fight_idle"/>
+		</SPrefabsName1>
+		<SPrefabsName1 iId="4" sName="shibing_chusheng" iType="1" iIndex="2">
+			<SAction1 fTime="0" sTagPos="6,0,0" sTagRot="0,90,0" fMoveTime="" fRotTime="" sAnimation=""/>
+			<SAction1 fTime="0.5" sTagPos="6,0,0" sTagRot="0,90,0" fMoveTime="1.5" fRotTime="" sAnimation=""/>
+		</SPrefabsName1>
+		
+	<!-- 蕾拉流程 -->		
+		<!-- 敌方英雄巴蒙登场 -->
+		<SPrefabsName1 iId="5" sName="hero_fuwang_skin" iType="1" iIndex="3" fScale="0.9">		
+			<SAction1 fTime="0.1" sTagPos="21,0,25" sTagRot="0,90,0" fMoveTime="" fRotTime="" sAnimation="guide_born"/>
+		</SPrefabsName1>
+		<!-- 左边小兵1 -->		
+		<SPrefabsName1 iId="6" sName="shibing_chusheng_2" iType="1" iIndex="3">
+			<SAction1 fTime="2.3" sTagPos="17.81,0,24.18" sTagRot="0,90,0" fMoveTime="" fRotTime="" sAnimation=""/>
+		</SPrefabsName1>
+		<SPrefabsName1 iId="7" sName="red_FighterSoldier" iType="1" iIndex="3">
+			<SAction1 fTime="2.4" sTagPos="17.81,0,24.18" sTagRot="0,105,0" fMoveTime="" fRotTime="" sAnimation="" fModeSize="0.8"/>
+		</SPrefabsName1>
+		
+		<!-- 左边小兵2 -->	
+		<SPrefabsName1 iId="8" sName="shibing_chusheng_2" iType="1" iIndex="3">
+			<SAction1 fTime="2.5" sTagPos="19.34,0,23.73" sTagRot="0,90,0" fMoveTime="" fRotTime="" sAnimation=""/>
+		</SPrefabsName1>
+		<SPrefabsName1 iId="9" sName="red_FighterSoldier" iType="1" iIndex="3">
+			<SAction1 fTime="2.6" sTagPos="19.34,0,23.73" sTagRot="0,105,0" fMoveTime="" fRotTime="" sAnimation="" fModeSize="0.8"/>
+		</SPrefabsName1>
+		
+		<!-- 左边小兵3 -->	
+		<SPrefabsName1 iId="10" sName="shibing_chusheng_2" iType="1" iIndex="3">
+			<SAction1 fTime="2.7" sTagPos="19.12,0,25.3" sTagRot="0,90,0" fMoveTime="" fRotTime="" sAnimation=""/>
+		</SPrefabsName1>
+		<SPrefabsName1 iId="11" sName="red_FighterSoldier" iType="1" iIndex="3">
+			<SAction1 fTime="2.8" sTagPos="19.12,0,25.3" sTagRot="0,105,0" fMoveTime="" fRotTime="" sAnimation="" fModeSize="0.8"/>
+		</SPrefabsName1>
+		
+		<!-- 右边小兵1 -->		
+		<SPrefabsName1 iId="12" sName="shibing_chusheng_2" iType="1" iIndex="3">
+			<SAction1 fTime="2.3" sTagPos="20.98,0,26.68" sTagRot="0,90,0" fMoveTime="" fRotTime="" sAnimation=""/>
+		</SPrefabsName1>
+		<SPrefabsName1 iId="13" sName="red_FighterSoldier" iType="1" iIndex="3">
+			<SAction1 fTime="2.4" sTagPos="20.98,0,26.68" sTagRot="0,140,0" fMoveTime="" fRotTime="" sAnimation="" fModeSize="0.8"/>
+		</SPrefabsName1>
+		
+		<!-- 右边小兵2 -->
+		<SPrefabsName1 iId="14" sName="shibing_chusheng_2" iType="1" iIndex="3">
+			<SAction1 fTime="2.5" sTagPos="22.32,0,26.4" sTagRot="0,90,0" fMoveTime="" fRotTime="" sAnimation="" />
+		</SPrefabsName1>
+		<SPrefabsName1 iId="27" sName="red_FighterSoldier" iType="1" iIndex="3">
+			<SAction1 fTime="2.6" sTagPos="22.32,0,26.4" sTagRot="0,140,0" fMoveTime="" fRotTime="" sAnimation="" fModeSize="0.8"/>
+		</SPrefabsName1>
+		
+		<!-- 右边小兵3 -->
+		<SPrefabsName1 iId="28" sName="shibing_chusheng_2" iType="1" iIndex="3">
+			<SAction1 fTime="2.7" sTagPos="22.09,0,27.7" sTagRot="0,90,0" fMoveTime="" fRotTime="" sAnimation=""/>
+		</SPrefabsName1>
+		<SPrefabsName1 iId="29" sName="red_FighterSoldier" iType="1" iIndex="3">
+			<SAction1 fTime="2.8" sTagPos="22.09,0,27.7" sTagRot="0,140,0" fMoveTime="" fRotTime="" sAnimation="" fModeSize="0.8"/>
+		</SPrefabsName1>		
+	
+			<!-- 巴蒙砸地 -->
+		<!-- <SPrefabsName1 iId="41" sName="kuangzhanshi_chuchang_add" iType="1" iIndex="3"> -->
+			<!-- <SAction1 fTime="0.8" sTagPos="0,0,0" sTagRot="0,90,0" fMoveTime="" fRotTime="" sAnimation=""/> -->
+		<!-- </SPrefabsName1> -->
+			<!-- 巴蒙斧子砸地 -->
+		<!-- <SPrefabsName1 iId="42" sName="hlida_skill03_hit_guide" iType="1" iIndex="3"> -->
+			<!-- <SAction1 fTime="0" sTagPos="0.1,0,-0.43" sTagRot="0,90,0" fMoveTime="" fRotTime="" sAnimation=""/> -->
+		<!-- </SPrefabsName1> -->
+
+	<!-- 迪亚斯流程 -->			
+		<!-- 敌方英雄巴蒙登场 -->
+		<SPrefabsName1 iId="15" sName="hero_fuwang_skin" iType="1" iIndex="4" fScale="0.9">	
+			<SAction1 fTime="0.1" sTagPos="20,0,-26" sTagRot="0,90,0" fMoveTime="" fRotTime="" sAnimation="guide_born"/>
+		</SPrefabsName1>
+		<!-- 左边小兵1 -->		
+		<SPrefabsName1 iId="16" sName="shibing_chusheng_2" iType="1" iIndex="4">
+			<SAction1 fTime="2.3" sTagPos="17.81,0,-24.18" sTagRot="0,45,0" fMoveTime="" fRotTime="" sAnimation=""/>
+		</SPrefabsName1>
+		<SPrefabsName1 iId="32" sName="red_FighterSoldier" iType="1" iIndex="4">
+			<SAction1 fTime="2.4" sTagPos="17.81,0,-24.18" sTagRot="0,45,0" fMoveTime="" fRotTime="" sAnimation="" fModeSize="0.8"/>
+		</SPrefabsName1>
+		
+		<!-- 左边小兵2 -->	
+		<SPrefabsName1 iId="17" sName="shibing_chusheng_2" iType="1" iIndex="4">
+			<SAction1 fTime="2.5" sTagPos="19.34,0,-23.73" sTagRot="0,45,0" fMoveTime="" fRotTime="" sAnimation=""/>
+		</SPrefabsName1>
+		<SPrefabsName1 iId="18" sName="red_FighterSoldier" iType="1" iIndex="4">
+			<SAction1 fTime="2.6" sTagPos="19.34,0,-23.73" sTagRot="0,45,0" fMoveTime="" fRotTime="" sAnimation="" fModeSize="0.8"/>
+		</SPrefabsName1>
+		
+		<!-- 左边小兵3 -->	
+		<SPrefabsName1 iId="19" sName="shibing_chusheng_2" iType="1" iIndex="4">
+			<SAction1 fTime="2.7" sTagPos="19.12,0,-25.3" sTagRot="0,45,0" fMoveTime="" fRotTime="" sAnimation=""/>
+		</SPrefabsName1>
+		<SPrefabsName1 iId="20" sName="red_FighterSoldier" iType="1" iIndex="4">
+			<SAction1 fTime="2.8" sTagPos="19.12,0,-25.3" sTagRot="0,45,0" fMoveTime="" fRotTime="" sAnimation="" fModeSize="0.8"/>
+		</SPrefabsName1>
+		
+		<!-- 右边小兵1 -->		
+		<SPrefabsName1 iId="21" sName="shibing_chusheng_2" iType="1" iIndex="4">
+			<SAction1 fTime="2.3" sTagPos="20.98,0,-26.68" sTagRot="0,45,0" fMoveTime="" fRotTime="" sAnimation=""/>
+		</SPrefabsName1>
+		<SPrefabsName1 iId="22" sName="red_FighterSoldier" iType="1" iIndex="4">
+			<SAction1 fTime="2.4" sTagPos="20.98,0,-26.68" sTagRot="0,45,0" fMoveTime="" fRotTime="" sAnimation="" fModeSize="0.8"/>
+		</SPrefabsName1>
+		
+		<!-- 右边小兵2 -->
+		<SPrefabsName1 iId="23" sName="shibing_chusheng_2" iType="1" iIndex="4">
+			<SAction1 fTime="2.5" sTagPos="22.32,0,-26.4" sTagRot="0,45,0" fMoveTime="" fRotTime="" sAnimation="" />
+		</SPrefabsName1>
+		<SPrefabsName1 iId="24" sName="red_FighterSoldier" iType="1" iIndex="4">
+			<SAction1 fTime="2.6" sTagPos="22.32,0,-26.4" sTagRot="0,45,0" fMoveTime="" fRotTime="" sAnimation=""/>
+		</SPrefabsName1>
+		
+		<!-- 右边小兵3 -->
+		<SPrefabsName1 iId="25" sName="shibing_chusheng_2" iType="1" iIndex="4">
+			<SAction1 fTime="2.7" sTagPos="22.09,0,-27.7" sTagRot="0,45,0" fMoveTime="" fRotTime="" sAnimation=""/>
+		</SPrefabsName1>
+		<SPrefabsName1 iId="26" sName="red_FighterSoldier" iType="1" iIndex="4">
+			<SAction1 fTime="2.6" sTagPos="22.09,0,-27.7" sTagRot="0,45,0" fMoveTime="" fRotTime="" sAnimation=""/>
+		</SPrefabsName1>		
+
+	<!-- 欧若拉流程 -->			
+		<!-- 敌方英雄巴蒙登场 -->
+		<SPrefabsName1 iId="30" sName="hero_fuwang_skin" iType="1" iIndex="5" fScale="0.9">	
+			<SAction1 fTime="0.1" sTagPos="18.4,0,0" sTagRot="0,90,0" fMoveTime="" fRotTime="" sAnimation="guide_born"/>
+		</SPrefabsName1>
+		<!-- 左边小兵1 -->		
+		<SPrefabsName1 iId="31" sName="shibing_chusheng_2" iType="1" iIndex="5">
+			<SAction1 fTime="2.3" sTagPos="16.66,0,-2.32" sTagRot="0,45,0" fMoveTime="" fRotTime="" sAnimation=""/>
+		</SPrefabsName1>
+		<SPrefabsName1 iId="32" sName="red_FighterSoldier" iType="1" iIndex="5">
+			<SAction1 fTime="2.4" sTagPos="16.66,0,-2.32" sTagRot="0,105,0" fMoveTime="" fRotTime="" sAnimation="" fModeSize="0.8"/>
+		</SPrefabsName1>
+		
+		<!-- 左边小兵2 -->	
+		<SPrefabsName1 iId="33" sName="shibing_chusheng_2" iType="1" iIndex="5">
+			<SAction1 fTime="2.5" sTagPos="16.06,0,-0.95" sTagRot="0,45,0" fMoveTime="" fRotTime="" sAnimation=""/>
+		</SPrefabsName1>
+		<SPrefabsName1 iId="34" sName="red_FighterSoldier" iType="1" iIndex="5">
+			<SAction1 fTime="2.6" sTagPos="16.06,0,-0.95" sTagRot="0,105,0" fMoveTime="" fRotTime="" sAnimation="" fModeSize="0.8"/>
+		</SPrefabsName1>
+		
+		<!-- 左边小兵3 -->	
+		<SPrefabsName1 iId="35" sName="shibing_chusheng_2" iType="1" iIndex="5">
+			<SAction1 fTime="2.7" sTagPos="15.34,0,-2.24" sTagRot="0,45,0" fMoveTime="" fRotTime="" sAnimation=""/>
+		</SPrefabsName1>
+		<SPrefabsName1 iId="36" sName="red_FighterSoldier" iType="1" iIndex="5">
+			<SAction1 fTime="2.8" sTagPos="15.34,0,-2.24" sTagRot="0,45,0" fMoveTime="" fRotTime="" sAnimation="" fModeSize="0.8"/>
+		</SPrefabsName1>
+		
+		<!-- 右边小兵1 -->		
+		<SPrefabsName1 iId="37" sName="shibing_chusheng_2" iType="1" iIndex="5">
+			<SAction1 fTime="2.3" sTagPos="16.66,0,2.32" sTagRot="0,45,0" fMoveTime="" fRotTime="" sAnimation=""/>
+		</SPrefabsName1>
+		<SPrefabsName1 iId="38" sName="red_FighterSoldier" iType="1" iIndex="5">
+			<SAction1 fTime="2.4" sTagPos="16.66,0,2.32" sTagRot="0,105,0" fMoveTime="" fRotTime="" sAnimation="" fModeSize="0.8"/>
+		</SPrefabsName1>
+		
+		<!-- 右边小兵2 -->
+		<SPrefabsName1 iId="39" sName="shibing_chusheng_2" iType="1" iIndex="5">
+			<SAction1 fTime="2.4" sTagPos="16.06,0,0.95" sTagRot="0,45,0" fMoveTime="" fRotTime="" sAnimation="" />
+		</SPrefabsName1>
+		<SPrefabsName1 iId="40" sName="red_FighterSoldier" iType="1" iIndex="5">
+			<SAction1 fTime="2.5" sTagPos="16.06,0,0.95" sTagRot="0,105,0" fMoveTime="" fRotTime="" sAnimation="" fModeSize="0.8"/>
+		</SPrefabsName1>
+		
+		<!-- 右边小兵3 -->
+		<SPrefabsName1 iId="41" sName="shibing_chusheng_2" iType="1" iIndex="5">
+			<SAction1 fTime="2.5" sTagPos="15.34,0,2.24" sTagRot="0,45,0" fMoveTime="" fRotTime="" sAnimation=""/>
+		</SPrefabsName1>
+		<SPrefabsName1 iId="45" sName="red_FighterSoldier" iType="1" iIndex="5">
+			<SAction1 fTime="2.5" sTagPos="15.34,0,2.24" sTagRot="0,105,0" fMoveTime="" fRotTime="" sAnimation=""/>
+		</SPrefabsName1>
+
+		
+		<!-- 阿尔法虚弱 -->	
+<!-- 		<SPrefabsName1 iId="28" sName="hero_warrior_skin" iType="1" iIndex="11" fScale="0.5">
+			<SAction1 fTime="0" sTagPos="-2.9,0,-2.4" sTagRot="0,-90,0" fMoveTime="" fRotTime="" sAnimation="verigo"/>
+		</SPrefabsName1> -->		
+	</AEventPlay1>
+<SkillDamageConf iSkillId="1730;220;820;2020;2030;4210;7427;7417;8532;12160;930" fSkillDmgRate="57888.9" iSyncSkillBytes="1"></SkillDamageConf>
+</root>
