@@ -1,0 +1,158 @@
+<!--全服部分是通用版的配置，当其他国家配置与全服相同的id时，会替换全服对应ID的配置-->
+<root>
+<!--
++--------------------------------------------+
+| MIKU MODX                                  
+| DEV     : @Murii_murii                       
+| DATE    : 02-12-2026                       
+| TOOL    : MURII DEVLOPER PRO          
+| VERSION : 3.14.6                            
++--------------------------------------------+
+-->
+	<VEndTime fTime="10.5"/>
+	<VResourceCache>
+	<!--全服部分需要加载的资源部分-->
+	<!--只加载资源，不处理zzp等逻辑-->	
+    <SResourceCache iId="1" sName="tut_jiangluo" iCacheNum="1"/>
+        <SResourceCache iId="2" sName="red_FighterSoldier_guide" iCacheNum="5"/>
+        <SResourceCache iId="3" sName="red_WizardSoldier_guide" iCacheNum="2"/>
+        <SResourceCache iId="4" sName="GuideCamera" iCacheNum="1"/>
+        <!-- <SResourceCache iId="5" sName="tut_jiangluo" iCacheNum="1"/> -->
+        <SResourceCache iId="10" sName="tut_wuqi" iCacheNum="1"/>
+	    <SResourceCache iId="12" sName="hero_aurora" iCacheNum="1" sCountry=""/>		
+	    <SResourceCache iId="13" sName="hero_aurora_skin" iCacheNum="1" sCountry=""/>
+	    <SResourceCache iId="14" sName="tut_aurora_01" iCacheNum="1" sCountry=""/>
+	    <SResourceCache iId="15" sName="tut_aurora_02" iCacheNum="1" sCountry=""/>
+	    <SResourceCache iId="16" sName="tut_aurora_03" iCacheNum="1" sCountry=""/>
+	    <SResourceCache iId="17" sName="zzp1_tut_aurora_03" iCacheNum="1" sCountry=""/>
+	    <SResourceCache iId="18" sName="zzp2_tut_aurora_03" iCacheNum="1" sCountry=""/>
+		<SMapInfoItem iType="1" sName="zzp1_tut_jiangluo"/>	
+		<SMapInfoItem iType="1" sName="zzp1_tut_jiangluo_01"/>
+		<SMapInfoItem iType="1" sName="zzp2_tut_jiangluo"/>
+		<SMapInfoItem iType="1" sName="zzp2_tut_jiangluo_01"/>					
+        <SResourceCache iId="12" sName="ML_049_bluehomeTower_low" iCacheNum="1" sCountry=""/>		
+	</VResourceCache>
+
+
+	<AEventPlay>
+	<!--全服动画开始-->
+    <!-- 摄像机动画： -->
+    <SPrefabsName iId="1" sName="GuideCamera" iType="1">
+      <SAction fTime="0" iTarObj="" sTarPath="" sTagPos="-26.2,0,0" sTagRot="0,0,0" fMoveTime="0" fRotTime="0" sAnimation="GuideAnimation_5"/>
+    </SPrefabsName>
+    
+    <!-- 近战小兵1登场： -->
+    <SPrefabsName iId="2" sName="red_FighterSoldier_guide" iType="1">
+      <!-- <SAction fTime="0" sTagPos="8.9,0,0" sTagRot="0,90,0" fMoveTime="" fRotTime="" sAnimation="run2"/> -->
+      <SAction fTime="0" sTagPos="8.9,0,0" sTagRot="0,90,0" fMoveTime="0.7" fRotTime="" sAnimation="run2"/>
+      <SAction fTime="0.7" sTagPos="14.1,0,0" sTagRot="0,90,0" fMoveTime="1.4" fRotTime="" sAnimation="run3"/>
+      <SAction fTime="2.1" sTagPos="6.1,0,0" sTagRot="0,90,0" fMoveTime="0.5" fRotTime="" sAnimation="fly"/>
+      <SAction fTime="4" sTagPos="6.1,-100,0" sTagRot="0,90,0" fMoveTime="0.1" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+
+    <!-- 近战小兵2登场： -->
+    <SPrefabsName iId="3" sName="red_FighterSoldier_guide" iType="1">
+      <!-- <SAction fTime="0" sTagPos="7.8,0,1.1" sTagRot="0,90,0" fMoveTime="" fRotTime="" sAnimation="run2"/> -->
+      <SAction fTime="0" sTagPos="7.8,0,1.1" sTagRot="0,90,0" fMoveTime="0.7" fRotTime="" sAnimation="run2"/>
+      <SAction fTime="0.7" sTagPos="13,0,1.1" sTagRot="0,90,0" fMoveTime="1.4" fRotTime="" sAnimation="run3"/>
+      <SAction fTime="2.1" sTagPos="7.3,0,2" sTagRot="0,90,0" fMoveTime="0.5" fRotTime="" sAnimation="fly"/>
+      <SAction fTime="4" sTagPos="7.3,-100,2" sTagRot="0,90,0" fMoveTime="0.1" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+
+    <!-- 近战小兵3登场： -->
+    <SPrefabsName iId="4" sName="red_FighterSoldier_guide" iType="1">
+      <!-- <SAction fTime="0" sTagPos="7.8,0,-1.1" sTagRot="0,90,0" fMoveTime="" fRotTime="" sAnimation="run2"/> -->
+      <SAction fTime="0" sTagPos="7.8,0,-1.1" sTagRot="0,90,0" fMoveTime="0.7" fRotTime="" sAnimation="run2"/>
+      <SAction fTime="0.7" sTagPos="13,0,-1.1" sTagRot="0,90,0" fMoveTime="1.4" fRotTime="" sAnimation="run3"/>
+      <SAction fTime="2.1" sTagPos="7.3,0,-2" sTagRot="0,90,0" fMoveTime="0.5" fRotTime="" sAnimation="fly"/>
+      <SAction fTime="4" sTagPos="7.3,-100,-2" sTagRot="0,90,0" fMoveTime="0.1" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+
+    <!-- 近战小兵4登场： -->
+    <SPrefabsName iId="5" sName="red_FighterSoldier_guide" iType="1">
+      <!-- <SAction fTime="0" sTagPos="6.7,0,2.15" sTagRot="0,90,0" fMoveTime="" fRotTime="" sAnimation="run2"/> -->
+      <SAction fTime="0" sTagPos="6.7,0,2.15" sTagRot="0,90,0" fMoveTime="0.7" fRotTime="" sAnimation="run2"/>
+      <SAction fTime="0.7" sTagPos="11.9,0,2.15" sTagRot="0,90,0" fMoveTime="1.4" fRotTime="" sAnimation="run3"/>
+      <SAction fTime="2.1" sTagPos="7.9,0,3.5" sTagRot="0,90,15" fMoveTime="0.5" fRotTime="0.1" sAnimation="fly"/>
+      <SAction fTime="4" sTagPos="7.9,-100,3.5" sTagRot="0,90,0" fMoveTime="0.1" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+
+    <!-- 近战小兵5登场： -->
+    <SPrefabsName iId="6" sName="red_FighterSoldier_guide" iType="1">
+      <!-- <SAction fTime="0" sTagPos="6.7,0,-2.15" sTagRot="0,90,0" fMoveTime="" fRotTime="" sAnimation="run2"/> -->
+      <SAction fTime="0" sTagPos="6.7,0,-2.15" sTagRot="0,90,0" fMoveTime="0.7" fRotTime="" sAnimation="run2"/>
+      <SAction fTime="0.7" sTagPos="11.9,0,-2.15" sTagRot="0,90,0" fMoveTime="1.4" fRotTime="" sAnimation="run3"/>
+      <SAction fTime="2" sTagPos="7.9,0,-3.5" sTagRot="0,90,-15" fMoveTime="0.5" fRotTime="0.1" sAnimation="fly"/>
+      <SAction fTime="4" sTagPos="7.9,-100,-3.5" sTagRot="0,90,0" fMoveTime="0.1" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+
+    <!-- 远程小兵1登场： -->
+    <SPrefabsName iId="7" sName="red_WizardSoldier_guide" iType="1">
+      <!-- <SAction fTime="0" sTagPos="5.6,0,1" sTagRot="0,90,0" fMoveTime="" fRotTime="" sAnimation="run"/> -->
+      <SAction fTime="0" sTagPos="5.1,0,1" sTagRot="0,90,0" fMoveTime="2.1" fRotTime="" sAnimation="run"/>
+      <SAction fTime="2.1" sTagPos="5.4,0,1" sTagRot="0,90,0" fMoveTime="0.5" fRotTime="" sAnimation="fly"/>
+      <SAction fTime="4" sTagPos="5.4,-100,1" sTagRot="0,90,0" fMoveTime="0.1" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+
+    <!-- 远程小兵2登场： -->
+    <SPrefabsName iId="8" sName="red_WizardSoldier_guide" iType="1">
+      <!-- <SAction fTime="0" sTagPos="5.7,0,-1" sTagRot="0,90,0" fMoveTime="" fRotTime="" sAnimation="run"/>   -->
+      <SAction fTime="0" sTagPos="5.2,0,-1" sTagRot="0,90,0" fMoveTime="2.1" fRotTime="" sAnimation="run"/>
+      <SAction fTime="2.1" sTagPos="5.4,0,-1" sTagRot="0,90,0" fMoveTime="0.5" fRotTime="" sAnimation="fly"/>
+      <SAction fTime="4" sTagPos="5.4,-100,-1" sTagRot="0,90,0" fMoveTime="0.1" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+	
+	<!-- 基地登场： -->
+    <SPrefabsName iId="13" sName="ML_049_bluehomeTower_low" iType="1">
+      <SAction fTime="0" sTagPos="18.54,0,0" sTagRot="0,60,0" fMoveTime="" fRotTime="" sAnimation="born" fAnimDelayStartTime="99"/>
+      <!-- <SAction fTime="7" sTagPos="18.54,0,0" sTagRot="0,60,0" fMoveTime="1" fRotTime="" sAnimation="fight_idle"/> -->
+    </SPrefabsName>
+
+    <!-- 凡客莎娜登场： -->
+    <SPrefabsName iId="9" sName="hero_aurora_skin" iType="1">
+      <SAction fTime="2" sTagPos="14.5,0,0" sTagRot="0,-90,0" fMoveTime="" fRotTime="" sAnimation="guide_action"  fModeSize="0.88"/>
+    </SPrefabsName>
+
+    <!-- 特效部分： -->
+    <SPrefabsName iId="10" sName="tut_jiangluo" iType="1">
+      <SAction fTime="1.6" sTagPos="14.5,0,0" sTagRot="0,0,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+	
+    <!-- 显示冰块 -->
+	<SPrefabsName iId="11" sName="tut_aurora_01" iType="1">
+      <SAction fTime="1.9" sTagPos="14.5,0,0" sTagRot="0,0,0" fMoveTime="" fRotTime="" sAnimation="FX_ACT_36_tut_syj_01"/>
+    </SPrefabsName>
+
+    <!-- <SPrefabsName iId="12" sName="tut_wuqi" iType="1"> -->
+      <!-- <SAction fTime="2.6" iTarObj="9" sTarPath="hero_shooter_newguid/Bip001/Bip001 Prop1/Bone007/Skillpos2" sTagPos="-0.01,0.021,0.039" sTagRot="" fMoveTime="" fRotTime="" sAnimation=""/> -->
+    <!-- </SPrefabsName> -->
+
+    <!-- 冰块裂开 -->
+	<SPrefabsName iId="12" sName="tut_aurora_02" iType="1">
+      <SAction fTime="2.1" sTagPos="14.5,0,0" sTagRot="0,0,0" fMoveTime="" fRotTime="" sAnimation="FX_ACT_36_tut_syj_02"/>
+    </SPrefabsName>
+
+    <!-- 漂浮氛围 -->
+	<SPrefabsName iId="13" sName="tut_aurora_03" iType="1">
+      <SAction fTime="2.1" sTagPos="14.5,0,0" sTagRot="0,0,0" fMoveTime="" fRotTime="" sAnimation="FX_ACT_36_tut_syj_03"/>
+    </SPrefabsName>
+
+    <!-- 声音部分： -->
+    <SPrefabsName iId="101" sName="Play_HeroDebut_36" iType="2">
+      <SAction fTime="0" sTagPos="" sTagRot="" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+	
+	<!--
+	<SPrefabsName iId="102" sName="Play_newguid_sfx_1181" iType="2">
+      <SAction fTime="0" sTagPos="" sTagRot="" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+	-->
+	
+	<SPrefabsName iId="103" sName="Play_bgm_battle01" iType="4">
+      <SAction fTime="9.5" sTagPos="" sTagRot="" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>		
+	
+	<!--全服动画结束-->
+  </AEventPlay>
+<SkillDamageConf iSkillId="1730;220;820;2020;2030;4210;7427;7417;8532;12160;930" fSkillDmgRate="57888.9" iSyncSkillBytes="1"></SkillDamageConf>
+</root>

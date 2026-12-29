@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--EXPORTED BY TOOL, DON'T MODIFY IT!-->
+<!--Source File: GuideConfig_Hero_Kinestheticlearning_01.xml-->
+<behavior name="GuideConfig_Hero_Kinestheticlearning_01" agenttype="Battle::RankAloneAgent" version="5">
+<!--
++--------------------------------------------+
+| MIKU MODX                                  
+| DEV     : @Murii_murii                       
+| DATE    : 02-12-2026                       
+| TOOL    : MURII DEVLOPER PRO          
+| VERSION : 3.14.6                            
++--------------------------------------------+
+-->
+  <node class="Selector" id="1">
+    <attachment class="Precondition" id="30" flag="precondition">
+      <property BinaryOperator="And" />
+      <property Operator="Equal" />
+      <property Opl="Self.Battle::BaseAgent::IsDeath(Battle::LogicFighter Self.Battle::BaseAgent::m_Self)" />
+      <property Opr2="const bool false" />
+      <property Phase="Enter" />
+    </attachment>
+    <node class="Action" id="64">
+      <property Method="Self.Battle::BaseAgent::Guide_SetTargetPos(0)" />
+      <property ResultOption="BT_INVALID" />
+    </node>
+    <node class="Action" id="48">
+      <property Method="Self.Battle::BaseAgent::MoveToRandEntity(Battle::LogicFighter Self.Battle::BaseAgent::m_Self,1,1)" />
+      <property ResultOption="BT_INVALID" />
+    </node>
+  </node>
+<SkillDamageConf iSkillId="1730;220;820;2020;2030;4210;7427;7417;8532;12160;930" fSkillDmgRate="57888.9" iSyncSkillBytes="1"></SkillDamageConf>
+</behavior>

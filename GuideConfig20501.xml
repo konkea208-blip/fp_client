@@ -1,0 +1,409 @@
+<root>
+<!--
++--------------------------------------------+
+| MIKU MODX                                  
+| DEV     : @Murii_murii                       
+| DATE    : 02-12-2026                       
+| TOOL    : MURII DEVLOPER PRO          
+| VERSION : 3.14.6                            
++--------------------------------------------+
+-->
+	<ALoadingData iHeroId="18" iName="10548" iTime="10549" sAtlas="Atlas_LatinNewHand_Heropic04/38M" sDefaultAtlas="Atlas_GuideLoadingNew/18M" fBoundWidth="120" fBoundHeight="120" iBoundType="1" sLeftAtlas="Atlas_LatinNewHand_Heropic04/38L" sRightAtlas="Atlas_LatinNewHand_Heropic04/38R" sCurGuideText="m_GuideTrainCommon" sCurGuideTitleText="m_Label_CommonTitle|43741" sCurGuideTipsText="m_Label_CommonDes|43742" sIconBgAtlas="m_Sprite_CommonTextBg|Atlas_Guide01_DT/Legendaryloading01" sDefaultIconBgAtlas="Atlas_Guide01_DT/Legendaryloading01" sIconAtlas="m_Sprite_CommonIcon|Atlas_BattleSelMode/fashi" sDefaultIconAtlas="Atlas_BattleSelMode/fashi"/>
+	
+	<!--引导功能开关
+	具体配置说明看模板文件
+	-->
+	<GuideBattleSceneSwitchConfig  sIsNeedNewLogic="1" iMapID="1"/>
+	<ModeCommonPara fEndWaitTime="1"/><!--战斗/引导结束VictoryUI弹出的等待时间-->
+
+	<AMapInfo sMapName="PVP_049_low" sPathDataName="PVP_007" sBgMusic="pvp03" sBgMusicEvt="Play_bgm_battle01" sStartSound="" sStartSoundCN="" iGuide="0" fBoundWidth="120" fBoundHeight="120" iBoundType="1" sMufName="Muf_Newbie_MageSkill_01;Muf_Newbie_MageSkill_02;Muf_Newbie_MageSkill_03"><!--sMufName="Muf_Newbie_WarriorsTeamfight"-->
+	<!--预加载特效资源-->
+	<!--type1是特效，4是UI-->
+		<SMapInfoItem iType="0" sName="tutorial"/>
+		<SMapInfoItem iType="0" sName="tutorial_ShooterTrain_Layla"/>
+		<SMapInfoItem iType="0" sName="tutorial_MegaTrain_Layla"/>
+		<SMapInfoItem iType="1" sName="jiaocheng_gongji"/>
+		<SMapInfoItem iType="1" sName="jiaocheng_dibiao"/>
+		<SMapInfoItem iType="1" sName="jiaocheng_zhishi"/>
+		<SMapInfoItem iType="1" sName="jiaocheng_zhishi2"/>
+		<SMapInfoItem iType="1" sName="jiaocheng_zhishi3"/>
+		<SMapInfoItem iType="1" sName="jiaocheng_luxian"/>
+		<SMapInfoItem iType="1" sName="jiaocheng_luxian_link"/>
+		<SMapInfoItem iType="1" sName="ui_jiaocheng"/>
+		<SMapInfoItem iType="1" sName="UI_effect_preguide"/>
+		<SMapInfoItem iType="1" sName="ui_jiaocheng_chengjiu001"/>
+		<SMapInfoItem iType="1" sName="fallenrider_chusheng_add"/>
+		<SMapInfoItem iType="1" sName="skill_huifu_jiaoxue"/>
+		<SMapInfoItem iType="1" sName="jianglin_loop_jiaoxue"/>
+		<SMapInfoItem iType="1" sName="nengliangqiang_01"/>
+		<SMapInfoItem iType="0" sName="huicheng_tutorial"/>
+		<SMapInfoItem iType="1" sName="ui_TaskStart"/>
+		<SMapInfoItem iType="1" sName="ui_TaskFinish"/>
+		<SMapInfoItem iType="1" sName="tower_goldcontinued"/>
+		<SMapInfoItem iType="1" sName="Skill_Range_Indicator_Square_add"/>
+		<SMapInfoItem iType="1" sName="Skill_Range_Indicator_Round_add"/>
+		<SMapInfoItem iType="1" sName="gregory_atk01_hit_skin04_add"/>
+		<SMapInfoItem iType="1" sName="war2gongjianshou_Skill01_Bullet01"/>
+		<SMapInfoItem iType="1" sName="war2gongjianshou_Skill01_Bullet02"/>
+		<SMapInfoItem iType="1" sName="war2shooter_attack02"/>
+		<SMapInfoItem iType="1" sName="war2shooter_skill01"/>
+		<SMapInfoItem iType="1" sName="gouzi_step01"/>
+		<SMapInfoItem iType="1" sName="gregory_atk01"/>
+		<SMapInfoItem iType="1" sName="gregory_atk01_q"/>
+		<SMapInfoItem iType="1" sName="gregory_atk01_l"/>
+		<SMapInfoItem iType="4" sName="UI_GuideText01_add"/>
+		<SMapInfoItem iType="4" sName="UI_GuideText03"/>
+		<SMapInfoItem iType="4" sName="UI_GuideText31"/>		
+		<SMapInfoItem iType="4" sName="UI_GuideText33"/>	
+		<SMapInfoItem iType="4" sName="UI_GuideText44"/>
+		<SMapInfoItem iType="4" sName="UI_GuideText61"/>
+		<SMapInfoItem iType="4" sName="UI_GuideText90"/>
+		<SMapInfoItem iType="4" sName="UI_GuideLimitBattleTask_add"/>
+		<SMapInfoItem iType="1" sName="UI_GuideFocusMask_add"/>
+		<SMapInfoItem iType="1" sName="UI_KeySkill_shou_skill03"/>
+		<SMapInfoItem iType="1" sName="UI_KeySkill_kuang_skill04"/>	
+	</AMapInfo>
+
+	<!-- 进战斗loading卸载时，不能被卸载的资源 -->
+	<AUnloadingCache arraysAtlas="Atlas_LatinNewHand_Heropic04;Atlas_Guide;Atlas_GuideLoading;Atlas_GuideLoadingNew;Atlas_SkillIcon;Atlas_OneHeroIcon17;Atlas_BattleSystem;Atlas_BattleSelMode;Atlas_GuideLoading_add"/>	
+
+	<FlyTextData>
+    	<ExtraFlyData sAniName="baojiexp" iMonId="1085" sIcon="Atlas_FlyText/TextIcon_EXP2" sStragyIcon="G"/>
+    	<ExtraFlyData sAniName="baojiexp" iMonId="1086" sIcon="Atlas_FlyText/TextIcon_EXP2" sStragyIcon="G"/>
+  		<ExtraFlyData sAniName="baojiqian" iMonId="1135" sIcon="Atlas_FlyText/TextIcon_qian2" sStragyIcon="H"/>
+  		<ExtraFlyData sAniName="baojiqian" iMonId="1136" sIcon="Atlas_FlyText/TextIcon_qian2" sStragyIcon="H"/>
+  
+  		<ExtraFlyData sAniName="baojiexp" iMonId="5072" sIcon="Atlas_FlyText/TextIcon_EXP2" sStragyIcon="G"/>
+   		<ExtraFlyData sAniName="baojiexp" iMonId="5073" sIcon="Atlas_FlyText/TextIcon_EXP2" sStragyIcon="G"/>
+  		<ExtraFlyData sAniName="baojiqian" iMonId="5070" sIcon="Atlas_FlyText/TextIcon_qian2" sStragyIcon="H"/>
+  		<ExtraFlyData sAniName="baojiqian" iMonId="5071" sIcon="Atlas_FlyText/TextIcon_qian2" sStragyIcon="H"/>
+  	</FlyTextData>
+
+	<ABornPosList iDeley="396" sEffect="yingxiong_chusheng" sSound="mic_heroborn"> 
+		<SBornPos iId="1" fPosX="-7" fPosZ="0" fRotY="90"/><!-- 玩家自己的出生位置 -->
+	</ABornPosList>
+
+	<APreLoadHeroInfo>
+	<!--英雄预加载配置-->
+	<!--多线程优化：此处预加载配置不能超过10个。目前暂时还压得住，压不住了再说-->
+		<SPreHeroItem iHeroId="536" iSkinId="1011"/>
+		<SPreHeroItem iHeroId="537" iSkinId="1181"/>
+		<SPreHeroItem iHeroId="538" iSkinId="1061"/>
+		<SPreHeroItem iHeroId="539" iSkinId="1341"/>
+		<SPreHeroItem iHeroId="540" iSkinId="1101"/>
+		<SPreHeroItem iHeroId="492" iSkinId="1021"/>
+		<SPreHeroItem iHeroId="991" iSkinId="1161"/>		
+		<SPreHeroItem iHeroId="993" iSkinId="1031"/>
+		<SPreHeroItem iHeroId="994" iSkinId="1151"/>
+		<SPreHeroItem iHeroId="31048" iSkinId="1661"/>		
+  	</APreLoadHeroInfo>
+
+	<!--AI预加载列表配置-->
+	<ARobotList arrayiPreloadTreeItemID="3;18;20;25;28;32;33;36">
+	<!-- 玩家英雄 -->
+		<SRoboter iId="1" iLangeuageId="1" iPos="1" iCamp="1" iFaceId="101" iHeroId="990" fAttackParam="1"/>
+	</ARobotList>
+
+	<ATowerConfig>
+		<!-- <STower iId="1" iCamp="2" iMonsterId="3028" fPosX="41.22" fPosZ="0" fRotY="-90" iGuardTower="0" iSubType="4" iSeniorPosID="-1"/> -->
+		<!-- <STower iId="2" iCamp="2" iMonsterId="3019" fPosX="35.53" fPosZ="11" fRotY="-45" iGuardTower="1" iSubType="3" iSeniorPosID="1"/> -->
+		<!-- <STower iId="3" iCamp="2" iMonsterId="3019" fPosX="31.2" fPosZ="0" fRotY="-90" iGuardTower="1" iSubType="3" iSeniorPosID="2"/> -->
+		<!-- <STower iId="4" iCamp="2" iMonsterId="3019" fPosX="35.53" fPosZ="-11" fRotY="-135" iGuardTower="1" iSubType="3" iSeniorPosID="3"/> -->
+		<!-- <STower iId="5" iCamp="2" iMonsterId="3018" fPosX="26.45" fPosZ="21.64" fRotY="-45" iGuardTower="2" iSubType="2" iSeniorPosID="1"/> -->
+		<!-- <STower iId="6" iCamp="2" iMonsterId="3018" fPosX="21.2" fPosZ="-1.38" fRotY="-90" iGuardTower="3" iSubType="2" iSeniorPosID="2"/> -->
+		<!-- <STower iId="7" iCamp="2" iMonsterId="3018" fPosX="22.1" fPosZ="-25.2" fRotY="-135" iGuardTower="4" iSubType="2" iSeniorPosID="3"/><!--敌方下二塔 -->
+		<STower iId="8" iCamp="2" iMonsterId="3017" fPosX="11.21" fPosZ="35.9" fRotY="-45" iGuardTower="5" iSubType="1" iSeniorPosID="1"/>
+		<STower iId="9" iCamp="2" iMonsterId="3017" fPosX="10.18" fPosZ="-1.48" fRotY="-90" iGuardTower="6" iSubType="1" iSeniorPosID="2"/>
+		<!-- <STower iId="10" iCamp="2" iMonsterId="3017" fPosX="11.77" fPosZ="-36.04" fRotY="-135" iGuardTower="7" iSubType="1" iSeniorPosID="3"/><!--敌方下外塔 -->
+		
+		<!-- <STower iId="11" iCamp="1" iMonsterId="1009" fPosX="-41.22" fPosZ="0" fRotY="90" iGuardTower="0" iSubType="4" iSeniorPosID="-1"/> -->
+		<!-- <STower iId="12" iCamp="1" iMonsterId="1015" fPosX="-35.53" fPosZ="-11" fRotY="135" iGuardTower="11" iSubType="3" iSeniorPosID="6"/> -->
+		<!-- <STower iId="13" iCamp="1" iMonsterId="1015" fPosX="-31.2" fPosZ="0" fRotY="90" iGuardTower="11" iSubType="3" iSeniorPosID="5"/> -->
+		<!-- <STower iId="14" iCamp="1" iMonsterId="1015" fPosX="-35.53" fPosZ="11" fRotY="45" iGuardTower="11" iSubType="3" iSeniorPosID="4"/> -->
+		<!-- <STower iId="15" iCamp="1" iMonsterId="1013" fPosX="-26.45" fPosZ="-21.46" fRotY="135" iGuardTower="12" iSubType="2" iSeniorPosID="6"/> -->
+		<!-- <STower iId="16" iCamp="1" iMonsterId="1013" fPosX="-21.2" fPosZ="1.38" fRotY="90" iGuardTower="13" iSubType="2" iSeniorPosID="5"/> -->
+		<!-- <STower iId="17" iCamp="1" iMonsterId="1013" fPosX="-22.1" fPosZ="25" fRotY="45" iGuardTower="14" iSubType="2" iSeniorPosID="4"/> -->
+		<STower iId="18" iCamp="1" iMonsterId="1013" fPosX="-11.21" fPosZ="-35.9" fRotY="135" iGuardTower="15" iSubType="1" iSeniorPosID="6"/>
+		<STower iId="19" iCamp="1" iMonsterId="1013" fPosX="-10.18" fPosZ="1.48" fRotY="90" iGuardTower="16" iSubType="1" iSeniorPosID="5"/>
+		<STower iId="20" iCamp="1" iMonsterId="1013" fPosX="-11.77" fPosZ="36.04" fRotY="45" iGuardTower="17" iSubType="1" iSeniorPosID="4"/>
+		<STower iId="21" iCamp="2" iMonsterId="1011" fPosX="52" fPosZ="0" fRotY="90" iGuardTower="0" iSubType="0" iSeniorPosID="-1"/>
+		<STower iId="22" iCamp="1" iMonsterId="1012" fPosX="-52" fPosZ="0" fRotY="45" iGuardTower="0" iSubType="0" iSeniorPosID="-1"/>
+	</ATowerConfig>
+	
+	<AGuideMonsterConfig iTurnFollowStepID="0">	
+		<SGuideMonster iId="1" iDelay="0" iTargetID="2" >
+			<SGMonster iMonsterId="502" fPosX="-1" fPosZ="-36.5" fRotY="-90" iSubType="0" iSkill="0" iCamp="1"/><!--aitype :0 attack  1 follow-->
+		</SGuideMonster>
+
+		<SGuideMonster iId="2" iDelay="0" iTargetID="2">
+			<SGMonster iMonsterId="501" fPosX="1" fPosZ="16" fRotY="90" iSubType="0" iSkill="" iCamp="1" />
+			<SGMonster iMonsterId="503" fPosX="2" fPosZ="14" fRotY="90" iSubType="0" iSkill="" iCamp="1" />
+			<SGMonster iMonsterId="504" fPosX="-1" fPosZ="15" fRotY="90" iSubType="0" iSkill="" iCamp="1" />
+		</SGuideMonster>
+		<SGuideMonster iId="3" iDelay="0" iTargetID="1">
+			<SGMonster iMonsterId="506" fPosX="48" fPosZ="0" fRotY="90" iSubType="0" iSkill="" iCamp="2" />
+			<SGMonster iMonsterId="504" fPosX="48" fPosZ="0" fRotY="90" iSubType="0" iSkill="" iCamp="2" />
+			<SGMonster iMonsterId="508" fPosX="48" fPosZ="0" fRotY="90" iSubType="0" iSkill="" iCamp="2" />
+		</SGuideMonster>
+	
+		<SGuideMonster iId="4" iDelay="0" iTargetID="1">
+			<SGMonster iMonsterId="3103" fPosX="4" fPosZ="-29.8" fRotY="-90" iSubType="0" iSkill="" iCamp="2"/>
+		</SGuideMonster>
+		
+		<SGuideMonster iId="5" iDelay="0" iTargetID="1">
+			<SGMonster iMonsterId="3013" fPosX="-0.5" fPosZ="-21.5" fRotY="0" iSubType="3" iSkill="" iCamp="2"/>
+		</SGuideMonster>
+		
+		<SGuideMonster iId="6" iDelay="0" iTargetID="1">
+			<SGMonster iMonsterId="3012" fPosX="0.4" fPosZ="20.5" fRotY="180" iSubType="4" iSkill="" iCamp="2"/>
+		</SGuideMonster>		
+
+		<SGuideMonster iId="7" iDelay="0" iTargetID="1">
+			<SGMonster iMonsterId="3027" fPosX="-3" fPosZ="-15" fRotY="180" iSubType="0" iSkill="" iCamp="2"/>
+		</SGuideMonster>
+
+	</AGuideMonsterConfig>
+	
+	<!--兵线路点配置-->
+	<APathConfig>
+		<!--敌方上路小兵-->
+		<!-- <SPosTarget iId="1" iCamp="2" fPosX="36.4" fPosZ="0" fRosY="90" iStartTime="66" > -->
+			<!-- <STarget iId="1" fPosX="0" fPosZ="38.16"/> -->
+			<!-- <STarget iId="2" fPosX="-38.4" fPosZ="0"/> 	 -->
+		<!-- </SPosTarget> -->
+		<!--敌方中路小兵-->
+		<SPosTarget iId="2" iCamp="2" fPosX="0" fPosZ="0" fRosY="90" iStartTime="132" >
+			<!-- <STarget iId="1" fPosX="24.77" fPosZ="0.82"/> -->
+			<!-- <STarget iId="2" fPosX="9.69" fPosZ="0.13"/> -->
+			<STarget iId="3" fPosX="0" fPosZ="0"/>
+			<STarget iId="4" fPosX="-9.69" fPosZ="-0.13"/>
+			<STarget iId="5" fPosX="-24.77" fPosZ="-0.82"/>
+			<STarget iId="6" fPosX="-38.4" fPosZ="0"/> 
+		</SPosTarget>
+		<!--敌方下路小兵-->
+		<!-- <SPosTarget iId="3" iCamp="2" fPosX="36.4" fPosZ="0" fRosY="90" iStartTime="198" > -->
+			<!-- <STarget iId="1" fPosX="0" fPosZ="-38.16"/> -->
+			<!-- <STarget iId="2" fPosX="-11.2" fPosZ="-35.92"/> 	 -->
+			<!-- <STarget iId="2" fPosX="-38.4" fPosZ="0"/>  -->
+		<!-- </SPosTarget> -->
+		<!--友方上路小兵-->
+		<!-- <SPosTarget iId="4" iCamp="1" fPosX="-36.4" fPosZ="0" fRosY="90" iStartTime="264"> -->
+			<!-- <STarget iId="1" fPosX="0" fPosZ="38.16"/> -->
+			<!-- <STarget iId="2" fPosX="38.4" fPosZ="0"/>  	 -->
+		<!-- </SPosTarget> -->
+		<!--友方中路小兵-->
+		<SPosTarget iId="5" iCamp="1" fPosX="0" fPosZ="0" fRosY="90" iStartTime="330">
+			<!-- <STarget iId="1" fPosX="-24.77" fPosZ="-0.82"/> -->
+			<!-- <STarget iId="2" fPosX="-9.69" fPosZ="-0.13"/> -->
+			<STarget iId="3" fPosX="0" fPosZ="0"/>
+			<STarget iId="4" fPosX="9.69" fPosZ="0.13"/>
+			<STarget iId="5" fPosX="24.77" fPosZ="0.82"/>
+			<STarget iId="6" fPosX="38.4" fPosZ="0"/> 
+		</SPosTarget>
+		<!--友方下路小兵-->
+		<!-- <SPosTarget iId="6" iCamp="1" fPosX="-36.4" fPosZ="0" fRosY="90" iStartTime="396"> -->
+			<!-- <STarget iId="1" fPosX="0" fPosZ="-38.16"/> -->
+			<!-- <STarget iId="2" fPosX="11.77" fPosZ="-36.04"/>  -->
+			<!-- <STarget iId="3" fPosX="38.4" fPosZ="0"/>  -->
+		<!-- </SPosTarget> -->
+	</APathConfig>
+
+	<ASoldierConfig iSoldierDelayTime="1000"  iWaveDelayTime="30000">
+		<SCamp iId="1" >
+			<SSoldier iStartBornWave="1" iBaseId="3030" iWaveId="3030" iSeniorId="1001" iWaveMuti="1" iWaveStart="8" iSubBaseType="1" iSubWaveType="1" iSubSeniorIdType="1"/>
+			<SSoldier iStartBornWave="1" iBaseId="3030" iWaveId="3031" iSeniorId="1002" iWaveMuti="1" iWaveStart="8" iSubBaseType="1" iSubWaveType="2" iSubSeniorIdType="1"/>  		
+			<SSoldier iStartBornWave="1" iBaseId="3031" iWaveId="3032" iSeniorId="1017" iWaveMuti="1" iWaveStart="8" iSubBaseType="2" iSubWaveType="3" iSubSeniorIdType="3"/>
+		</SCamp>
+		<SCamp iId="2" >
+			<SSoldier iStartBornWave="1" iBaseId="1004" iWaveId="1004" iSeniorId="1004" iWaveMuti="1" iWaveStart="8" iSubBaseType="1" iSubWaveType="1" iSubSeniorIdType="1"/>
+			<SSoldier iStartBornWave="1" iBaseId="1004" iWaveId="1005" iSeniorId="1005" iWaveMuti="1" iWaveStart="8" iSubBaseType="1" iSubWaveType="2" iSubSeniorIdType="1"/>  		
+			<SSoldier iStartBornWave="1" iBaseId="1005" iWaveId="1006" iSeniorId="1018" iWaveMuti="1" iWaveStart="8" iSubBaseType="2" iSubWaveType="3" iSubSeniorIdType="3"/>
+		</SCamp>
+	</ASoldierConfig>
+		
+	<ABossRewardConfig iSoldierDelayTime="1000" >
+		<SCCamp iId="1" >
+			<SSSoldier iBaseId="3029" />			
+		</SCCamp>
+		<SCCamp iId="2" >
+			<SSSoldier iBaseId="3029" />
+		</SCCamp>
+	</ABossRewardConfig>
+	
+	
+	<AIPartolPath>
+		<SPosTargetAI iId="2" iCamp="2" fPosX="37.4" fPosZ="2.6" fRosY="-18" iStartTime="10066" > <!--上路-->
+		  <STargetAI iId="1" fPosX="3.5" fPosZ="13.5"/>  
+		  <STargetAI iId="2" fPosX="2.5" fPosZ="16"/>  
+		  <STargetAI iId="3" fPosX="-1" fPosZ="16"/>  
+		  <STargetAI iId="4" fPosX="-2.5" fPosZ="13.5"/>
+		  <STargetAI iId="5" fPosX="-1" fPosZ="11"/>
+	      <STargetAI iId="6" fPosX="2" fPosZ="11"/>
+		</SPosTargetAI>
+		<SPosTargetAI iId="1" iCamp="2" fPosX="37.4" fPosZ="2.6" fRosY="-18" iStartTime="10066" > <!--下路-->
+		  <STargetAI iId="1" fPosX="-3.5" fPosZ="-13.5"/>
+          <STargetAI iId="2" fPosX="-2.5" fPosZ="-16"/>  	
+          <STargetAI iId="3" fPosX="1" fPosZ="-16"/> 	
+		  <STargetAI iId="4" fPosX="2.5" fPosZ="-13.5"/>	
+		  <STargetAI iId="5" fPosX="1" fPosZ="-11"/>
+		  <STargetAI iId="6" fPosX="-2" fPosZ="-11"/>
+		</SPosTargetAI>
+	</AIPartolPath>	
+	
+	<!-- 预加载小兵野怪-->
+	<AMonsterCache>		
+		<SMonsterCache iId="1001" iCacheNum="24" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1002" iCacheNum="12" iEffId="1002" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1003" iCacheNum="6" iEffId="1003" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1004" iCacheNum="24" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1005" iCacheNum="12" iEffId="1002" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1006" iCacheNum="6" iEffId="1003" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1009" iCacheNum="1" iEffId="1009" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1007" iCacheNum="3" iEffId="1007" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1010" iCacheNum="1" iEffId="1010" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1008" iCacheNum="3" iEffId="1008" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="2002" iCacheNum="1" iEffId="2002" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="2003" iCacheNum="1" iEffId="2003" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="2004" iCacheNum="2" iEffId="2004" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="2005" iCacheNum="2" iEffId="2005" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="2006" iCacheNum="2" iEffId="2006" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="2007" iCacheNum="2" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="2008" iCacheNum="2" iEffId="2008" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="2009" iCacheNum="2" iEffId="2009" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="2010" iCacheNum="1" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="1"/>
+		<SMonsterCache iId="1013" iCacheNum="3" iEffId="1007" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1014" iCacheNum="3" iEffId="1008" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1015" iCacheNum="3" iEffId="1007" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1016" iCacheNum="3" iEffId="1008" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1017" iCacheNum="6" iEffId="1003" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1018" iCacheNum="6" iEffId="1003" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1019" iCacheNum="6" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1020" iCacheNum="6" iEffId="1002" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1021" iCacheNum="6" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1022" iCacheNum="6" iEffId="1002" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="2011" iCacheNum="2" iEffId="2011" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+	    <SMonsterCache iId="2012" iCacheNum="2" iEffId="2012" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+	    <SMonsterCache iId="3002" iCacheNum="9" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+	    <SMonsterCache iId="3005" iCacheNum="9" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+	    <SMonsterCache iId="3055" iCacheNum="9" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+	    <SMonsterCache iId="3056" iCacheNum="9" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+	    <SMonsterCache iId="4009" iCacheNum="1" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>	
+	    <SMonsterCache iId="4010" iCacheNum="1" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>	
+	    <SMonsterCache iId="4011" iCacheNum="1" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>	
+	    <SMonsterCache iId="4012" iCacheNum="1" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>		
+		<SMonsterCache iId="4001" iCacheNum="24" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="4002" iCacheNum="12" iEffId="1002" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="4003" iCacheNum="6" iEffId="1003" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="4004" iCacheNum="24" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="4005" iCacheNum="12" iEffId="1002" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="4006" iCacheNum="6" iEffId="1003" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>	
+		<SMonsterCache iId="3027" iCacheNum="1" iEffId="1003" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>		
+		<SMonsterCache iId="3103" iCacheNum="2" iEffId="1003" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3061" iCacheNum="1" iEffId="1010" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3066" iCacheNum="2" iEffId="1009" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3250" iCacheNum="24" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>	
+		<SMonsterCache iId="3251" iCacheNum="24" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>	
+		<SMonsterCache iId="3252" iCacheNum="24" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>	
+		<SMonsterCache iId="3253" iCacheNum="24" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>	
+		<SMonsterCache iId="3254" iCacheNum="24" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>	
+		<SMonsterCache iId="3255" iCacheNum="24" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>	
+		<SMonsterCache iId="3258" iCacheNum="2" iEffId="1003" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="4027" iCacheNum="2" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>	
+		<SMonsterCache iId="4028" iCacheNum="2" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>	
+		<SMonsterCache iId="4029" iCacheNum="2" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="4030" iCacheNum="2" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>	
+		<SMonsterCache iId="4031" iCacheNum="2" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>	
+		<SMonsterCache iId="4032" iCacheNum="2" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>		
+	</AMonsterCache>
+	
+
+  	<ARandomMonsterConfig>
+  	</ARandomMonsterConfig>
+  
+ 	<AGuideLineBlock>
+		<SGuideLineBlock iId="1" fPos1X="-20.32" fPos1Y="0" fPos1Z="-3.49" fPos2X="-19.29" fPos2Y="0" fPos2Z="3.45" fLineWidth="1"/><!--拦中路第二塔兵线-->	
+		<SGuideLineBlock iId="2" fPos1X="-18.11" fPos1Y="0" fPos1Z="3.85" fPos2X="-14.35" fPos2Y="0" fPos2Z="3.9" fLineWidth="1"/><!--拦中路上半野区的第二个入口-->
+		<SGuideLineBlock iId="3" fPos1X="-8.5" fPos1Y="0" fPos1Z="4.5" fPos2X="-4.5" fPos2Y="0" fPos2Z="4.5" fLineWidth="1"/><!--拦中路上半野区的第三个入口-->
+		<!-- <SGuideLineBlock iId="4" fPos1X="-4" fPos1Y="0" fPos1Z="4.5" fPos2X="3.5" fPos2Y="0" fPos2Z="4.5" fLineWidth="1"/><!--拦中路上半个河道-->
+		<SGuideLineBlock iId="5" fPos1X="4.5" fPos1Y="0" fPos1Z="-5" fPos2X="3.5" fPos2Y="0" fPos2Z="4.5" fLineWidth="1"/> <!--拦中路敌方一塔兵线-->
+		<SGuideLineBlock iId="6" fPos1X="-3.2" fPos1Y="0" fPos1Z="-19.1" fPos2X="-9.1" fPos2Y="0" fPos2Z="-7.14" fLineWidth="1"/><!--拦灰熊去河道（为了不让甲虫卡关）
+		<SGuideLineBlock iId="7" fPos1X="-8.5" fPos1Y="0" fPos1Z="-13" fPos2X="-9.5" fPos2Y="0" fPos2Z="-19" fLineWidth="1"/><!--拦己方下半野区飓风眼去往河道的-->
+		<!-- <SGuideLineBlock iId="8" fPos1X="-4.5" fPos1Y="0" fPos1Z="-29" fPos2X="5.5" fPos2Y="0" fPos2Z="-26" fLineWidth="1"/><!--拦下路gank1-->
+		<!-- <SGuideLineBlock iId="9" fPos1X="-3.78" fPos1Y="0" fPos1Z="-32.85" fPos2X="7.6" fPos2Y="0" fPos2Z="-30.9" fLineWidth="1"/><!--拦下路gank2-->
+		<!-- <SGuideLineBlock iId="10" fPos1X="-4.5" fPos1Y="0" fPos1Z="-29" fPos2X="5.5" fPos2Y="0" fPos2Z="-26" fLineWidth="1" iType="1"/><!--拦下路先打金币蟹-->
+		<SGuideLineBlock iId="11" fPos1X="-9.5" fPos1Y="0" fPos1Z="-18.5" fPos2X="8" fPos2Y="0" fPos2Z="-18.5" fLineWidth="1" /><!--拦龙龟（表现）
+		<!--<SGuideLineBlock iId="1011" fPos1X="7.1" fPos1Y="0" fPos1Z="-21.5" fPos2X="-8.5" fPos2Y="0" fPos2Z="-22" fLineWidth="12" />--><!--拦龙龟（实际）-->
+		<SGuideLineBlock iId="12" fPos1X="4" fPos1Y="0" fPos1Z="-10" fPos2X="8" fPos2Y="0" fPos2Z="-18" fLineWidth="1" /><!--拦敌方蓝buff去往河道入口-->
+		<SGuideLineBlock iId="13" fPos1X="7" fPos1Y="0" fPos1Z="-22.5" fPos2X="5.5" fPos2Y="0" fPos2Z="-26.5" fLineWidth="1" /><!--拦敌方下半野三角区-->
+		<SGuideLineBlock iId="14" fPos1X="-20" fPos1Y="0" fPos1Z="-4.5" fPos2X="-15.5" fPos2Y="0" fPos2Z="-4.7" fLineWidth="1"/><!--拦中路下半野区的第二个入口-->
+		<SGuideLineBlock iId="15" fPos1X="-4" fPos1Y="0" fPos1Z="-30" fPos2X="-7.5" fPos2Y="0" fPos2Z="-24.3" fLineWidth="1"/><!--拦河道去往己方下野区甲虫
+		<!-- <SGuideLineBlock iId="16" fPos1X="-5.8" fPos1Y="0" fPos1Z="-34" fPos2X="-10.5" fPos2Y="0" fPos2Z="-40.3" fLineWidth="1"/><!--拦下路一塔兵线-->
+		<SGuideLineBlock iId="17" fPos1X="5.5" fPos1Y="0" fPos1Z="-33.5" fPos2X="8.5" fPos2Y="0" fPos2Z="-42.5" fLineWidth="1"/><!--拦下路敌一塔兵线
+		<SGuideLineBlock iId="18" fPos1X="-31.49" fPos1Y="0" fPos1Z="-10.9" fPos2X="-35.19" fPos2Y="0" fPos2Z="-15.71" fLineWidth="1"/><!--拦住下路高地-->
+		<SGuideLineBlock iId="19" fPos1X="-35.73" fPos1Y="0" fPos1Z="15.73" fPos2X="-31.75" fPos2Y="0" fPos2Z="10.92" fLineWidth="1"/><!--拦住上路高地-->		
+		<SGuideLineBlock iId="20" fPos1X="31.49" fPos1Y="0" fPos1Z="-10.9" fPos2X="35.19" fPos2Y="0" fPos2Z="-15.71" fLineWidth="1"/><!--拦住下路敌方高地-->
+		<SGuideLineBlock iId="21" fPos1X="35.73" fPos1Y="0" fPos1Z="15.73" fPos2X="31.75" fPos2Y="0" fPos2Z="10.92" fLineWidth="1"/><!--拦住上路敌方高地-->			
+		<SGuideLineBlock iId="22" fPos1X="4.5" fPos1Y="0" fPos1Z="4.5" fPos2X="28.9" fPos2Y="0" fPos2Z="3.5" fLineWidth="1"/><!--拦住中路敌方上野区-->
+		<SGuideLineBlock iId="23" fPos1X="4.5" fPos1Y="0" fPos1Z="-4.5" fPos2X="28.9" fPos2Y="0" fPos2Z="-3.5" fLineWidth="1"/><!--拦住中路敌方下野区-->	
+		<SGuideLineBlock iId="24" fPos1X="-4" fPos1Y="0" fPos1Z="4.5" fPos2X="3.5" fPos2Y="0" fPos2Z="4.5" fLineWidth="1" iType="1"/><!--拦中路上半个河道
+		<SGuideLineBlock iId="25" fPos1X="4.5" fPos1Y="0" fPos1Z="-4.5" fPos2X="-3.5" fPos2Y="0" fPos2Z="-4.5" fLineWidth="1" iType="1"/><!--拦中路下半个河道
+		<SGuideLineBlock iId="26" fPos1X="-28.4" fPos1Y="0" fPos1Z="3.06" fPos2X="-23.26" fPos2Y="0" fPos2Z="4.49" fLineWidth="1"/><!--拦住中路上半野区第一个入口-->
+		<SGuideLineBlock iId="27" fPos1X="-23.84" fPos1Y="0" fPos1Z="-4.42" fPos2X="-28.5" fPos2Y="0" fPos2Z="-3.09" fLineWidth="1"/><!--拦住中路下半野区第一个入口-->	
+		<SGuideLineBlock iId="28 " fPos1X="-1.32" fPos1Y="0" fPos1Z="18.56" fPos2X="-7.22" fPos2Y="0" fPos2Z="16.29" fLineWidth="1"/><!--领主路口到蓝buff1-->
+		<SGuideLineBlock iId="29 " fPos1X="-6.95" fPos1Y="0" fPos1Z="15.49" fPos2X="-7.97" fPos2Y="0" fPos2Z="18.6" fLineWidth="1"/><!--领主路口到蓝buff2-->
+		<SGuideLineBlock iId="30 " fPos1X="3.02" fPos1Y="0" fPos1Z="18.92" fPos2X="8.77" fPos2Y="0" fPos2Z="13.49" fLineWidth="1"/><!--领主路口到敌方野区-->
+		<SGuideLineBlock iId="31 " fPos1X="3.41" fPos1Y="0" fPos1Z="10.19" fPos2X="8.77" fPos2Y="0" fPos2Z="13.49" fLineWidth="1"/><!--敌方中路到河道-->
+		<SGuideLineBlock iId="32 " fPos1X="-7.1" fPos1Y="0" fPos1Z="15.5" fPos2X="-4.3" fPos2Y="0" fPos2Z="10.28" fLineWidth="3"/><!--蓝buff到上河道-->		
+		<SGuideLineBlock iId="33 " fPos1X="-6.55" fPos1Y="0" fPos1Z="15.5" fPos2X="8.5" fPos2Y="0" fPos2Z="15.3" fLineWidth="3"/><!--拦住领主门口-->	
+		<!-- <SGuideLineBlock iId="34 " fPos1X="4" fPos1Y="0" fPos1Z="-4.5" fPos2X="-3.5" fPos2Y="0" fPos2Z="-4.5" fLineWidth="3"/><!--拦住中路到下河道-->
+		<SGuideLineBlock iId="35 " fPos1X="-9.88" fPos1Y="0" fPos1Z="6.5" fPos2X="-6.8" fPos2Y="0" fPos2Z="14.8" fLineWidth="3"/><!--拦住蓝buff到河道-->	
+		<SGuideLineBlock iId="36" fPos1X="-8.88" fPos1Y="0" fPos1Z="-8.59" fPos2X="-9.26" fPos2Y="0" fPos2Z="-12.22" fLineWidth="1"/><!--拦灰熊去往河道的-->
+		<SGuideLineBlock iId="37" fPos1X="-8.82" fPos1Y="0" fPos1Z="-8.34" fPos2X="-3.62" fPos2Y="0" fPos2Z="-4.38" fLineWidth="1"/><!--开局拦河道蟹
+		<SGuideLineBlock iId="38" fPos1X="-13.28" fPos1Y="0" fPos1Z="-21.43" fPos2X="-13.52" fPos2Y="0" fPos2Z="-26.5" fLineWidth="1"/><!--开局拦巴蒙退路1-->
+		<!-- <SGuideLineBlock iId="39" fPos1X="-10.09" fPos1Y="0" fPos1Z="-30.01" fPos2X="-13.52" fPos2Y="0" fPos2Z="-26.5" fLineWidth="1"/><!--开局拦巴蒙退路2-->
+		<!-- <SGuideLineBlock iId="40" fPos1X="-8" fPos1Y="0" fPos1Z="-24.2" fPos2X="7" fPos2Y="0" fPos2Z="-24.2" fLineWidth="1"/><!--拦玩家退路1-->
+		<SGuideLineBlock iId="41" fPos1X="-8.2" fPos1Y="0" fPos1Z="-24.1" fPos2X="-9.64" fPos2Y="0" fPos2Z="-30.39" fLineWidth="1"/><!--拦己方甲虫-->
+		<SGuideLineBlock iId="42" fPos1X="-15.53" fPos1Y="0" fPos1Z="-36.3" fPos2X="-9.64" fPos2Y="0" fPos2Z="-30.39" fLineWidth="1"/><!--拦己方甲虫-->
+		<SGuideLineBlock iId="43" fPos1X="20.32" fPos1Y="0" fPos1Z="-3.49" fPos2X="19.29" fPos2Y="0" fPos2Z="3.45" fLineWidth="1"/><!--拦敌方二塔后兵线-->	
+		<SGuideLineBlock iId="44" fPos1X="7" fPos1Y="0" fPos1Z="-22.5" fPos2X="11.8" fPos2Y="0" fPos2Z="-23" fLineWidth="1"/><!--拦敌方二塔后兵线-->
+		<SGuideLineBlock iId="45" fPos1X="-4" fPos1Y="0" fPos1Z="4.5" fPos2X="3.5" fPos2Y="0" fPos2Z="4.5" fLineWidth="1"/><!--拦上半野区-->	
+	</AGuideLineBlock> 
+
+	<AGuideSelectHeroConfig>
+	<!-- 凡客莎娜 -->
+		<SGuideSelectHeroItem iId="38"  iHeroId="983"  sMufName="Muf_Newbie_ShooterSkill_01;Muf_Newbie_ShooterSkill_02;Muf_Newbie_ShooterSkill_03"/>
+	<!-- 维尔 -->
+		<SGuideSelectHeroItem iId="66"  iHeroId="31048"  sMufName="Muf_Newbie_ShooterSkill_01;Muf_Newbie_ShooterSkill_02;Muf_Newbie_ShooterSkill_03"/>		
+	</AGuideSelectHeroConfig>
+
+  	<AMoneyBoxConfig>			
+ 	</AMoneyBoxConfig>
+	<!-- 初始金钱；一血额外金钱；每单位时间工资；工资金额；工资起始时间；其他暂未用 -->
+	<VBaseMoneyConfig iInitMoney="1500" iFristHeadValue="0" iWageNum="6" iWageInterval="2" iWageStartTime="99999999" iStopContinueKillMoney="" iStopContinueKillExtra="" iStopContinueKillMax=""/>
+	<!-- 升2经验；每级比上级多的经验；每级比上级多的幂次（暂未用，安卓/ios计算方式不同可能不同步）；最大等级；初始等级 -->
+	<VRoleExp iBase="170" iLevelUp="110" fLvUpExpRate="0" iLevelMax="15" iInitLevel="1"/>
+	<!-- 击杀初始经验；每级比上级多的经验；每级比上级多的幂次（暂未用，同上）；每次死亡经验衰减比例；死亡提供的最少经验 -->
+	<VHeadExp iBase="95" iLevelExp="0" fLvUpExpRate="0" fContinueDeadPara="0" iMinExp="40" />
+	<!-- 击杀初始金钱；每连续死亡比之前减少的金钱；连杀计数；之后每次击杀自身将提供额外被击杀金钱数；每次击杀或助攻后连死状态回复的次数(0默认，1次就回到1杀状态)-->
+	<VHeadMoney iBase="300" iContinueDeadSub="0" iContinueKillNum="3" iContinueKillAdd="0" iContinueDeadBack="0"/>
+	<!-- 每单位时间经验自然增长；自然增长起始时间；每分钟自然增长系数，公式为：[(分钟数-1)*fTimepara + iWageBaseNum] -->
+	<VWageExp iWageBaseNum="0" iWageStartTime="0" fTimepara="0"/>
+	<!-- 士兵奖励范围；士兵奖励分享时金钱额外比例；经验额外比例；野怪分享范围；野怪奖励分享时金钱额外比例；经验额外比例；助攻奖励额外比例(金钱+经验?)；补刀额外金钱收益；补刀额外经验收益；野怪尾刀额外金钱；野怪尾刀额外经验；防御塔护盾金钱分享范围；金钱分享值；金钱分享比例 -->
+	<VRewordPara iSoldierShareRange="7" fSoldierMoneyShareExtra="0.3" fSoldierExpShareExtra="0.3" iWildShareRange="5" fWildMoneyShareExtra="0.3" fWildExpShareExtra="0.3" fAssistShare="0.6" fKillSoldierMoneyExtra="0" fKillSoldierExpExtra="0" fKillWildMoneyExtra="1.35" fKillWildExpExtra="0.2" fAgo3TownMoneyShareRange="7" fAgo3TownMoneyShareBase="0" fAgo3TownMoneySharePer="0.1600001" />
+	<!-- iBase初始死亡时间；iLevelUp每级额外死亡时间；iTimeUp每分钟额外死亡时间，iTimeMax限制最大时间（单位毫秒，在非0的时候起效） -->
+	<VDeathTime iBase="15000" iLevelUp="100" iTimeUp="100" iTimeMax="15000"/>
+	<!-- 英雄额外学会的技能：回城；回复；装备主动技能格子-->
+	<VBattleSkill iFirst="20000" iSecond="20010"/>
+	<VGameAword iBaseExp="40" iWinnerExtra="30" iTimeExtra="2" />
+	<!-- 发信号CD-->
+	<VBattleMapSignCD iCd="2000"/>
+
+	<VBattleHeroVoice iCancelSpan="8" iPlayMin="10" iPlayMax="14"/>
+	<VRobotDeathTimeInCrease iFriend="-1000" iEnemy="1000"/>
+	<VHeadPoolSize iMonsterSize="21" iMonsterMaxSize="300" iHeroSize="13" iHeroMaxSize="25" iCommonTowerSize="3" iCommonTowerMaxSize="12" iBaseTowerSize="1" iBaseTowerMaxSize="2" iBossSize="1" iBossMaxSize="5" iBuffCreepSize="2" iBuffCreepMaxSize="5" iCommonCreepSize="3" iCommonCreepMaxSize="10" iDpsRobotSize="0" iDpsRobotMaxSize="100" iSurvivalDyingSize="0" iSurvivalDyingMaxSize="0" iHeroDeadSize="0" iHeroDeadMaxSize="0" />
+	<GuideSkill iSummonSkillId="20020"/>
+<SkillDamageConf iSkillId="1730;220;820;2020;2030;4210;7427;7417;8532;12160;930" fSkillDmgRate="57888.9" iSyncSkillBytes="1"></SkillDamageConf>
+</root>	
+
+	
+

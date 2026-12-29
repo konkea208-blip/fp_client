@@ -1,0 +1,249 @@
+<!--全服部分是通用版的配置，当其他国家配置与全服相同的id时，会替换全服对应ID的配置-->
+<root>
+<!--
++--------------------------------------------+
+| MIKU MODX                                  
+| DEV     : @Murii_murii                       
+| DATE    : 02-12-2026                       
+| TOOL    : MURII DEVLOPER PRO          
+| VERSION : 3.14.6                            
++--------------------------------------------+
+-->
+	<VEndTime fTime="9.2"/>
+	<VResourceCache>
+	<!--全服部分需要加载的资源部分 iNecessary标识必要资源，必要资源加载失败则跳过动画-->
+    <SResourceCache iId="1" sName="hero_shooter_newguid" iCacheNum="1"/>
+    <SResourceCache iId="2" sName="red_FighterSoldier_guide" iCacheNum="5"/>
+    <SResourceCache iId="3" sName="red_WizardSoldier_guide" iCacheNum="2"/>
+    <SResourceCache iId="4" sName="GuideCameraEudora" iCacheNum="1"/>
+	<SResourceCache iId="5" sName="GuideCameraHeroEnter" iCacheNum="1" iNecessary="1"/>
+    <SResourceCache iId="5" sName="tut_jiangluo" iCacheNum="1"/>
+    <SResourceCache iId="6" sName="blueTowernew_low" iCacheNum="9"/>
+    <SResourceCache iId="7" sName="redTowernew_low" iCacheNum="9"/>
+    <SResourceCache iId="8" sName="bluehomeTowernew_low" iCacheNum="1"/>
+    <SResourceCache iId="9" sName="redhomeTowernew_low" iCacheNum="1"/>
+    <SResourceCache iId="10" sName="tut_wuqi" iCacheNum="1"/>
+    <SResourceCache iId="11" sName="hero_shooter_skin" iCacheNum="1"/>
+    <SResourceCache iId="12" sName="tut_jiangluo_01" iCacheNum="1"/>
+	<SResourceCache iId="13" sName="FX_UI_cloud_scenecut_01_MC" iCacheNum="1"/>
+	<SResourceCache iId="14" sName="Fx_UI_LOADING02_zhuanchang" iCacheNum="1"/>
+	<SResourceCache iId="15" sName="hero_gongjianshou_skin" iCacheNum="1"/>
+	<SResourceCache iId="16" sName="hero_Hilda_skin" iCacheNum="1"/>
+	<SResourceCache iId="17" sName="hero_snow_skin" iCacheNum="1"/>
+	<SResourceCache iId="18" sName="hero_newfiremagic_skin" iCacheNum="1"/>
+	<SResourceCache iId="19" sName="zzp1_yingxiong_chusheng" iCacheNum="5"/>
+	<SResourceCache iId="20" sName="yingxiong_chusheng" iCacheNum="5"/>
+	</VResourceCache>
+
+
+	<AEventPlay>
+    <!-- 转场特效：0.53s  -->
+	<!--iType="1"  3d物体   ="2"  音效    ="3"  UI特效   -->
+    <SPrefabsName iId="1" sName="Fx_UI_LOADING02_zhuanchang" iType="3">
+      <SAction fTime="0" iTarObj="" sTarPath="" sTagPos="0,0,0" sTagRot="0,0,0" fMoveTime="0" fRotTime="0" sAnimation=""/>
+    </SPrefabsName>
+
+
+	<!-- 摄像机动画：2.5s -->
+    <SPrefabsName iId="3" sName="GuideCameraHeroEnter" iType="1">
+      <SAction fTime="0" iTarObj="" sTarPath="" sTagPos="0,0,0" sTagRot="0,0,0" fMoveTime="0" fRotTime="0" sAnimation="Fx_UI_ACT_92_yindao_cam"/>
+    </SPrefabsName>
+    
+	<!-- 蕾拉登场： -->
+    <SPrefabsName iId="4" sName="hero_shooter_newguid" iType="1">
+	  <SAction fTime="3.0" sTagPos="-50.7,0,1.3" sTagRot="0,90,0" fMoveTime="" fRotTime="" sAnimation="guide_action"/>
+    </SPrefabsName>
+	<!--<SPrefabsName iId="4" sName="hero_shooter_skin" iType="1">
+	  <SAction fTime="3.0" sTagPos="-50.7,0,1.3" sTagRot="0,90,0" fMoveTime="" fRotTime="" sAnimation="fight_idle"/>
+    </SPrefabsName>-->
+	
+	<!-- 其他英雄登场：-->
+	 <SPrefabsName iId="5" sName="hero_gongjianshou_skin" iType="1">
+	  <SAction fTime="7.0" sTagPos="-50.7,0,-1.3" sTagRot="0,90,0" fMoveTime="" fRotTime="" sAnimation="fight_idle"/>
+    </SPrefabsName>
+	
+	 <SPrefabsName iId="6" sName="hero_Hilda_skin" iType="1">
+	  <SAction fTime="7.0" sTagPos="-52.55,0,-0.76" sTagRot="0,90,0" fMoveTime="" fRotTime="" sAnimation="fight_idle"/>
+    </SPrefabsName>
+	
+	 <SPrefabsName iId="7" sName="hero_newfiremagic_skin" iType="1">
+	  <SAction fTime="7.0" sTagPos="-52.55,0,0.76" sTagRot="0,90,0" fMoveTime="" fRotTime="" sAnimation="fight_idle"/>
+    </SPrefabsName>
+
+	<!-- 蕾拉登场特效： -->
+    <SPrefabsName iId="8" sName="tut_jiangluo" iType="1"><!-- 蕾拉砸地 -->
+      <SAction fTime="2.7" sTagPos="-50.7,0,1.3" sTagRot="0,0,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+	
+    <SPrefabsName iId="9" sName="tut_jiangluo_01" iType="1"><!-- 蕾拉起身 -->
+	<SAction fTime="2.7" sTagPos="-50.7,0,1.3" sTagRot="0,0,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+
+    <SPrefabsName iId="10" sName="tut_wuqi" iType="1"><!-- 武器飞舞 -->
+      <SAction fTime="2.1" iTarObj="-50.7,0,1.3" sTarPath="hero_shooter_newguid/Bip001/Bip001 Prop1/Bone007/Skillpos2" sTagPos="-0.01,0.021,0.039" sTagRot="" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+	
+	<!-- 其他英雄登场特效： -->
+	<SPrefabsName iId="11" sName="zzp1_yingxiong_chusheng" iType="1"><!-- 弥亚登场 -->
+      <SAction fTime="6.7" sTagPos="-50.7,0,-1.3" sTagRot="0,0,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+
+	<SPrefabsName iId="12" sName="zzp1_yingxiong_chusheng" iType="1"><!-- 希尔达登场 -->
+      <SAction fTime="6.7" sTagPos="-52.55,0,-0.76" sTagRot="0,0,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+
+	<SPrefabsName iId="13" sName="zzp1_yingxiong_chusheng" iType="1"><!-- 泰格瑞尔登场 -->
+      <SAction fTime="6.7" sTagPos="-52.55,0,0.76" sTagRot="0,0,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>	
+	
+	<SPrefabsName iId="14" sName="yingxiong_chusheng" iType="1"><!-- 弥亚登场 -->
+      <SAction fTime="6.7" sTagPos="-50.7,0,-1.3" sTagRot="0,0,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+
+	<SPrefabsName iId="15" sName="yingxiong_chusheng" iType="1"><!-- 希尔达登场 -->
+      <SAction fTime="6.7" sTagPos="-52.55,0,-0.76" sTagRot="0,0,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+
+	<SPrefabsName iId="16" sName="yingxiong_chusheng" iType="1"><!--  泰格瑞尔登场 -->
+      <SAction fTime="6.7" sTagPos="-52.55,0,0.76" sTagRot="0,0,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>	
+	
+	<!-- 场景建筑： -->
+  	<SPrefabsName iId="101" sName="redTowernew_low" iType="1">
+    <SAction fTime="0" sTagPos="35.53,0,11" sTagRot="0,-45,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+	
+	<SPrefabsName iId="102" sName="redTowernew_low" iType="1">
+     <SAction fTime="0" sTagPos="31.2,0,0" sTagRot="0,-90,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+	
+	<SPrefabsName iId="103" sName="redTowernew_low" iType="1">
+     <SAction fTime="0" sTagPos="35.53,0,-11" sTagRot="0,-135,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+	
+	<SPrefabsName iId="104" sName="redTowernew_low" iType="1">
+    <SAction fTime="0" sTagPos="26.45,0,21.46" sTagRot="0,-52,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+	
+	<SPrefabsName iId="105" sName="redTowernew_low" iType="1">
+     <SAction fTime="0" sTagPos="21.2,0,-1.38" sTagRot="0,-94,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+	
+	<SPrefabsName iId="106" sName="redTowernew_low" iType="1">
+     <SAction fTime="0" sTagPos="22.1,0,-25.2" sTagRot="0,-129,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+	
+	<SPrefabsName iId="107" sName="redTowernew_low" iType="1">
+    <SAction fTime="0" sTagPos="11.21,0,35.9" sTagRot="0,-48,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+	
+	<SPrefabsName iId="108" sName="redTowernew_low" iType="1">
+     <SAction fTime="0" sTagPos="10.18,0,-1.48" sTagRot="0,-85,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+	
+	<SPrefabsName iId="109" sName="redTowernew_low" iType="1">
+     <SAction fTime="0" sTagPos="11.77,0,-36.04" sTagRot="0,-135,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+	
+	<SPrefabsName iId="110" sName="redhomeTowernew_low" iType="1">
+       <SAction fTime="0" sTagPos="41.22,0,0" sTagRot="0,-90,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+	
+	<SPrefabsName iId="201" sName="blueTowernew_low" iType="1">
+    <SAction fTime="0" sTagPos="-35.53,0,11" sTagRot="0,135,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+	
+	<SPrefabsName iId="202" sName="blueTowernew_low" iType="1">
+     <SAction fTime="0" sTagPos="-31.2,0,0" sTagRot="0,90,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+	
+	<SPrefabsName iId="203" sName="blueTowernew_low" iType="1">
+     <SAction fTime="0" sTagPos="-35.53,0,-11" sTagRot="0,45,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+	
+	<SPrefabsName iId="204" sName="blueTowernew_low" iType="1">
+    <SAction fTime="0" sTagPos="-26.45,0,-21.46" sTagRot="0,135,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+	
+	<SPrefabsName iId="205" sName="blueTowernew_low" iType="1">
+     <SAction fTime="0" sTagPos="-21.2,0,1.38" sTagRot="0,90,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+	
+	<SPrefabsName iId="206" sName="blueTowernew_low" iType="1">
+     <SAction fTime="0" sTagPos="-22.1,0,25.2" sTagRot="0,41,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+	
+	<SPrefabsName iId="207" sName="blueTowernew_low" iType="1">
+    <SAction fTime="0" sTagPos="-11.21,0,-35.9" sTagRot="0,135,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+	
+	<SPrefabsName iId="208" sName="blueTowernew_low" iType="1">
+     <SAction fTime="0" sTagPos="-10.18,0,1.48" sTagRot="0,85,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+	
+	<SPrefabsName iId="209" sName="blueTowernew_low" iType="1">
+     <SAction fTime="0" sTagPos="-11.77,0,36.04" sTagRot="0,48,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+	
+	<SPrefabsName iId="210" sName="bluehomeTowernew_low" iType="1">
+       <SAction fTime="0" sTagPos="-41.22,0,0" sTagRot="0,90,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+
+    <!-- 其他英雄登场： -->
+    <!--<SPrefabsName iId="9" sName="red_WizardSoldier_guide" iType="1">
+      <SAction fTime="0" sTagPos="5.52,0,-1" sTagRot="0,90,0" fMoveTime="" fRotTime="" sAnimation="run"/>
+      <SAction fTime="0" sTagPos="9.72,0,-1" sTagRot="0,90,0" fMoveTime="2" fRotTime="" sAnimation="run"/>
+      <SAction fTime="1.2" sTagPos="9.72,0,-1" sTagRot="0,90,0" fMoveTime="1.3" fRotTime="" sAnimation="run"/>
+      <SAction fTime="2.5" sTagPos="-6.72,0,-1" sTagRot="0,90,0" fMoveTime="2.7" fRotTime="" sAnimation="fly"/>
+      <SAction fTime="5.2" sTagPos="-7.72,-100,-1" sTagRot="0,90,0" fMoveTime="0.5" fRotTime="" sAnimation="fly"/>
+    </SPrefabsName>-->
+	
+	<!--<SPrefabsName iId="12" sName="eudora_skill02_hit" iType="1">
+      <SAction fTime="2" sTagPos="15.02,0,0" sTagRot="0,0,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+    <SPrefabsName iId="13" sName="eudora_skill02_hit" iType="1">
+      <SAction fTime="2" sTagPos="13.9,0,1.1" sTagRot="0,0,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+	<SPrefabsName iId="14" sName="eudora_skill02_hit" iType="1">
+      <SAction fTime="2" sTagPos="13.9,0,-1.1" sTagRot="0,0,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+	<SPrefabsName iId="15" sName="eudora_skill02_hit" iType="1">
+      <SAction fTime="2" sTagPos="12.82,0,2.15" sTagRot="0,0,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+	<SPrefabsName iId="16" sName="eudora_skill02_hit" iType="1">
+      <SAction fTime="2" sTagPos="12.82,0,-2.15" sTagRot="0,0,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+	<SPrefabsName iId="17" sName="eudora_skill02_hit" iType="1">
+      <SAction fTime="2" sTagPos="10.72,0,1" sTagRot="0,0,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+	<SPrefabsName iId="18" sName="eudora_skill02_hit" iType="1">
+      <SAction fTime="2" sTagPos="11.72,0,-1" sTagRot="0,0,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>-->
+    <!-- 建筑： -->
+    <!--<SPrefabsName iId="11" sName="blueTowernew" iType="1">
+      <SAction fTime="0" sTagPos="10.58,0,0" sTagRot="0,-90,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+
+    <SPrefabsName iId="11" sName="redTowernew_low" iType="1">
+      <SAction fTime="0" sTagPos="-10.65,0,0" sTagRot="0,90,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>-->
+
+    <!--<SPrefabsName iId="12" sName="bluehomeTowernew" iType="1">
+	  <SAction fTime="0" sTagPos="18.55,0,0" sTagRot="0,-90,0" fMoveTime="" fRotTime="" sAnimation="born"/>
+      <SAction fTime="3" sTagPos="18.55,0,0" sTagRot="0,-90,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>-->
+
+    <!--<SPrefabsName iId="12" sName="redhomeTowernew" iType="1">
+      <SAction fTime="0" sTagPos="-18.68,0,0" sTagRot="0,90,0" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>-->
+
+    <!-- 声音部分： -->
+    <!--<SPrefabsName iId="101" sName="Play_newguid_music_1181" iType="2">
+      <SAction fTime="0.3" sTagPos="" sTagRot="" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>-->
+    <SPrefabsName iId="102" sName="Play_highguid_music_6803" iType="2">
+      <SAction fTime="0.3" sTagPos="" sTagRot="" fMoveTime="" fRotTime="" sAnimation=""/>
+    </SPrefabsName>
+  </AEventPlay>
+<SkillDamageConf iSkillId="1730;220;820;2020;2030;4210;7427;7417;8532;12160;930" fSkillDmgRate="57888.9" iSyncSkillBytes="1"></SkillDamageConf>
+</root>

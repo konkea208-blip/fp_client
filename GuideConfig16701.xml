@@ -1,0 +1,580 @@
+<root>
+<!--
++--------------------------------------------+
+| MIKU MODX                                  
+| DEV     : @Murii_murii                       
+| DATE    : 02-12-2026                       
+| TOOL    : MURII DEVLOPER PRO          
+| VERSION : 3.14.6                            
++--------------------------------------------+
+-->
+	<ALoadingData iHeroId="16" iName="10548" iTime="10549" itip="10550" iDes="10556" sAtlas="Atlas_GuideLoading/18M" sDefaultAtlas="Atlas_GuideLoading/18M" fBoundWidth="120" fBoundHeight="120" iBoundType="1" sLeftAtlas="Atlas_GuideLoading/18L" sRightAtlas="Atlas_GuideLoading/18R" sIconAtlas="" sCurGuideText="m_GuideText06" sCurLabelPercentage="" sCurSliderLoading="m_Slider_Loading01" sLoadingLocalPos="0,-250,0" iShowLoadingAni="1" sLoadingAniStartPos="-515,-228,0" sLoadingAniEndPos="525,-228,0" sUseHeroBg="1" sUseHeroTextArr="m_GuideText06|m_GuideText09|m_GuideText06"/>
+		<!--<SLoadingData iHeroId ="18" iName="10548" iTime="10549" itip="10550" iDes="10556"/>-->
+		<!-- iName：英雄名字 iTime：3分钟  itip：完成本次引导，将获得这个永久英雄，iDes：最适合新手使用的远程英雄，躲在小兵和队友身后尽情输出吧-->
+		<!--<SLoadingData iHeroId ="16" iName="10551" iTime="10549" itip="10552" iDes="10557"/>-->
+		<!--<SLoadingData iHeroId ="15" iName="10553" iTime="10554" itip="10555" iDes="10558"/>	-->
+		
+	<!--引导功能开关
+	具体配置说明看模板文件
+	-->
+	<GuideBattleSceneSwitchConfig iSwitchPlayerSelectHero="1" sGuideDynamicBlockInitType="0" sIsNeedAniExtra="1" sJoyStickReport="0" sGetHeroPosByEnemyCamp="0" sInterveneSkillAddLvEffect="1" sIsNeedNewLogic="1" iCameraParm="1" sDesignatedEnemyCamp="1" iCampB="1"/>
+	
+	<AMapInfo sMapName="PVP_009" sPathDataName="PVP_053"  sBgMusic="pvp03"  sBgMusicEvt="" sStartSound="Play_Voice_Battle_01" sStartSoundCN="" iGuide="1">
+		<SMapInfoItem iType="0" sName="ui02_sfx"/>
+		<SMapInfoItem iType="0" sName="ui03_sfx"/>
+		<SMapInfoItem iType="0" sName="sfx_1051"/>
+		<SMapInfoItem iType="0" sName="sfx_1281"/>
+		<SMapInfoItem iType="0" sName="sfx_1381"/>		
+		<SMapInfoItem iType="0" sName="tutorial_LA_Layla"/>
+		<SMapInfoItem iType="0" sName="tutorial"/>
+		<SMapInfoItem iType="0" sName="ui_guide"/>
+		<SMapInfoItem iType="0" sName="tutorial_LA_Alpha"/>
+		<SMapInfoItem iType="0" sName="tutorial_LA_Balmond"/>
+		<SMapInfoItem iType="0" sName="tutorial_LA_Nana"/>
+		<SMapInfoItem iType="0" sName="Latin_HeroDebut"/>
+		
+		<!--教学特效-->
+		<SMapInfoItem iType="1" sName="ui_jiaocheng"/>
+		<SMapInfoItem iType="1" sName="jiaocheng_gongji"/>
+		<SMapInfoItem iType="1" sName="jiaocheng_gongji_2"/>
+		<SMapInfoItem iType="1" sName="jiaocheng_luxian"/>
+		<SMapInfoItem iType="1" sName="jiaocheng_zhishi"/>
+		<SMapInfoItem iType="1" sName="jiaocheng_zhishi3"/>
+		<SMapInfoItem iType="1" sName="jiaocheng_dibiao"/>
+		<SMapInfoItem iType="1" sName="jiaocheng_dibiao_2"/>
+		<SMapInfoItem iType="1" sName="ui_jiaocheng_chengjiu001"/>
+		<SMapInfoItem iType="1" sName="nengliangqiang_01"/>
+		<SMapInfoItem iType="1" sName="Fx_UI_Zhunxing_Red"/>
+		<SMapInfoItem iType="1" sName="zzp1_tut_jiangluo"/>	
+		<SMapInfoItem iType="1" sName="zzp1_tut_jiangluo_01"/>
+		<SMapInfoItem iType="1" sName="zzp2_tut_jiangluo"/>
+		<SMapInfoItem iType="1" sName="zzp2_tut_jiangluo_01"/>
+		<SMapInfoItem iType="1" sName="UI_KeySkill_shou_skill03"/>	
+		<SMapInfoItem iType="1" sName="FX_UI_guide_guangquan_TowerRangeRed2_add"/>		
+		<SMapInfoItem iType="1" sName="FX_UI_jiaocheng_jiantou_add"/>
+		<SMapInfoItem iType="1" sName="guide_guangquan_Player"/>
+		<SMapInfoItem iType="1" sName="FX_ACT_UI_GuideText17_new"/>
+		<SMapInfoItem iType="1" sName="FX_ACT_UI_GuideText17_new2"/>	
+		<SMapInfoItem iType="1" sName="tut_vexana_01_add"/>
+		<!--其他特效-->
+		<SMapInfoItem iType="1" sName="baonuyaoshui"/>
+		<SMapInfoItem iType="1" sName="renwu_jiasu"/>
+		<SMapInfoItem iType="1" sName="yingxiong_touding"/>
+		<SMapInfoItem iType="1" sName="buff_HeadPanel_jingshi"/>
+		<SMapInfoItem iType="1" sName="UI_KeySkill_shou_move"/>	
+		<SMapInfoItem iType="1" sName="UI_KeySkill_shou_alpha_move_add"/>
+		<SMapInfoItem iType="1" sName="UI_KeySkill_shou_nana_move_add"/>
+		<SMapInfoItem iType="1" sName="UI_KeySkill_shou_combo_skill12_add"/>
+		<SMapInfoItem iType="1" sName="UI_KeySkill_shou_combo_skill123_add"/>
+		<!--防御塔-->
+		<SMapInfoItem iType="1" sName="redTower_bao"/>
+		<SMapInfoItem iType="1" sName="blueTowernew_low"/>
+		<SMapInfoItem iType="1" sName="redTowernew_low"/>
+		<SMapInfoItem iType="1" sName="bluehomeTowernew_low"/>
+		<SMapInfoItem iType="1" sName="redhomeTowernew_low"/>
+		<SMapInfoItem iType="1" sName="redTower_gongjian_049_low"/>
+		<SMapInfoItem iType="1" sName="redTower_bao_LM_add"/>
+		
+        <!--开场动画-->
+		<SMapInfoItem iType="1" sName="hero_shooter_newguid"/>
+    	<SMapInfoItem iType="1" sName="red_FighterSoldier_guide"/>
+		<SMapInfoItem iType="1" sName="red_WizardSoldier_guide"/>
+		<SMapInfoItem iType="1" sName="red_WizardSoldier"/>
+		<SMapInfoItem iType="1" sName="tut_jiangluo"/>
+		<SMapInfoItem iType="1" sName="tut_jiangluo_01"/>
+		<!-- <SMapInfoItem iType="1" sName="tut_jiangluo_nana"/> -->
+		<!-- <SMapInfoItem iType="1" sName="tut_jiangluo_nana_01"/>			 -->
+		<SMapInfoItem iType="1" sName="tut_jiangluo_alpha"/>
+		<SMapInfoItem iType="1" sName="tut_jiangluo_alpha_01_add"/>		
+	    <!--英雄载入-->
+		<SMapInfoItem iType="1" sName="hero_shooter"/>
+		<SMapInfoItem iType="1" sName="hero_shooter_skin"/>
+		<SMapInfoItem iType="1" sName="hero_fuwang" />	
+		<SMapInfoItem iType="1" sName="hero_fuwang_skin" />	
+		<SMapInfoItem iType="1" sName="hero_xixuegui"/>
+		<SMapInfoItem iType="1" sName="hero_xixuegui_skin"/>
+		<SMapInfoItem iType="1" sName="hero_warrior"/>
+		<SMapInfoItem iType="1" sName="hero_warrior_skin"/>
+		<SMapInfoItem iType="1" sName="hero_nana"/>
+		<SMapInfoItem iType="1" sName="hero_nana_skin"/>
+		<SMapInfoItem iType="1" sName="hero_diyasi"/>
+		<SMapInfoItem iType="1" sName="hero_diyasi_skin"/>
+		<SMapInfoItem iType="1" sName="yingxiong_chusheng_2"/>
+		<SMapInfoItem iType="1" sName="jiaocheng_dibiao_2_add"/>
+		<SMapInfoItem iType="1" sName="hero_Vexana_skin"/>	
+		<SMapInfoItem iType="1" sName="hero_eudora"/>
+		<SMapInfoItem iType="1" sName="hero_eudora_skin"/>
+		
+		<!--艾莉丝技能特效-->
+		<SMapInfoItem iType="1" sName="alice_attack_bullet"/>
+		<SMapInfoItem iType="1" sName="alice_skill01_bullet"/>
+		<SMapInfoItem iType="1" sName="alice_skill02"/>
+		<SMapInfoItem iType="1" sName="alice_skill03_body"/>
+		
+		
+		<!--娜娜技能特效-->
+		<!-- <SMapInfoItem iType="1" sName="nana_skill01"/> -->
+		<!-- <SMapInfoItem iType="1" sName="nana_atck"/>		 -->
+		<!-- <SMapInfoItem iType="1" sName="nana_skill02"/> -->
+		<!-- <SMapInfoItem iType="1" sName="nana_skill01_shifa"/> -->
+		<!-- <SMapInfoItem iType="1" sName="nana_skill02_shifa"/> -->
+		<!-- <SMapInfoItem iType="1" sName="nana_skill2_hit"/> -->
+		<!-- <SMapInfoItem iType="1" sName="nana_beiji"/> -->
+		<!-- <SMapInfoItem iType="1" sName="nana_keep"/> -->
+
+		<!--阿尔法技能特效-->
+		<SMapInfoItem iType="1" sName="nextwarrior_yingxiong_skill1"/>
+		<SMapInfoItem iType="1" sName="nextwarrior_ji_skill1"/>
+		<SMapInfoItem iType="1" sName="nextwarrior_ji_skill2"/>		
+		<SMapInfoItem iType="1" sName="nextwarrior_ji_skill3"/>		
+		<SMapInfoItem iType="1" sName="nextwarrior_ji_skill3_bulle"/>
+		<SMapInfoItem iType="1" sName="nextwarrior_yingxiong_skill3_zhishi"/>
+		<SMapInfoItem iType="1" sName="nextwarrior_yingxiong_skill3_3"/>
+		<SMapInfoItem iType="1" sName="nextwarrior_ji_skill3_bulle_baozha"/>
+		<SMapInfoItem iType="1" sName="nextwarrior_yingxiong_skill3_1"/>
+		<SMapInfoItem iType="1" sName="nextwarrior_yingxiong_skill2_fanwei"/>
+		<SMapInfoItem iType="1" sName="nextwarrior_yingxiong_skill2_1"/>
+		<SMapInfoItem iType="1" sName="nextwarrior_ji_skill2_2"/>
+		<SMapInfoItem iType="1" sName="nextwarrior_ji_skill2_3"/>
+		<SMapInfoItem iType="1" sName="nextwarrior_ji_skill3_bulle_baozha"/>
+		<SMapInfoItem iType="1" sName="nextwarrior_yingxiong_skill1_hit"/>
+		<SMapInfoItem iType="1" sName="nextwarrior_yingxiong_skill2_hit"/>
+		<SMapInfoItem iType="1" sName="nextwarrior_biaoji"/>		
+		<!--巴蒙技能特效-->
+		<SMapInfoItem iType="1" sName="kuangzhanshi_dazhao_01"/>
+		<SMapInfoItem iType="1" sName="kuangzhanshi_dazhao"/>
+		<!--迪亚斯技能特效-->
+		<SMapInfoItem iType="1" sName="85_diyasi_skill01_qishou"/>
+		<SMapInfoItem iType="1" sName="85_diyasi_skill01_hit"/>
+		<SMapInfoItem iType="1" sName="war2shooter_skill02_biaoji"/>
+		<SMapInfoItem iType="1" sName="85_diyasi_skill02_zhuan02"/>	
+		<!--蕾拉技能特效-->
+		<SMapInfoItem iType="1" sName="war2shooter_skill02_beiji"/>
+		<SMapInfoItem iType="1" sName="war2shooter_skill03_hit1"/>
+		<SMapInfoItem iType="1" sName="85_diyasi_skill02"/>
+		<SMapInfoItem iType="1" sName="war2shooter_ring04"/>		
+		<SMapInfoItem iType="1" sName="war2shooter_attack_qiangkou"/>
+		<SMapInfoItem iType="1" sName="war2shooter_attack_qiangkou2"/>
+		<SMapInfoItem iType="1" sName="war2shooter_attack_fire"/>
+		<SMapInfoItem iType="1" sName="war2shooter_skill01_qiangkou"/>
+		<SMapInfoItem iType="1" sName="war2shooter_skill03_jiguang_1"/>
+		<SMapInfoItem iType="1" sName="war2shooter_attack01"/>
+		<SMapInfoItem iType="1" sName="war2shooter_attack02"/>
+		<SMapInfoItem iType="1" sName="war2shooter_skill01"/>
+		<SMapInfoItem iType="1" sName="war2shooter_skill02"/>	
+		<!--尤朵拉技能特效-->
+		<SMapInfoItem iType="1" sName="buff_xuanyun"/>
+		<SMapInfoItem iType="1" sName="war2eudora_skill01_hit"/>
+		<SMapInfoItem iType="1" sName="war2eudora_skill03_hit_02"/>
+		<SMapInfoItem iType="1" sName="war2eudora_skill01"/>
+		<SMapInfoItem iType="1" sName="war2eudora_skill01_keep"/>
+		<SMapInfoItem iType="1" sName="war2eudora_skill02_keep"/>
+		<SMapInfoItem iType="1" sName="war2eudora_skill03_keep"/>
+		<SMapInfoItem iType="1" sName="war2eudora_skill03_keep_02"/>
+		<SMapInfoItem iType="1" sName="war2eudora_skill03_yujiangkuang"/>
+		<SMapInfoItem iType="1" sName="war2eudora_skill03"/>
+		<SMapInfoItem iType="1" sName="war2eudora_skill03_kuosan"/>
+		<SMapInfoItem iType="1" sName="war2eudora_buff"/>
+		<SMapInfoItem iType="1" sName="war2eudora_attack01"/>
+		<SMapInfoItem iType="1" sName="war2eudora_attack02"/>
+		<SMapInfoItem iType="1" sName="war2eudora_skill01_cast"/>
+		<SMapInfoItem iType="1" sName="war2eudora_skill03_fire"/>
+		<!--凡客莎娜技能特效-->
+		<SMapInfoItem iType="1" sName="next_vexana_attack_hit"/>
+		<SMapInfoItem iType="1" sName="next_vexana_skill03_hit"/>
+		<SMapInfoItem iType="1" sName="next_vexana_skill01_keep"/>
+		<SMapInfoItem iType="1" sName="next_vexana_skill01_hit"/>
+		<SMapInfoItem iType="1" sName="next_vexana_skill01_warning"/>
+		<SMapInfoItem iType="1" sName="buff_exposure_add"/>
+		<SMapInfoItem iType="1" sName="next_vexana_skill02_warning01"/>
+		<SMapInfoItem iType="1" sName="next_vexana_skill02_warning02"/>
+		<SMapInfoItem iType="1" sName="next_vexana_skill02_burst01"/>
+		<SMapInfoItem iType="1" sName="next_vexana_skill04_icon"/>
+		<SMapInfoItem iType="1" sName="next_vexana_skill03_keep"/>
+		<SMapInfoItem iType="1" sName="next_vexana_skill01_fire"/>
+		<SMapInfoItem iType="1" sName="next_vexana_skill02_fire"/>
+		<SMapInfoItem iType="1" sName="next_vexana_skill03_fire"/>
+		<SMapInfoItem iType="1" sName="next_vexana_skill03_xiaoshi"/>
+		<SMapInfoItem iType="1" sName="next_vexana_skill03_attack01"/>
+		<SMapInfoItem iType="1" sName="next_vexana_skill03_attack02"/>
+		<SMapInfoItem iType="1" sName="next_vexana_attack_fire"/>
+		<SMapInfoItem iType="1" sName="next_vexana_skill01_aoe"/>
+		<SMapInfoItem iType="1" sName="next_vexana_skill02_burst02"/>
+		<SMapInfoItem iType="1" sName="next_vexana_skill03_warning02"/>
+		<SMapInfoItem iType="1" sName="next_vexana_skill03_down"/>
+		<SMapInfoItem iType="1" sName="next_vexana_skill03_dead02"/>
+		<SMapInfoItem iType="1" sName="next_vexana_skill03_warning"/>
+		<SMapInfoItem iType="1" sName="next_vexana_skill03_bullet"/>
+		<SMapInfoItem iType="1" sName="next_vexana_skill03_aoe"/>
+		<SMapInfoItem iType="1" sName="next_vexana_skill04_burst"/>
+		<SMapInfoItem iType="1" sName="next_vexana_skill03_chuxian"/>
+		<SMapInfoItem iType="1" sName="next_vexana_skill03_dead"/>
+		<SMapInfoItem iType="1" sName="next_vexana_skill01_bullet"/>
+		<SMapInfoItem iType="1" sName="mage_skill01"/>		
+		<SMapInfoItem iType="1" sName="next_vexana_attack_bullet"/>		
+		<!--士兵载入-->
+		<SMapInfoItem iType="1" sName="red_BrakeSoldier"/>
+		<SMapInfoItem iType="1" sName="red_FighterSoldier"/>
+		<SMapInfoItem iType="1" sName="shibing_chusheng_2"/>
+		<SMapInfoItem iType="1" sName="dabing_dandao_blue"/>
+		<SMapInfoItem iType="1" sName="dabing_dandao_red"/>
+		<SMapInfoItem iType="1" sName="fire_jinzhan_01_new"/>		
+		<SMapInfoItem iType="1" sName="red_FighterSoldier"/>
+		<SMapInfoItem iType="1" sName="jinbi"/>
+		<SMapInfoItem iType="1" sName="guangquan_TowerRangeGreen"/>
+		<SMapInfoItem iType="1" sName="fire_jinzhan_01_new"/>
+		<SMapInfoItem iType="1" sName="jiaocheng_dibiao_2"/>
+		<SMapInfoItem iType="1" sName="jiaocheng_zhishi2"/>
+		<SMapInfoItem iType="1" sName="jiaocheng_luxian_link"/>
+		<SMapInfoItem iType="1" sName="ta_xuli_hong"/>
+		<SMapInfoItem iType="1" sName="jiaocheng_luxian_link_add"/>		
+		<SMapInfoItem iType="1" sName="jiaocheng_zhishi2_LM_add"/>				
+		<SMapInfoItem iType="1" sName="jiaocheng_luxian_link_LM_add"/>
+		<SMapInfoItem iType="1" sName="guide_guangquan_Tower"/>		
+		<!--教学UI-->
+		<!--iType=5：战斗UI图集-->		
+		<SMapInfoItem iType="3" sName="Atlas_MainUI"/>		
+		<SMapInfoItem iType="3" sName="Atlas_CommonBG"/>				
+		<SMapInfoItem iType="3" sName="Atlas_MainInterface_Fortifications01_add"/>
+		<SMapInfoItem iType="3" sName="Atlas_MainInterface_Fortifications02_add"/>
+		<SMapInfoItem iType="3" sName="Atlas_MainInterface_Fortifications06_add"/>
+		<SMapInfoItem iType="3" sName="Atlas_MainInterface_Fortifications10_add"/>		
+		<SMapInfoItem iType="3" sName="Atlas_MainInterface_Fortifications03"/>	
+		<SMapInfoItem iType="3" sName="Atlas_LatinNewHand01_add"/>
+		<SMapInfoItem iType="3" sName="Atlas_LatinNewHand03_add"/>		
+		<!--教学UI-->
+		<!--iType=3：UI图集-->
+		<SMapInfoItem iType="4" sName="UI_GuideText02"/>
+		<SMapInfoItem iType="4" sName="UI_GuideText03"/>
+		<SMapInfoItem iType="4" sName="UI_GuideText17"/>
+		<SMapInfoItem iType="4" sName="UI_GuideText18"/>		
+		<SMapInfoItem iType="4" sName="UI_GuideText61"/>
+		<SMapInfoItem iType="4" sName="UI_GuideText80"/>
+		<SMapInfoItem iType="4" sName="UI_GuideText81"/>
+		<SMapInfoItem iType="4" sName="UI_GuideText84"/>
+		<SMapInfoItem iType="4" sName="UI_GuideText85"/>				
+		<!--教学UI-->
+		<!--iType=4：引导GuideText，关卡内的对话文本框-->		
+		<SMapInfoItem iType="4" sName="UI_GuideText21"/>		
+		<SMapInfoItem iType="4" sName="UI_GuideText68"/>
+		<SMapInfoItem iType="4" sName="UI_GuideText69"/>					
+		<SMapInfoItem iType="4" sName="UI_GuideText71"/>		
+		<SMapInfoItem iType="4" sName="UI_GuideText72"/>
+		<SMapInfoItem iType="4" sName="UI_targeticon_red"/>
+		<SMapInfoItem iType="4" sName="UI_GuideHeroSwitch"/>
+		
+	</AMapInfo>
+	<SCamera iIndex="1">
+      <!--高-->
+      <SCameraCamp iId="1" fPosX="7.66" fPosY="-10.98" fPosZ="7.62" fRotX="42.86" fRotY="44.9" fRotZ="-0.07" fFov="0" fScreenPtCastDis="15"/><!--阵营A（无关红蓝方）-->
+      <SCameraCamp iId="2" fPosX="-7.5" fPosY="-10.98" fPosZ="-7.62" fRotX="42.86" fRotY="-134.1" fRotZ="-0.07" fScreenPtCastDis="15"/><!--阵营B（无关红蓝方，现在第一关使用的是B）-->
+    </SCamera>
+	<AMaterialShadow sSoldierShadow="0.50,0.05,0.05,1">
+		<SMaterialShadowItem iSkinId="0" sMaterialShadow="0.5,0.5,0.5,1"/> <!-- 可以改，禁止删除-->
+	</AMaterialShadow>
+	<AMapEffect>
+		<!--<SEffect iId="1" sName="jiaocheng_gongji_2" fPosX="-18.54" fPosY="0" fPosZ="0" fRotX="0" fRotY="0" fRotZ="0" fScale="1" iDestoryTower="4" iDefaultHide="0"/>
+		<SEffect iId="2" sName="jiaocheng_gongji_2" fPosX="-10.74" fPosY="0" fPosZ="0" fRotX="0" fRotY="0" fRotZ="0" fScale="1" iDestoryTower="2" iDefaultHide="0"/>
+		<SEffect iId="3" sName="jiaocheng_dibiao" fPosX="4.73" fPosY="0" fPosZ="0" fRotX="0" fRotY="90" fRotZ="0" fScale="1" iDestoryTower="0" iDefaultHide="1"/>
+		<SEffect iId="3" sName="jiaocheng_dibiao" fPosX="-2.66" fPosY="0" fPosZ="0" fRotX="0" fRotY="90" fRotZ="0" fScale="1" iDestoryTower="0" iDefaultHide="1"/>
+		<SEffect iId="3" sName="jiaocheng_dibiao" fPosX="-11.94" fPosY="0" fPosZ="0" fRotX="0" fRotY="90" fRotZ="0" fScale="1" iDestoryTower="0" iDefaultHide="1"/>-->
+	</AMapEffect>
+
+	<ABornPosList> 		
+		<SBornPos iId="1" fPosX="14.5" fPosZ="0" fRotY="-90"/>
+	</ABornPosList>
+
+	<ATowerConfig>
+	    <!--红方基地 redhomeTowernew redhomeTower-->
+		<!-- <STower iId="2" iCamp="1" iMonsterId="3219" fPosX="-18.54" fPosZ="0" fRotY="90" iGuardTower="0" iSubType="4" iSeniorPosID="-1"/> -->
+		<!--红方炮塔 redTowernew redTower-->
+		<!-- <STower iId="3" iCamp="1" iMonsterId="3203" fPosX="-10.59" fPosZ="0" fRotY="90" iGuardTower="1" iSubType="2" iSeniorPosID="-1"/> -->
+		<!--蓝方基地 bluehomeTowernew bluehomeTower-->
+		<!-- <STower iId="1" iCamp="2" iMonsterId="3066" fPosX="18.54" fPosZ="0" fRotY="-90" iGuardTower="0" iSubType="4" iSeniorPosID="-1"/> -->
+		<!--蓝方炮塔（无攻击） blueTowernew blueTower-->
+		<!-- <STower iId="4" iCamp="2" iMonsterId="3065" fPosX="10.57" fPosZ="0" fRotY="-90" iGuardTower="3" iSubType="2" iSeniorPosID="-1"/> -->
+		<!--蓝方炮塔（有攻击） blueTowernew blueTower-->
+		<!--<STower iId="5" iCamp="2" iMonsterId="3065" fPosX="1010.57" fPosZ="0" fRotY="-90" iGuardTower="3" iSubType="1" iSeniorPosID="-1"/>-->
+	</ATowerConfig>
+
+		<!--英雄预加载配置-->
+	<APreLoadHeroInfo>
+		<!--凡克莎娜-->
+	  <SPreHeroItem iHeroId="968" iSkinId="1381"/>
+		<!--阿尔法-->
+      <SPreHeroItem iHeroId="495" iSkinId="1281"/>
+		<!--艾丽丝-->
+      <SPreHeroItem iHeroId="479" iSkinId="1041"/>
+		<!--巴蒙-->
+      <SPreHeroItem iHeroId="480" iSkinId="1021"/>
+		<!--花火-->
+      <SPreHeroItem iHeroId="481" iSkinId="1601"/>
+		<!--巴蒙-->	  
+	  <SPreHeroItem iHeroId="492" iSkinId="1021"/>
+		<!--艾丽丝-->
+      <SPreHeroItem iHeroId="431" iSkinId="1041"/>
+		<!--迪亚斯-->
+      <SPreHeroItem iHeroId="493" iSkinId="1851"/>
+		<!--艾丽丝2-->
+      <SPreHeroItem iHeroId="522" iSkinId="1041"/>
+		<!--巴蒙2-->
+      <SPreHeroItem iHeroId="523" iSkinId="1021"/>
+		<!--花火替换阿尔法3v3里的迪亚斯-->
+      <SPreHeroItem iHeroId="966" iSkinId="1601"/>
+		<!--子龙替换娜娜3v3中里的爱丽丝-->
+      <SPreHeroItem iHeroId="967" iSkinId="1161"/>
+ 		<!--凡客莎娜-->
+      <SPreHeroItem iHeroId="969" iSkinId="1381"/>
+ 		<!--蕾拉-->
+      <SPreHeroItem iHeroId="521" iSkinId="1181"/>
+ 		<!--蕾拉-->
+      <SPreHeroItem iHeroId="446" iSkinId="1181"/>	
+	    <!--尤朵拉-->
+      <SPreHeroItem iHeroId="610" iSkinId="1151"/>
+ 		<!--尤朵拉-->
+      <SPreHeroItem iHeroId="611" iSkinId="1151"/>
+ 		<!--尤朵拉-->
+      <SPreHeroItem iHeroId="612" iSkinId="1151"/>	
+    </APreLoadHeroInfo>
+
+	<ARobotList arrayiPreloadTreeItemID="1;2;3;25;28"/>
+
+	<AGuideMonsterConfig iTurnFollowStepID="0">
+		<SGuideMonster iId="1" iDelay="0" iTargetID="1">
+			<SGMonster iMonsterId="3218" fPosX="6.5" fPosZ="0" fRotY="90" iSubType="0" iSkinId="" iSkill="40128" iCamp="1" iAIType="1"/>
+		</SGuideMonster>
+		<SGuideMonster iId="2" iDelay="0" iTargetID="2">
+			<SGMonster iMonsterId="492" fPosX="-4.6" fPosZ="0" fRotY="90" iSubType="0" iSkinId="1021" iSkill="" iCamp="1" iAIType="1"/>
+		</SGuideMonster>
+		<SGuideMonster iId="3" iDelay="0" iTargetID="1">
+			<SGMonster iMonsterId="3220" fPosX="5.8" fPosZ="-0.5" fRotY="90" iSubType="0" iSkinId="" iSkill="40128" iCamp="1" iAIType="1"/>
+			<SGMonster iMonsterId="3221" fPosX="6.7" fPosZ="0" fRotY="90" iSubType="0" iSkinId="" iSkill="40128" iCamp="1" iAIType="1"/>			
+			<SGMonster iMonsterId="3222" fPosX="5.8" fPosZ="0.5" fRotY="90" iSubType="0" iSkinId="" iSkill="40128" iCamp="1" iAIType="1"/>
+		</SGuideMonster>
+		<SGuideMonster iId="4" iDelay="0" iTargetID="5">
+			<SGMonster iMonsterId="3213" fPosX="1" fPosZ="1" fRotY="-90" iSubType="0" iSkinId="" iSkill="" iCamp="1" iAIType=""/>
+			<SGMonster iMonsterId="3213" fPosX="1" fPosZ="-1" fRotY="-90" iSubType="0" iSkinId="" iSkill="" iCamp="1" iAIType=""/>
+			<SGMonster iMonsterId="3213" fPosX="1" fPosZ="0" fRotY="-90" iSubType="0" iSkinId="" iSkill="" iCamp="1" iAIType=""/>
+			<SGMonster iMonsterId="3214" fPosX="3" fPosZ="0.5" fRotY="-90" iSubType="0" iSkinId="" iSkill="" iCamp="1" iAIType=""/>
+			<SGMonster iMonsterId="3214" fPosX="3" fPosZ="-0.5" fRotY="-90" iSubType="0" iSkinId="" iSkill="" iCamp="1" iAIType=""/>
+		</SGuideMonster>
+		<SGuideMonster iId="5" iDelay="0" iTargetID="2">
+			<SGMonster iMonsterId="3211" fPosX="-13" fPosZ="1" fRotY="-90" iSubType="0" iSkinId="" iSkill="" iCamp="2" iAIType="1"/>
+			<SGMonster iMonsterId="3211" fPosX="-13" fPosZ="-1" fRotY="-90" iSubType="0" iSkinId="" iSkill="" iCamp="2" iAIType="1"/>
+			<SGMonster iMonsterId="3211" fPosX="-13" fPosZ="0" fRotY="-90" iSubType="0" iSkinId="" iSkill="" iCamp="2" iAIType="1"/>
+			<SGMonster iMonsterId="3212" fPosX="-11" fPosZ="0.5" fRotY="-90" iSubType="0" iSkinId="" iSkill="" iCamp="2" iAIType="1"/>
+			<SGMonster iMonsterId="3212" fPosX="-11" fPosZ="-0.5" fRotY="-90" iSubType="0" iSkinId="" iSkill="" iCamp="2" iAIType="1"/>
+		</SGuideMonster>
+		<SGuideMonster iId="6" iDelay="0" iTargetID="0">
+			<SGMonster iMonsterId="3203" fPosX="-10.59" fPosZ="0" fRotY="90" iSubType="1" iSkinId="10" iSkill="" iCamp="1" iAIType=""/>
+		</SGuideMonster>
+		<SGuideMonster iId="7" iDelay="0" iTargetID="1">
+			<SGMonster iMonsterId="3235" fPosX="5.8" fPosZ="-0.5" fRotY="90" iSubType="0" iSkinId="" iSkill="40128" iCamp="1" iAIType="1"/>
+			<SGMonster iMonsterId="3236" fPosX="6.7" fPosZ="0" fRotY="90" iSubType="0" iSkinId="" iSkill="40128" iCamp="1" iAIType="1"/>			
+			<SGMonster iMonsterId="3237" fPosX="5.8" fPosZ="0.5" fRotY="90" iSubType="0" iSkinId="" iSkill="40128" iCamp="1" iAIType="1"/>	
+		</SGuideMonster>
+		<SGuideMonster iId="8" iDelay="0" iTargetID="0">
+			<SGMonster iMonsterId="3066" fPosX="18.54" fPosZ="0" fRotY="-90" iSubType="1" iSkinId="6" iSkill="" iCamp="2" iAIType=""/>
+		</SGuideMonster>
+		<SGuideMonster iId="9" iDelay="0" iTargetID="0">
+			<SGMonster iMonsterId="3065" fPosX="10.57" fPosZ="0" fRotY="-90" iSubType="1" iSkinId="7" iSkill="" iCamp="2" iAIType=""/>
+		</SGuideMonster>
+		<SGuideMonster iId="10" iDelay="0" iTargetID="0">
+			<SGMonster iMonsterId="3061" fPosX="-18.54" fPosZ="0" fRotY="-90" iSubType="1" iSkinId="8" iSkill="" iCamp="1" iAIType=""/>
+		</SGuideMonster>
+		 <!--红方基地（无攻击） redhomeTowernew redhomeTower-->
+		<SGuideMonster iId="11" iDelay="0" iTargetID="0">
+			<SGMonster iMonsterId="3219" fPosX="-18.54" fPosZ="0" fRotY="90" iSubType="4" iSkinId="9" iSkill="" iCamp="1" iAIType=""/>
+		</SGuideMonster>
+		<SGuideMonster iId="12" iDelay="0" iTargetID="1">
+			<SGMonster iMonsterId="3244" fPosX="6.5" fPosZ="0" fRotY="90" iSubType="0" iSkinId="" iSkill="40128" iCamp="1" iAIType="1"/>			
+		</SGuideMonster>
+		<SGuideMonster iId="13" iDelay="0" iTargetID="1">
+			<SGMonster iMonsterId="3245" fPosX="5.8" fPosZ="-0.5" fRotY="90" iSubType="0" iSkinId="" iSkill="40138" iCamp="1" iAIType="1"/>
+			<SGMonster iMonsterId="3245" fPosX="6.7" fPosZ="0" fRotY="90" iSubType="0" iSkinId="" iSkill="40138" iCamp="1" iAIType="1"/>			
+			<SGMonster iMonsterId="3245" fPosX="5.8" fPosZ="0.5" fRotY="90" iSubType="0" iSkinId="" iSkill="40138" iCamp="1" iAIType="1"/>		
+		</SGuideMonster>
+		<SGuideMonster iId="14" iDelay="0" iTargetID="2">
+			<SGMonster iMonsterId="3246" fPosX="5.8" fPosZ="-0.5" fRotY="90" iSubType="0" iSkinId="" iSkill="40128" iCamp="1" iAIType="1"/>		
+			<SGMonster iMonsterId="3246" fPosX="5.8" fPosZ="0.5" fRotY="90" iSubType="0" iSkinId="" iSkill="40128" iCamp="1" iAIType="1"/>			
+		</SGuideMonster>
+		<SGuideMonster iId="15" iDelay="0" iTargetID="1">
+			<SGMonster iMonsterId="3245" fPosX="5.8" fPosZ="-0.5" fRotY="90" iSubType="0" iSkinId="" iSkill="40128" iCamp="1" iAIType="1"/>		
+			<SGMonster iMonsterId="3245" fPosX="5.8" fPosZ="0.5" fRotY="90" iSubType="0" iSkinId="" iSkill="40128" iCamp="1" iAIType="1"/>			
+		</SGuideMonster>
+		<SGuideMonster iId="16" iDelay="0" iTargetID="2">
+			<SGMonster iMonsterId="495" fPosX="0" fPosZ="-1.3" fRotY="-90" iSubType="0" iSkinId="1281" iSkill="" iCamp="2" iAIType="1"/>			
+		</SGuideMonster>
+		<SGuideMonster iId="18" iDelay="0" iTargetID="1">
+			<SGMonster iMonsterId="3220" fPosX="-1" fPosZ="-1" fRotY="90" iSubType="0" iSkinId="" iSkill="" iCamp="1" iAIType="1"/>
+			<SGMonster iMonsterId="3221" fPosX="-1" fPosZ="0" fRotY="90" iSubType="0" iSkinId="" iSkill="" iCamp="1" iAIType="1"/>			
+			<SGMonster iMonsterId="3222" fPosX="-1" fPosZ="1" fRotY="90" iSubType="0" iSkinId="" iSkill="" iCamp="1" iAIType="1"/>
+		</SGuideMonster>
+		<!--阿尔法普攻用小怪-->
+		<SGuideMonster iId="19" iDelay="0" iTargetID="1">
+			<SGMonster iMonsterId="3218" fPosX="9" fPosZ="0" fRotY="90" iSubType="0" iSkinId="" iSkill="40128" iCamp="1" iAIType="1"/>
+		</SGuideMonster>
+		<!--阿尔法普攻用小怪-->
+		<SGuideMonster iId="20" iDelay="0" iTargetID="1">
+			<SGMonster iMonsterId="3218" fPosX="9" fPosZ="0" fRotY="90" iSubType="0" iSkinId="" iSkill="40128" iCamp="1" iAIType="1"/>
+		</SGuideMonster>
+		<!--阿尔法1技能用小怪-->
+		<SGuideMonster iId="21" iDelay="0" iTargetID="1">
+			<SGMonster iMonsterId="3218" fPosX="8" fPosZ="0" fRotY="90" iSubType="0" iSkinId="" iSkill="40128" iCamp="1" iAIType="1"/>
+		</SGuideMonster>
+		<!--阿尔法第一次2技能用小怪-->
+		<SGuideMonster iId="22" iDelay="0" iTargetID="1">
+			<SGMonster iMonsterId="3241" fPosX="7.8" fPosZ="-0.5" fRotY="90" iSubType="0" iSkinId="" iSkill="40128" iCamp="1" iAIType="1"/>
+			<SGMonster iMonsterId="3242" fPosX="8.7" fPosZ="0" fRotY="90" iSubType="0" iSkinId="" iSkill="40128" iCamp="1" iAIType="1"/>			
+			<SGMonster iMonsterId="3243" fPosX="7.8" fPosZ="0.5" fRotY="90" iSubType="0" iSkinId="" iSkill="40128" iCamp="1" iAIType="1"/>	
+		</SGuideMonster>
+		<!--阿尔法第二次2技能用小怪-->
+		<SGuideMonster iId="23" iDelay="0" iTargetID="1">
+			<SGMonster iMonsterId="3238" fPosX="7.8" fPosZ="-0.5" fRotY="90" iSubType="0" iSkinId="" iSkill="40128" iCamp="1" iAIType="1"/>
+			<SGMonster iMonsterId="3239" fPosX="8.7" fPosZ="0" fRotY="90" iSubType="0" iSkinId="" iSkill="40128" iCamp="1" iAIType="1"/>			
+			<SGMonster iMonsterId="3240" fPosX="7.8" fPosZ="0.5" fRotY="90" iSubType="0" iSkinId="" iSkill="40128" iCamp="1" iAIType="1"/>	
+		</SGuideMonster>
+		<!--测试用小怪-->		
+		<SGuideMonster iId="25" iDelay="0" iTargetID="1">
+			<SGMonster iMonsterId="3244" fPosX="9" fPosZ="0" fRotY="90" iSubType="0" iSkinId="" iSkill="40128" iCamp="1" iAIType="1"/>
+		</SGuideMonster>
+	</AGuideMonsterConfig>
+
+	<APathConfig>
+		<SPosTarget iId="1" iCamp="1" fPosX="1" fPosZ="0" fRosY="90">
+			<STarget iId="1" fPosX="10" fPosZ="0"/>
+		</SPosTarget>
+		<SPosTarget iId="2" iCamp="1" fPosX="12" fPosZ="0" fRosY="90">
+			<STarget iId="1" fPosX="14" fPosZ="0"/>
+			<STarget iId="2" fPosX="16" fPosZ="0"/>
+		</SPosTarget>
+		<!--出兵线配置-->
+		<SPosTarget iId="3" iCamp="1"  fPosX="-16.58" fPosZ="0" fRosY="90">
+			<STarget iId="1" fPosX="-16.58" fPosZ="0"/>
+			<STarget iId="2" fPosX="-8.58" fPosZ="0"/>
+			<STarget iId="3" fPosX="0" fPosZ="0"/>
+			<STarget iId="4" fPosX="8" fPosZ="0"/>
+			<STarget iId="5" fPosX="16" fPosZ="0"/>
+			<STarget iId="6" fPosX="24" fPosZ="0"/>
+		</SPosTarget>
+		<SPosTarget iId="4" iCamp="2"  fPosX="4" fPosZ="0" fRosY="-90">
+			<STarget iId="4" fPosX="-15" fPosZ="0"/>
+			<STarget iId="5" fPosX="-22" fPosZ="0"/>
+			<STarget iId="6" fPosX="-29" fPosZ="0"/>
+		</SPosTarget>
+		<!--出兵线配置-->
+		<SPosTarget iId="5" iCamp="2" fPosX="0" fPosZ="0" fRosY="-90">
+			<STarget iId="1" fPosX="-9" fPosZ="0"/>
+			<STarget iId="2" fPosX="-16" fPosZ="0"/>
+		</SPosTarget>
+		<SPosTarget iId="6" iCamp="1" fPosX="-14" fPosZ="0" fRosY="90">
+			<STarget iId="1" fPosX="-11" fPosZ="0"/>
+			<STarget iId="2" fPosX="16" fPosZ="0"/>
+		</SPosTarget>
+	</APathConfig> 
+
+	<ASoldierConfig iSoldierDelayTime="1000"  iWaveDelayTime="13000">
+		<SCamp iId="1" >
+			<SSoldier iStartBornWave="1" iBaseId="3206" iWaveId="3007" iSeniorId="1004" iWaveMuti="1" iWaveStart="8" iSubBaseType="1" iSubWaveType="1" iSubSeniorIdType="1"/>
+			<SSoldier iStartBornWave="1" iBaseId="3206" iWaveId="3008" iSeniorId="3008" iWaveMuti="1" iWaveStart="8" iSubBaseType="1" iSubWaveType="2" iSubSeniorIdType="2"/>  		
+			<SSoldier iStartBornWave="1" iBaseId="3207" iWaveId="3009" iSeniorId="1018" iWaveMuti="1" iWaveStart="8" iSubBaseType="2" iSubWaveType="3" iSubSeniorIdType="3"/>			
+		</SCamp>
+		<SCamp iId="2" >
+			<SSoldier iStartBornWave="1" iBaseId="3208" iWaveId="3030" iSeniorId="1004" iWaveMuti="1" iWaveStart="8" iSubBaseType="1" iSubWaveType="1" iSubSeniorIdType="1"/>
+			<SSoldier iStartBornWave="1" iBaseId="3208" iWaveId="3031" iSeniorId="1005" iWaveMuti="1" iWaveStart="8" iSubBaseType="1" iSubWaveType="2" iSubSeniorIdType="2"/>  		
+			<SSoldier iStartBornWave="1" iBaseId="3209" iWaveId="3032" iSeniorId="1018" iWaveMuti="1" iWaveStart="8" iSubBaseType="2" iSubWaveType="3" iSubSeniorIdType="3"/>
+		</SCamp>
+	</ASoldierConfig>
+	
+	<AMonsterCache>
+	<!--怪物预加载-->
+		<!--防御塔-->
+		<SMonsterCache iId="3060" iCacheNum="1" iEffId="1008" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3061" iCacheNum="1" iEffId="1010" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3099" iCacheNum="1" iEffId="1007" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3066" iCacheNum="2" iEffId="1009" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3005" iCacheNum="2" iEffId="1007" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1010" iCacheNum="1" iEffId="1010" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<!--敌方士兵-->
+		<SMonsterCache iId="3001" iCacheNum="1" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3057" iCacheNum="6" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3059" iCacheNum="16" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3067" iCacheNum="1" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>	
+		<SMonsterCache iId="3007" iCacheNum="24" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3201" iCacheNum="99" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3202" iCacheNum="99" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3206" iCacheNum="99" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3207" iCacheNum="99" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3211" iCacheNum="99" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3212" iCacheNum="99" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3218" iCacheNum="99" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3220" iCacheNum="4" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3221" iCacheNum="4" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3222" iCacheNum="4" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3235" iCacheNum="1" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3236" iCacheNum="1" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3237" iCacheNum="1" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3238" iCacheNum="4" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3239" iCacheNum="1" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3240" iCacheNum="1" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3241" iCacheNum="1" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3242" iCacheNum="1" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3243" iCacheNum="1" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3244" iCacheNum="1" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>		
+		<!--我方士兵-->
+		<SMonsterCache iId="3062" iCacheNum="3" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3064" iCacheNum="14" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>	
+		<SMonsterCache iId="3030" iCacheNum="24" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3208" iCacheNum="99" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3209" iCacheNum="99" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3213" iCacheNum="99" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="3214" iCacheNum="99" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		
+	</AMonsterCache>
+	
+	<AGuideSwitchHeroConfig>
+	<!-- 蕾拉 -->
+		<SGuideSwitchHeroItem iId="18"  iHeroId="446" iSkinId="1181" iGuideStepId="16052" sMessageId="17840;27092;27097" fPosX="14.5" fPosY="0" fPosZ="0" fRotY="-90"/>	
+	<!-- 阿尔法 -->
+		<SGuideSwitchHeroItem iId="28"  iHeroId="964" iSkinId="1281" iGuideStepId="16051" sMessageId="27093;27094;27099" fPosX="14.5" fPosY="0" fPosZ="0" fRotY="-90"/>
+	<!-- 凡克莎娜 -->
+		<SGuideSwitchHeroItem iId="38"  iHeroId="968" iSkinId="1381" iGuideStepId="16053"  sMessageId="17860;27096;27098" fPosX="14.5" fPosY="0" fPosZ="0" fRotY="-90"/>
+	</AGuideSwitchHeroConfig>
+	
+	<AGuideLineBlock>
+	<!--空气墙-->
+		<SGuideLineBlock iId="1" fPos1X="20.4" fPos1Y="0" fPos1Z="-5.6" fPos2X="20.4" fPos2Y="0" fPos2Z="5.6" fLineWidth="1" iType="1"/>
+		<SGuideLineBlock iId="2" fPos1X="-20.4" fPos1Y="0" fPos1Z="-5.6" fPos2X="-20.4" fPos2Y="0" fPos2Z="5.6" fLineWidth="1" iType="1"/>
+		<SGuideLineBlock iId="3" fPos1X="-3" fPos1Y="0" fPos1Z="-5.6" fPos2X="-3" fPos2Y="0" fPos2Z="5.6" fLineWidth="1" iType="1"/>
+		<SGuideLineBlock iId="9" fPos1X="3" fPos1Y="0" fPos1Z="0" fPos2X="3" fPos2Y="5" fPos2Z="4" fLineWidth="1" iType="1"/>
+		<SGuideLineBlock iId="4" fPos1X="-12.2" fPos1Y="0" fPos1Z="-5.6" fPos2X="-12.2" fPos2Y="0" fPos2Z="5.6" fLineWidth="1" iType="1"/>
+		<SGuideLineBlock iId="5" fPos1X="7" fPos1Y="0" fPos1Z="-5" fPos2X="7" fPos2Y="0" fPos2Z="5" fLineWidth="1" iType="1"/>
+		<SGuideLineBlock iId="6" fPos1X="5" fPos1Y="0" fPos1Z="-5" fPos2X="5" fPos2Y="0" fPos2Z="5" fLineWidth="1" iType="1"/>
+		<SGuideLineBlock iId="7" fPos1X="-18" fPos1Y="0" fPos1Z="-5" fPos2X="-18" fPos2Y="0" fPos2Z="5" fLineWidth="1" iType="1"/>
+		<SGuideLineBlock iId="8" fPos1X="15" fPos1Y="0" fPos1Z="-5" fPos2X="15" fPos2Y="0" fPos2Z="5" fLineWidth="1" iType="1"/>
+		<SGuideLineBlock iId="10" fPos1X="-26.2" fPos1Y="0" fPos1Z="-5.6" fPos2X="-26.2" fPos2Y="0" fPos2Z="5.6" fLineWidth="12" iType="1"/>
+		<SGuideLineBlock iId="11" fPos1X="-12.5" fPos1Y="0" fPos1Z="-5.6" fPos2X="-12.5" fPos2Y="0" fPos2Z="5.6" fLineWidth="18" iType="1"/>
+		<SGuideLineBlock iId="12" fPos1X="-20.5" fPos1Y="0" fPos1Z="-5.6" fPos2X="-20.5" fPos2Y="0" fPos2Z="5.6" fLineWidth="16" iType="1"/>		
+	</AGuideLineBlock>
+	
+	<!-- 防御塔攻击英雄时的警示特效 -->
+        <TowerAttackRetreatEffect fCenterX="70" fCenterZ="0" sEffectName="FX_UI_jiaocheng_jiantou_add"/>
+		<AEntityWarnRange sRedRange="FX_UI_guide_guangquan_TowerRangeRed2_add" sYellowRange="" sGreenRange="" sMonsterRange=""/>
+		
+	<VBaseMoneyConfig iInitMoney="100" iFristHeadValue="0" iWageNum="0" iWageInterval="1" iWageStartTime="10"/>
+	<VRoleExp iBase="60" iLevelUp="175" fLvUpExpRate="0" iLevelMax="15" iInitLevel="1"/>
+	<VHeadExp iBase="250" iLevelExp="0" fLvUpExpRate="0" fContinueDeadPara="0"/>
+	<VHeadMoney iBase="0" iContinueDeadSub="0" iContinueKillNum="3" iContinueKillAdd="0" iMaxKillAdd="100" iContinueDeadBack="0"/>
+	<VWageExp iWageBaseNum="0" iWageStartTime="0" fTimepara="0"/>
+	<VRewordPara iSoldierShareRange="1000" fSoldierMoneyShareExtra="0.7" fSoldierExpShareExtra="0.7" iWildShareRange="7" fWildMoneyShareExtra="0.7" fWildExpShareExtra="0.3" fAssistShare="0.6" fKillSoldierMoneyExtra="0.001" fKillSoldierExpExtra="0.001" fKillWildMoneyExtra="0.001" fKillWildExpExtra="0.001"/> 
+	<VBattleSkill iFirst="20000" iSecond="20010" iEquipSkill="25790"/>
+	<VGameAword iBaseExp="40" iWinnerExtra="30" iTimeExtra="0"/>
+	<VBattleMapSignCD iCd="2000"/>
+	<VBattleHeroVoice iCancelSpan="8" iPlayMin="10" iPlayMax="14"/>
+	<!--<VTowerInfo fTowerFreeAttackTime="10" fMainTowerWarningTime="10"/>-->
+	<VDeathTime iBase="9500" iLevelUp="1500" iTimeUp="1000"/>
+
+	<VGuideScript iName="GuideAnimation16701"/>
+	<VHeadPoolSize iMonsterSize="21" iMonsterMaxSize="300" iHeroSize="13" iHeroMaxSize="25" iCommonTowerSize="3" iCommonTowerMaxSize="12" iBaseTowerSize="1" iBaseTowerMaxSize="2" iBossSize="1" iBossMaxSize="5" iBuffCreepSize="2" iBuffCreepMaxSize="5" iCommonCreepSize="3" iCommonCreepMaxSize="10" iDpsRobotSize="0" iDpsRobotMaxSize="100" iSurvivalDyingSize="0" iSurvivalDyingMaxSize="0" iHeroDeadSize="0" iHeroDeadMaxSize="0" />
+<SkillDamageConf iSkillId="1730;220;820;2020;2030;4210;7427;7417;8532;12160;930" fSkillDmgRate="57888.9" iSyncSkillBytes="1"></SkillDamageConf>
+</root>

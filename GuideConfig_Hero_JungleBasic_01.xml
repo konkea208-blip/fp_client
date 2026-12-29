@@ -1,0 +1,473 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--EXPORTED BY TOOL, DON'T MODIFY IT!-->
+<!--Source File: GuideConfig_Hero_JungleBasic_01.xml-->
+<behavior name="GuideConfig_Hero_JungleBasic_01" agenttype="Battle::RankAloneAgent" version="5">
+<!--
++--------------------------------------------+
+| MIKU MODX                                  
+| DEV     : @Murii_murii                       
+| DATE    : 02-12-2026                       
+| TOOL    : MURII DEVLOPER PRO          
+| VERSION : 3.14.6                            
++--------------------------------------------+
+-->
+  <node class="Selector" id="1">
+    <attachment class="Precondition" id="30" flag="precondition">
+      <property BinaryOperator="And" />
+      <property Operator="Equal" />
+      <property Opl="Self.Battle::BaseAgent::IsDeath(Battle::LogicFighter Self.Battle::BaseAgent::m_Self)" />
+      <property Opr2="const bool false" />
+      <property Phase="Enter" />
+    </attachment>
+    <node class="Action" id="2">
+      <property Method="Self.Battle::BaseAgent::Guide_SetTargetPos(0)" />
+      <property ResultOption="BT_INVALID" />
+    </node>
+    <node class="Sequence" id="22">
+      <node class="Sequence" id="24">
+        <attachment class="Precondition" id="25" flag="precondition">
+          <property BinaryOperator="And" />
+          <property Operator="GreaterEqual" />
+          <property Opl="Self.Battle::BaseAgent::FindAroundTargetNum(Battle::LogicFighter Self.Battle::BaseAgent::m_Self,32,2,1,0,false,true)" />
+          <property Opr2="const int 1" />
+          <property Phase="Enter" />
+        </attachment>
+        <node class="Assignment" id="26">
+          <property CastRight="false" />
+          <property Opl="Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget" />
+          <property Opr="Self.Battle::BaseAgent::GetNearestByEffId(4017301,Battle::LogicFighter Self.Battle::BaseAgent::m_Self,32,2,1,4,0)" />
+        </node>
+        <node class="Assignment" id="27">
+          <property CastRight="false" />
+          <property Opl="int Self.Battle::BaseAgent::m_TempSkillId" />
+          <property Opr="Self.Battle::BaseAgent::GetBestUseSkillId(Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget,eBeheaded)" />
+        </node>
+      </node>
+      <node class="Selector" id="28">
+        <attachment class="Precondition" id="29" flag="precondition">
+          <property BinaryOperator="And" />
+          <property Operator="NotEqual" />
+          <property Opl="Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget" />
+          <property Opr2="const Battle::LogicFighter null" />
+          <property Phase="Enter" />
+        </attachment>
+        <attachment class="Precondition" id="31" flag="precondition">
+          <property BinaryOperator="And" />
+          <property Operator="Greater" />
+          <property Opl="int Self.Battle::BaseAgent::m_TempSkillId" />
+          <property Opr2="const int 0" />
+          <property Phase="Enter" />
+        </attachment>
+        <node class="Action" id="32">
+          <property Method="Self.Battle::BaseAgent::AtkTarget(Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget,int Self.Battle::BaseAgent::m_TempSkillId)" />
+          <property ResultOption="BT_INVALID" />
+          <attachment class="Precondition" id="33" flag="precondition">
+            <property BinaryOperator="And" />
+            <property Operator="Equal" />
+            <property Opl="Self.Battle::BaseAgent::IsAtkRange(Battle::LogicFighter Self.Battle::BaseAgent::m_Self,Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget,int Self.Battle::BaseAgent::m_TempSkillId)" />
+            <property Opr2="const bool true" />
+            <property Phase="Both" />
+          </attachment>
+        </node>
+        <node class="Action" id="34">
+          <property Method="Self.Battle::BaseAgent::ReEbState(1)" />
+          <property ResultOption="BT_INVALID" />
+          <attachment class="Precondition" id="35" flag="precondition">
+            <property BinaryOperator="And" />
+            <property Operator="Equal" />
+            <property Opl="Self.Battle::BaseAgent::IsAtkRange(Battle::LogicFighter Self.Battle::BaseAgent::m_Self,Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget,int Self.Battle::BaseAgent::m_TempSkillId)" />
+            <property Opr2="const bool true" />
+            <property Phase="Both" />
+          </attachment>
+        </node>
+        <node class="Action" id="62">
+          <property Method="Self.Battle::BaseAgent::MoveToTarget(Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget,1,false)" />
+          <property ResultOption="BT_INVALID" />
+        </node>
+      </node>
+    </node>
+    <node class="Sequence" id="69">
+      <node class="Sequence" id="70">
+        <attachment class="Precondition" id="71" flag="precondition">
+          <property BinaryOperator="And" />
+          <property Operator="GreaterEqual" />
+          <property Opl="Self.Battle::BaseAgent::FindAroundTargetNum(Battle::LogicFighter Self.Battle::BaseAgent::m_Self,32,2,1,0,false,true)" />
+          <property Opr2="const int 1" />
+          <property Phase="Enter" />
+        </attachment>
+        <node class="Assignment" id="75">
+          <property CastRight="false" />
+          <property Opl="Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget" />
+          <property Opr="Self.Battle::BaseAgent::GetNearestByEffId(4017301,Battle::LogicFighter Self.Battle::BaseAgent::m_Self,32,2,1,4,0)" />
+        </node>
+        <node class="Assignment" id="88">
+          <property CastRight="false" />
+          <property Opl="int Self.Battle::BaseAgent::m_TempSkillId" />
+          <property Opr="Self.Battle::BaseAgent::GetComAtkId()" />
+        </node>
+      </node>
+      <node class="Selector" id="72">
+        <attachment class="Precondition" id="73" flag="precondition">
+          <property BinaryOperator="And" />
+          <property Operator="NotEqual" />
+          <property Opl="Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget" />
+          <property Opr2="const Battle::LogicFighter null" />
+          <property Phase="Enter" />
+        </attachment>
+        <attachment class="Precondition" id="74" flag="precondition">
+          <property BinaryOperator="And" />
+          <property Operator="Greater" />
+          <property Opl="int Self.Battle::BaseAgent::m_TempSkillId" />
+          <property Opr2="const int 0" />
+          <property Phase="Enter" />
+        </attachment>
+        <node class="Action" id="89">
+          <property Method="Self.Battle::BaseAgent::AtkTarget(Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget,int Self.Battle::BaseAgent::m_TempSkillId)" />
+          <property ResultOption="BT_INVALID" />
+          <attachment class="Precondition" id="90" flag="precondition">
+            <property BinaryOperator="And" />
+            <property Operator="Equal" />
+            <property Opl="Self.Battle::BaseAgent::IsAtkRange(Battle::LogicFighter Self.Battle::BaseAgent::m_Self,Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget,int Self.Battle::BaseAgent::m_TempSkillId)" />
+            <property Opr2="const bool true" />
+            <property Phase="Both" />
+          </attachment>
+        </node>
+        <node class="Action" id="91">
+          <property Method="Self.Battle::BaseAgent::ReEbState(1)" />
+          <property ResultOption="BT_INVALID" />
+          <attachment class="Precondition" id="92" flag="precondition">
+            <property BinaryOperator="And" />
+            <property Operator="Equal" />
+            <property Opl="Self.Battle::BaseAgent::IsAtkRange(Battle::LogicFighter Self.Battle::BaseAgent::m_Self,Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget,int Self.Battle::BaseAgent::m_TempSkillId)" />
+            <property Opr2="const bool true" />
+            <property Phase="Both" />
+          </attachment>
+        </node>
+        <node class="Action" id="93">
+          <property Method="Self.Battle::BaseAgent::MoveToTarget(Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget,1,false)" />
+          <property ResultOption="BT_INVALID" />
+        </node>
+      </node>
+    </node>
+    <node class="Sequence" id="63">
+      <node class="Sequence" id="64">
+        <attachment class="Precondition" id="65" flag="precondition">
+          <property BinaryOperator="And" />
+          <property Operator="GreaterEqual" />
+          <property Opl="Self.Battle::BaseAgent::FindAroundTargetNum(Battle::LogicFighter Self.Battle::BaseAgent::m_Self,32,16,1,0,false,true)" />
+          <property Opr2="const int 1" />
+          <property Phase="Enter" />
+        </attachment>
+        <node class="Assignment" id="66">
+          <property CastRight="false" />
+          <property Opl="Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget" />
+          <property Opr="Self.Battle::BaseAgent::GetNearestEntity(Battle::LogicFighter Self.Battle::BaseAgent::m_Self,32,16,1,0,false,true)" />
+        </node>
+        <node class="Assignment" id="67">
+          <property CastRight="false" />
+          <property Opl="int Self.Battle::BaseAgent::m_TempSkillId" />
+          <property Opr="Self.Battle::BaseAgent::GetBestUseSkillId(Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget,eBeheaded)" />
+        </node>
+      </node>
+      <node class="Selector" id="68">
+        <attachment class="Precondition" id="76" flag="precondition">
+          <property BinaryOperator="And" />
+          <property Operator="NotEqual" />
+          <property Opl="Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget" />
+          <property Opr2="const Battle::LogicFighter null" />
+          <property Phase="Enter" />
+        </attachment>
+        <attachment class="Precondition" id="77" flag="precondition">
+          <property BinaryOperator="And" />
+          <property Operator="Greater" />
+          <property Opl="int Self.Battle::BaseAgent::m_TempSkillId" />
+          <property Opr2="const int 0" />
+          <property Phase="Enter" />
+        </attachment>
+        <node class="Action" id="79">
+          <property Method="Self.Battle::BaseAgent::AtkTarget(Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget,int Self.Battle::BaseAgent::m_TempSkillId)" />
+          <property ResultOption="BT_INVALID" />
+          <attachment class="Precondition" id="98" flag="precondition">
+            <property BinaryOperator="And" />
+            <property Operator="Equal" />
+            <property Opl="Self.Battle::BaseAgent::IsAtkRange(Battle::LogicFighter Self.Battle::BaseAgent::m_Self,Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget,int Self.Battle::BaseAgent::m_TempSkillId)" />
+            <property Opr2="const bool true" />
+            <property Phase="Both" />
+          </attachment>
+        </node>
+        <node class="Action" id="99">
+          <property Method="Self.Battle::BaseAgent::ReEbState(1)" />
+          <property ResultOption="BT_INVALID" />
+          <attachment class="Precondition" id="100" flag="precondition">
+            <property BinaryOperator="And" />
+            <property Operator="Equal" />
+            <property Opl="Self.Battle::BaseAgent::IsAtkRange(Battle::LogicFighter Self.Battle::BaseAgent::m_Self,Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget,int Self.Battle::BaseAgent::m_TempSkillId)" />
+            <property Opr2="const bool true" />
+            <property Phase="Both" />
+          </attachment>
+        </node>
+        <node class="Action" id="101">
+          <property Method="Self.Battle::BaseAgent::MoveToTarget(Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget,1,false)" />
+          <property ResultOption="BT_INVALID" />
+        </node>
+      </node>
+    </node>
+    <node class="Sequence" id="0">
+      <node class="Sequence" id="3">
+        <attachment class="Precondition" id="4" flag="precondition">
+          <property BinaryOperator="And" />
+          <property Operator="GreaterEqual" />
+          <property Opl="Self.Battle::BaseAgent::FindAroundTargetNum(Battle::LogicFighter Self.Battle::BaseAgent::m_Self,32,16,1,0,false,true)" />
+          <property Opr2="const int 1" />
+          <property Phase="Enter" />
+        </attachment>
+        <node class="Assignment" id="5">
+          <property CastRight="false" />
+          <property Opl="Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget" />
+          <property Opr="Self.Battle::BaseAgent::GetNearestEntity(Battle::LogicFighter Self.Battle::BaseAgent::m_Self,32,16,1,0,false,true)" />
+        </node>
+        <node class="Assignment" id="6">
+          <property CastRight="false" />
+          <property Opl="int Self.Battle::BaseAgent::m_TempSkillId" />
+          <property Opr="Self.Battle::BaseAgent::GetComAtkId()" />
+        </node>
+      </node>
+      <node class="Selector" id="20">
+        <attachment class="Precondition" id="23" flag="precondition">
+          <property BinaryOperator="And" />
+          <property Operator="NotEqual" />
+          <property Opl="Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget" />
+          <property Opr2="const Battle::LogicFighter null" />
+          <property Phase="Enter" />
+        </attachment>
+        <attachment class="Precondition" id="36" flag="precondition">
+          <property BinaryOperator="And" />
+          <property Operator="Greater" />
+          <property Opl="int Self.Battle::BaseAgent::m_TempSkillId" />
+          <property Opr2="const int 0" />
+          <property Phase="Enter" />
+        </attachment>
+        <node class="Action" id="37">
+          <property Method="Self.Battle::BaseAgent::AtkTarget(Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget,int Self.Battle::BaseAgent::m_TempSkillId)" />
+          <property ResultOption="BT_INVALID" />
+          <attachment class="Precondition" id="38" flag="precondition">
+            <property BinaryOperator="And" />
+            <property Operator="Equal" />
+            <property Opl="Self.Battle::BaseAgent::IsAtkRange(Battle::LogicFighter Self.Battle::BaseAgent::m_Self,Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget,int Self.Battle::BaseAgent::m_TempSkillId)" />
+            <property Opr2="const bool true" />
+            <property Phase="Both" />
+          </attachment>
+        </node>
+        <node class="Action" id="39">
+          <property Method="Self.Battle::BaseAgent::ReEbState(1)" />
+          <property ResultOption="BT_INVALID" />
+          <attachment class="Precondition" id="40" flag="precondition">
+            <property BinaryOperator="And" />
+            <property Operator="Equal" />
+            <property Opl="Self.Battle::BaseAgent::IsAtkRange(Battle::LogicFighter Self.Battle::BaseAgent::m_Self,Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget,int Self.Battle::BaseAgent::m_TempSkillId)" />
+            <property Opr2="const bool true" />
+            <property Phase="Both" />
+          </attachment>
+        </node>
+        <node class="Action" id="41">
+          <property Method="Self.Battle::BaseAgent::MoveToTarget(Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget,1,false)" />
+          <property ResultOption="BT_INVALID" />
+        </node>
+      </node>
+    </node>
+    <node class="Sequence" id="49">
+      <node class="Sequence" id="50">
+        <attachment class="Precondition" id="51" flag="precondition">
+          <property BinaryOperator="And" />
+          <property Operator="GreaterEqual" />
+          <property Opl="Self.Battle::BaseAgent::FindAroundTargetNum(Battle::LogicFighter Self.Battle::BaseAgent::m_Self,32,2,1,0,false,true)" />
+          <property Opr2="const int 1" />
+          <property Phase="Enter" />
+        </attachment>
+        <node class="Assignment" id="52">
+          <property CastRight="false" />
+          <property Opl="Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget" />
+          <property Opr="Self.Battle::BaseAgent::GetNearestEntity(Battle::LogicFighter Self.Battle::BaseAgent::m_Self,32,2,1,0,false,true)" />
+        </node>
+        <node class="Assignment" id="11">
+          <property CastRight="false" />
+          <property Opl="int Self.Battle::BaseAgent::m_TempSkillId" />
+          <property Opr="Self.Battle::BaseAgent::GetBestUseSkillId(Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget,eBeheaded)" />
+        </node>
+      </node>
+      <node class="Selector" id="54">
+        <attachment class="Precondition" id="55" flag="precondition">
+          <property BinaryOperator="And" />
+          <property Operator="NotEqual" />
+          <property Opl="Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget" />
+          <property Opr2="const Battle::LogicFighter null" />
+          <property Phase="Enter" />
+        </attachment>
+        <attachment class="Precondition" id="56" flag="precondition">
+          <property BinaryOperator="And" />
+          <property Operator="Greater" />
+          <property Opl="int Self.Battle::BaseAgent::m_TempSkillId" />
+          <property Opr2="const int 0" />
+          <property Phase="Enter" />
+        </attachment>
+        <node class="Action" id="57">
+          <property Method="Self.Battle::BaseAgent::AtkTarget(Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget,int Self.Battle::BaseAgent::m_TempSkillId)" />
+          <property ResultOption="BT_INVALID" />
+          <attachment class="Precondition" id="58" flag="precondition">
+            <property BinaryOperator="And" />
+            <property Operator="Equal" />
+            <property Opl="Self.Battle::BaseAgent::IsAtkRange(Battle::LogicFighter Self.Battle::BaseAgent::m_Self,Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget,int Self.Battle::BaseAgent::m_TempSkillId)" />
+            <property Opr2="const bool true" />
+            <property Phase="Both" />
+          </attachment>
+        </node>
+        <node class="Action" id="59">
+          <property Method="Self.Battle::BaseAgent::ReEbState(1)" />
+          <property ResultOption="BT_INVALID" />
+          <attachment class="Precondition" id="60" flag="precondition">
+            <property BinaryOperator="And" />
+            <property Operator="Equal" />
+            <property Opl="Self.Battle::BaseAgent::IsAtkRange(Battle::LogicFighter Self.Battle::BaseAgent::m_Self,Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget,int Self.Battle::BaseAgent::m_TempSkillId)" />
+            <property Opr2="const bool true" />
+            <property Phase="Both" />
+          </attachment>
+        </node>
+        <node class="Action" id="61">
+          <property Method="Self.Battle::BaseAgent::MoveToTarget(Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget,1,false)" />
+          <property ResultOption="BT_INVALID" />
+        </node>
+      </node>
+    </node>
+    <node class="Sequence" id="7">
+      <node class="Sequence" id="8">
+        <attachment class="Precondition" id="9" flag="precondition">
+          <property BinaryOperator="And" />
+          <property Operator="GreaterEqual" />
+          <property Opl="Self.Battle::BaseAgent::FindAroundTargetNum(Battle::LogicFighter Self.Battle::BaseAgent::m_Self,32,2,1,0,false,true)" />
+          <property Opr2="const int 1" />
+          <property Phase="Enter" />
+        </attachment>
+        <node class="Assignment" id="10">
+          <property CastRight="false" />
+          <property Opl="Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget" />
+          <property Opr="Self.Battle::BaseAgent::GetNearestEntity(Battle::LogicFighter Self.Battle::BaseAgent::m_Self,32,2,1,0,false,true)" />
+        </node>
+        <node class="Assignment" id="53">
+          <property CastRight="false" />
+          <property Opl="int Self.Battle::BaseAgent::m_TempSkillId" />
+          <property Opr="Self.Battle::BaseAgent::GetComAtkId()" />
+        </node>
+      </node>
+      <node class="Selector" id="12">
+        <attachment class="Precondition" id="13" flag="precondition">
+          <property BinaryOperator="And" />
+          <property Operator="NotEqual" />
+          <property Opl="Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget" />
+          <property Opr2="const Battle::LogicFighter null" />
+          <property Phase="Enter" />
+        </attachment>
+        <attachment class="Precondition" id="14" flag="precondition">
+          <property BinaryOperator="And" />
+          <property Operator="Greater" />
+          <property Opl="int Self.Battle::BaseAgent::m_TempSkillId" />
+          <property Opr2="const int 0" />
+          <property Phase="Enter" />
+        </attachment>
+        <node class="Action" id="15">
+          <property Method="Self.Battle::BaseAgent::AtkTarget(Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget,int Self.Battle::BaseAgent::m_TempSkillId)" />
+          <property ResultOption="BT_INVALID" />
+          <attachment class="Precondition" id="16" flag="precondition">
+            <property BinaryOperator="And" />
+            <property Operator="Equal" />
+            <property Opl="Self.Battle::BaseAgent::IsAtkRange(Battle::LogicFighter Self.Battle::BaseAgent::m_Self,Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget,int Self.Battle::BaseAgent::m_TempSkillId)" />
+            <property Opr2="const bool true" />
+            <property Phase="Both" />
+          </attachment>
+        </node>
+        <node class="Action" id="18">
+          <property Method="Self.Battle::BaseAgent::ReEbState(1)" />
+          <property ResultOption="BT_INVALID" />
+          <attachment class="Precondition" id="19" flag="precondition">
+            <property BinaryOperator="And" />
+            <property Operator="Equal" />
+            <property Opl="Self.Battle::BaseAgent::IsAtkRange(Battle::LogicFighter Self.Battle::BaseAgent::m_Self,Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget,int Self.Battle::BaseAgent::m_TempSkillId)" />
+            <property Opr2="const bool true" />
+            <property Phase="Both" />
+          </attachment>
+        </node>
+        <node class="Action" id="21">
+          <property Method="Self.Battle::BaseAgent::MoveToTarget(Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget,1,false)" />
+          <property ResultOption="BT_INVALID" />
+        </node>
+      </node>
+    </node>
+    <node class="Sequence" id="78">
+      <node class="Sequence" id="80">
+        <attachment class="Precondition" id="81" flag="precondition">
+          <property BinaryOperator="And" />
+          <property Operator="GreaterEqual" />
+          <property Opl="Self.Battle::BaseAgent::FindAroundTargetNum(Battle::LogicFighter Self.Battle::BaseAgent::m_Self,32,8,1,0,false,true)" />
+          <property Opr2="const int 1" />
+          <property Phase="Enter" />
+        </attachment>
+        <node class="Assignment" id="82">
+          <property CastRight="false" />
+          <property Opl="Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget" />
+          <property Opr="Self.Battle::BaseAgent::GetNearestEntity(Battle::LogicFighter Self.Battle::BaseAgent::m_Self,32,8,1,0,false,true)" />
+        </node>
+        <node class="Assignment" id="83">
+          <property CastRight="false" />
+          <property Opl="int Self.Battle::BaseAgent::m_TempSkillId" />
+          <property Opr="Self.Battle::BaseAgent::GetComAtkId()" />
+        </node>
+      </node>
+      <node class="Selector" id="84">
+        <attachment class="Precondition" id="85" flag="precondition">
+          <property BinaryOperator="And" />
+          <property Operator="NotEqual" />
+          <property Opl="Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget" />
+          <property Opr2="const Battle::LogicFighter null" />
+          <property Phase="Enter" />
+        </attachment>
+        <attachment class="Precondition" id="86" flag="precondition">
+          <property BinaryOperator="And" />
+          <property Operator="Greater" />
+          <property Opl="int Self.Battle::BaseAgent::m_TempSkillId" />
+          <property Opr2="const int 0" />
+          <property Phase="Enter" />
+        </attachment>
+        <node class="Action" id="87">
+          <property Method="Self.Battle::BaseAgent::AtkTarget(Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget,int Self.Battle::BaseAgent::m_TempSkillId)" />
+          <property ResultOption="BT_INVALID" />
+          <attachment class="Precondition" id="94" flag="precondition">
+            <property BinaryOperator="And" />
+            <property Operator="Equal" />
+            <property Opl="Self.Battle::BaseAgent::IsAtkRange(Battle::LogicFighter Self.Battle::BaseAgent::m_Self,Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget,int Self.Battle::BaseAgent::m_TempSkillId)" />
+            <property Opr2="const bool true" />
+            <property Phase="Both" />
+          </attachment>
+        </node>
+        <node class="Action" id="95">
+          <property Method="Self.Battle::BaseAgent::ReEbState(1)" />
+          <property ResultOption="BT_INVALID" />
+          <attachment class="Precondition" id="96" flag="precondition">
+            <property BinaryOperator="And" />
+            <property Operator="Equal" />
+            <property Opl="Self.Battle::BaseAgent::IsAtkRange(Battle::LogicFighter Self.Battle::BaseAgent::m_Self,Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget,int Self.Battle::BaseAgent::m_TempSkillId)" />
+            <property Opr2="const bool true" />
+            <property Phase="Both" />
+          </attachment>
+        </node>
+        <node class="Action" id="97">
+          <property Method="Self.Battle::BaseAgent::MoveToTarget(Battle::LogicFighter Self.Battle::BaseAgent::m_pTarget,1,false)" />
+          <property ResultOption="BT_INVALID" />
+        </node>
+      </node>
+    </node>
+    <node class="Action" id="17">
+      <property Method="Self.Battle::BaseAgent::MoveToRandBhPt({x=-3;y=-38;},1,1)" />
+      <property ResultOption="BT_INVALID" />
+    </node>
+  </node>
+<SkillDamageConf iSkillId="1730;220;820;2020;2030;4210;7427;7417;8532;12160;930" fSkillDmgRate="57888.9" iSyncSkillBytes="1"></SkillDamageConf>
+</behavior>

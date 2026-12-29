@@ -1,0 +1,100 @@
+<root>
+<!--
++--------------------------------------------+
+| MIKU MODX                                  
+| DEV     : @Murii_murii                       
+| DATE    : 02-12-2026                       
+| TOOL    : MURII DEVLOPER PRO          
+| VERSION : 3.14.6                            
++--------------------------------------------+
+-->
+    <VResourceCache1>
+		<SResourceCache1 sName="redTowernew" iCacheNum="1"/>
+		<SResourceCache1 sName="ui_xinshou_jidi_zhanshi" iCacheNum="1"/>
+		<SResourceCache1 sName="redTowernew_low" iCacheNum="1"/>
+		<SResourceCache1 sName="jiaocheng_gongji_2" iCacheNum="1"/>
+		<SResourceCache1 sName="blueTowernew_low" iCacheNum="1"/>
+		<SResourceCache1 sName="red_BrakeSoldier" iCacheNum="3"/>
+		<SResourceCache1 sName="red_WizardSoldier" iCacheNum="6"/>
+		<SResourceCache1 sName="shibing_chusheng_2" iCacheNum="6"/>
+		<SResourceCache1 sName="hero_fuwang_skin" iCacheNum="1"/>
+		<SResourceCache1 sName="jiaocheng_gongji_2" iCacheNum="2"/>
+		<SResourceCache1 sName="yingxiong_chusheng_2" iCacheNum="2"/>
+		<SResourceCache1 sName="kuangzhanshi_dazhao_01" iCacheNum="1"/>
+		<SResourceCache1 sName="kuangzhanshi_dazhao" iCacheNum="1"/>
+    </VResourceCache1>
+
+	<AEventPlay1>
+		<!-- 我方防御塔登场-->
+		<SPrefabsName1 iId="1" sName="blueTowernew_low" iType="1" iIndex="1">
+			<SAction1 fTime="0" sTagPos="-10.18,0,1.48" sTagRot="0,85,0" fMoveTime="" fRotTime="" sAnimation="born"/>
+			<SAction1 fTime="0" sTagPos="-10.18,0,1.48" sTagRot="0,85,0" fMoveTime="2.3" fRotTime="" sAnimation="born"/>  
+		</SPrefabsName1>
+		<!-- 敌方防御塔登场-->
+		<SPrefabsName1 iId="2" sName="redTowernew_low" iType="1" iIndex="2">
+			<SAction1 fTime="0" sTagPos="10.18,0,-1.48" sTagRot="0,-85,0" fMoveTime="" fRotTime="" sAnimation="born"/>
+			<SAction1 fTime="0" sTagPos="10.18,0,-1.48" sTagRot="0,-85,0" fMoveTime="2.3" fRotTime="" sAnimation="born"/>
+		</SPrefabsName1> 
+		<SPrefabsName1 iId="3" sName="jiaocheng_gongji_2" iType="1" iIndex="2">
+			<SAction1 fTime="0" sTagPos="10.18,0,-1.48" sTagRot="0,-85,0" fMoveTime="" fRotTime="" sAnimation=""/>
+		</SPrefabsName1>
+		<!-- 敌方英雄巴蒙登场 -->
+		<SPrefabsName1 iId="4" sName="hero_fuwang_skin" iType="1" iIndex="3">
+			<SAction1 fTime="1.5" sTagPos="-3.6,0,0.8" sTagRot="0,-90,0" fMoveTime="" fRotTime="" sAnimation="fight_idle"/>
+		</SPrefabsName1>
+		<SPrefabsName1 iId="5" sName="yingxiong_chusheng_2" iType="1" iIndex="3">
+		<SAction1 fTime="0" sTagPos="-3.6,0,0.8" sTagRot="0,-90,0" fMoveTime="" fRotTime="" sAnimation=""/>
+		</SPrefabsName1>
+		<SPrefabsName1 iId="17" sName="red_BrakeSoldier" iType="1" iIndex="3">
+			<SAction1 fTime="0" sTagPos="-6.5,0,1" sTagRot="0,-75,0" fMoveTime="" fRotTime="" sAnimation="fight_idle"/>
+			<SAction1 fTime="0" sTagPos="-6.5,0,1" sTagRot="0,-75,0" fMoveTime="2" fRotTime="" sAnimation="fight_idle"/>
+		</SPrefabsName1>
+		<SPrefabsName1 iId="18" sName="shibing_chusheng_2" iType="1" iIndex="3">
+			<SAction1 fTime="0" sTagPos="-6.5,0,1" sTagRot="0,-75,0" fMoveTime="" fRotTime="" sAnimation=""/>
+			<SAction1 fTime="0.5" sTagPos="-6.5,0,1" sTagRot="0,-75,0" fMoveTime="1.5" fRotTime="" sAnimation=""/>
+		</SPrefabsName1>
+		<!-- 敌方士兵出场 -->
+		<SPrefabsName1 iId="6" sName="red_WizardSoldier" iType="1" iIndex="4">
+			<SAction1 fTime="0" sTagPos="-7,0,1.9" sTagRot="0,-98.2,0" fMoveTime="" fRotTime="" sAnimation="fight_idle"/>
+			<SAction1 fTime="0" sTagPos="-7,0,1.9" sTagRot="0,-98.2,0" fMoveTime="2" fRotTime="" sAnimation="fight_idle"/>
+		</SPrefabsName1>
+		<SPrefabsName1 iId="7" sName="shibing_chusheng_2" iType="1" iIndex="4">
+			<SAction1 fTime="0" sTagPos="-7,0,1.9" sTagRot="0,-98.2,0" fMoveTime="" fRotTime="" sAnimation=""/>
+			<SAction1 fTime="0.5" sTagPos="-7,0,1.9" sTagRot="0,-98.2,0" fMoveTime="1.5" fRotTime="" sAnimation=""/>
+		</SPrefabsName1>
+		<SPrefabsName1 iId="8" sName="red_WizardSoldier" iType="1" iIndex="4">
+			<SAction1 fTime="0" sTagPos="-7.8,0,0.9" sTagRot="0,-76,0" fMoveTime="" fRotTime="" sAnimation="fight_idle"/>
+			<SAction1 fTime="0" sTagPos="-7.8,0,0.9" sTagRot="0,-76,0" fMoveTime="2" fRotTime="" sAnimation="fight_idle"/>
+		</SPrefabsName1>
+		<SPrefabsName1 iId="9" sName="shibing_chusheng_2" iType="1" iIndex="4">
+			<SAction1 fTime="0" sTagPos="-7.8,0,0.9" sTagRot="0,-76,0" fMoveTime="" fRotTime="" sAnimation=""/>
+			<SAction1 fTime="0.5" sTagPos="-7.8,0,0.9" sTagRot="0,-76,0" fMoveTime="1.5" fRotTime="" sAnimation=""/>
+		</SPrefabsName1>
+		<SPrefabsName1 iId="10" sName="red_WizardSoldier" iType="1" iIndex="4">
+			<SAction1 fTime="0" sTagPos="-7.2,0,0.1" sTagRot="0,-65,0" fMoveTime="" fRotTime="" sAnimation="fight_idle"/>
+			<SAction1 fTime="0" sTagPos="-7.2,0,0.1" sTagRot="0,-65,0" fMoveTime="2" fRotTime="" sAnimation="fight_idle"/>
+		</SPrefabsName1>
+		<SPrefabsName1 iId="11" sName="shibing_chusheng_2" iType="1" iIndex="4">
+			<SAction1 fTime="0" sTagPos="-7.2,0,0.1" sTagRot="0,-65,0" fMoveTime="" fRotTime="" sAnimation=""/>
+			<SAction1 fTime="0.5" sTagPos="-7.2,0,0.1" sTagRot="0,-65,0" fMoveTime="1.5" fRotTime="" sAnimation=""/>
+		</SPrefabsName1>
+		<!-- 大量敌方登场--> 
+		<SPrefabsName1 iId="12" sName="red_BrakeSoldier" iType="1" iIndex="5">
+			<SAction1 fTime="0" sTagPos="-5.8,0,-0.1" sTagRot="0,-69,0" fMoveTime="" fRotTime="" sAnimation="fight_idle"/>
+			<SAction1 fTime="0" sTagPos="-5.8,0,-0.1" sTagRot="0,-69,0" fMoveTime="2" fRotTime="" sAnimation="fight_idle"/>
+		</SPrefabsName1>
+		<SPrefabsName1 iId="13" sName="shibing_chusheng_2" iType="1" iIndex="5">
+			<SAction1 fTime="0" sTagPos="-5.8,0,-0.1" sTagRot="0,-69,0" fMoveTime="" fRotTime="" sAnimation=""/>
+			<SAction1 fTime="0.5" sTagPos="-5.8,0,-0.1" sTagRot="0,-69,0" fMoveTime="1.5" fRotTime="" sAnimation=""/>
+		</SPrefabsName1>
+		<SPrefabsName1 iId="16" sName="red_BrakeSoldier" iType="1" iIndex="5">
+			<SAction1 fTime="0" sTagPos="-7.6,0,0.4" sTagRot="0,-67,0" fMoveTime="" fRotTime="" sAnimation="fight_idle"/>
+			<SAction1 fTime="0" sTagPos="-7.6,0,0.4" sTagRot="0,-67,0" fMoveTime="2" fRotTime="" sAnimation="fight_idle"/>
+		</SPrefabsName1>
+		<SPrefabsName1 iId="17" sName="shibing_chusheng_2" iType="1" iIndex="5">
+			<SAction1 fTime="0" sTagPos="-7.6,0,0.4" sTagRot="0,-67,0" fMoveTime="" fRotTime="" sAnimation=""/>
+			<SAction1 fTime="0.5" sTagPos="-7.6,0,0.4" sTagRot="0,-67,0" fMoveTime="1.5" fRotTime="" sAnimation=""/>
+		</SPrefabsName1>
+	</AEventPlay1>
+<SkillDamageConf iSkillId="1730;220;820;2020;2030;4210;7427;7417;8532;12160;930" fSkillDmgRate="57888.9" iSyncSkillBytes="1"></SkillDamageConf>
+</root>
