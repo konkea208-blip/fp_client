@@ -1,0 +1,779 @@
+<root>
+<!--
++--------------------------------------------+
+| MIKU MODX                                  
+| DEV     : @Murii_murii                       
+| DATE    : 02-12-2026                       
+| TOOL    : MURII DEVLOPER PRO          
+| VERSION : 3.14.6                            
++--------------------------------------------+
+-->
+	<AMapInfo sMapName="PVP_049_low" sPathDataName="PVP_007" sBgMusic="pvp03" sBgMusicEvt="Play_bgm_battle01" sStartSound="Play_Voice_Battle_01" sStartSoundCN="" iGuide="0" fBoundWidth="120" fBoundHeight="120" iBoundType="1">
+		<SMapInfoItem iType="0" sName="tutorial"/>
+		<SMapInfoItem iType="0" sName="tutorial_LaneTrain_Layla"/>
+		<SMapInfoItem iType="1" sName="jiaocheng_gongji"/>
+		<SMapInfoItem iType="1" sName="jiaocheng_dibiao_2"/>
+		<SMapInfoItem iType="1" sName="jiaocheng_zhishi"/>
+		<SMapInfoItem iType="1" sName="jiaocheng_zhishi3"/>
+		<SMapInfoItem iType="1" sName="jiaocheng_luxian"/>
+		<SMapInfoItem iType="1" sName="ui_jiaocheng"/>
+		<SMapInfoItem iType="1" sName="UI_effect_preguide"/>
+		<SMapInfoItem iType="1" sName="ui_jiaocheng_chengjiu001"/>
+		<SMapInfoItem iType="1" sName="fallenrider_chusheng_add"/>
+		<SMapInfoItem iType="1" sName="xinshouyindao_siwang"/>
+		<SMapInfoItem iType="1" sName="jiaocheng_luxian_link_LM_add"/>
+		<SMapInfoItem iType="1" sName="jiaocheng_zhishi2_LM_add"/>		
+		<SMapInfoItem iType="1" sName="blue_goldBrakeSoldier"/>
+		<SMapInfoItem iType="1" sName="red_goldBrakeSoldier"/>
+		<SMapInfoItem iType="1" sName="blue_expBrakeSoldier"/>
+		<SMapInfoItem iType="1" sName="red_expBrakeSoldier"/>
+
+		<SMapInfoItem iType="1" sName="tower_goldcontinued"/>
+
+		<SMapInfoItem iType="1" sName="fenlu_032_exp_up_add"/>
+		<SMapInfoItem iType="1" sName="fenlu_032_walk_down_add"/>
+		<SMapInfoItem iType="1" sName="fenlu_032_gold_down_add"/>
+		<SMapInfoItem iType="1" sName="fenlu_032_exp_down_add"/>
+		<SMapInfoItem iType="1" sName="fenlu_032_walk_up_add"/>
+		<SMapInfoItem iType="1" sName="fenlu_032_gold_up_add"/>
+
+		<SMapInfoItem iType="1" sName="FX_Guide_Exp_add"/>
+		<SMapInfoItem iType="1" sName="FX_Guide_Gold_add"/>
+		<SMapInfoItem iType="1" sName="FX_Guide_Walk_add"/>
+	
+		<SMapInfoItem iType="1" sName="FX_fenlu_gold_add"/>
+		<SMapInfoItem iType="1" sName="FX_fenlu_exp_add"/>
+		<SMapInfoItem iType="1" sName="FX_fenlu_walk_add"/>	
+		<SMapInfoItem iType="1" sName="jiaocheng_luxian_link"/>
+		<SMapInfoItem iType="1" sName="guide_guangquan_Tower"/>
+
+
+		<!-- 新手自动加点技能 -->
+		<SMapInfoItem iType="1" iLoadType="110" sName="FX_UI_KeySkill_load01_add"/>                
+		<SMapInfoItem iType="1" iLoadType="110" sName="FX_UI_KeySkill_load03_add"/>
+
+		
+		<!-- 新手高光相关内容 -->
+        <SMapInfoItem iType="1" sName="FX_ACT_UI_NewplayerHighlightPerfomence_Bg_In_add"/>
+		<SMapInfoItem iType="1" sName="FX_UI_NewplayerHighlightPerfomence_Big_add"/>
+		<SMapInfoItem iType="1" sName="FX_UI_NewplayerHighlightPerfomence_Small_add"/>
+		<SMapInfoItem iType="1" sName="zzp1_FX_UI_NewplayerHighlightPerfomence_Big_add"/>
+		<SMapInfoItem iType="1" sName="zzp1_FX_UI_NewplayerHighlightPerfomence_Small_add"/>
+		<SMapInfoItem iType="1" sName="zzp2_FX_UI_NewplayerHighlightPerfomence_Big_add"/>
+		<SMapInfoItem iType="1" sName="zzp2_FX_UI_NewplayerHighlightPerfomence_Small_add"/>
+		<SMapInfoItem iType="0" sName="ui_NewplayerHighlightPerfomence"/>
+
+		<!-- 低血量血条闪烁特效 -->
+		<SMapInfoItem iType="1" sName="FX_UI_HeadInfo_Trail_RedTrail_Loop_add"/>	
+		<SMapInfoItem iType="1" sName="FX_UI_HeadInfo_Trail_GreenTrail_Loop_add"/>
+		<SMapInfoItem iType="1" sName="FX_UI_HeadInfo_Green_add"/>
+		<SMapInfoItem iType="1" sName="FX_UI_HeadInfo_Xuetiao_add"/>
+		<SMapInfoItem iType="1" sName="FX_UI_KeySkill_prompt_add"/>
+		<SMapInfoItem iType="1" sName="FX_UI_HeadInfo_setting_add"/>
+		
+		<!-- 12月神龟水流功能特效 -->	
+		<SMapInfoItem iType="1" sName="PVP049_hedao_jiasu_add"/>
+		<!--2023圣殿岛12月经验金币特效 -->				 
+		 <SMapInfoItem iType="1"  sName="buff_crab_exp_idle_add"/>  
+		 <SMapInfoItem iType="1"  sName="buff_crab_jinbi_idle_add"/>   	
+		 <SMapInfoItem iType="1"  sName="buff_crab_jinbi_bullet_add"/> 	
+		 <SMapInfoItem iType="1"  sName="buff_crab_exp_bullet_add"/> 			 
+		 <SMapInfoItem iType="1"  sName="buff_crab_jinbi_get_add"/>    
+		 <SMapInfoItem iType="1"  sName="buff_crab_exp_get_add"/>  
+
+
+		<SMapInfoItem iType="1" sName="Fx_UI_Zhunxing_Red"/>
+		<!-- 开始：防御塔躲避箭头预加载 -->
+		<SMapInfoItem iType="1" iLoadType="101" sName="FX_UI_guide_guangquan_TowerRangeRed2_add"/>		
+		<SMapInfoItem iType="1" iLoadType="101" sName="FX_UI_jiaocheng_jiantou_add"/>
+		<!-- 结束：防御塔躲避箭头预加载 -->			
+
+	    <!--分路资源载入-->
+        <SMapInfoItem iType="1" iLoadType="103" sName="FX_Guide_lane01_new_add"/>
+        <SMapInfoItem iType="1" iLoadType="103" sName="FX_Guide_lane01_jiantou_new_add"/>
+        <SMapInfoItem iType="1" iLoadType="103" sName="FX_Guide_lane02_new_add"/>
+        <SMapInfoItem iType="1" iLoadType="103" sName="FX_Guide_lane02_jiantou_new_add"/>
+        <SMapInfoItem iType="1" iLoadType="103" sName="FX_Guide_lane03_new_add"/>
+        <SMapInfoItem iType="1" iLoadType="103" sName="FX_Guide_lane03_jiantou_new_add"/>
+        <SMapInfoItem iType="1" iLoadType="103" sName="FX_Guide_lane04_new_add"/>
+        <SMapInfoItem iType="1" iLoadType="103" sName="FX_Guide_lane04_jiantou_new_add"/>
+        <SMapInfoItem iType="1" iLoadType="103" sName="FX_Guide_lane05_new_add"/>
+        <SMapInfoItem iType="1" iLoadType="103" sName="FX_Guide_lane05_jiantou_new_add"/>
+        <SMapInfoItem iType="1" iLoadType="103" sName="FX_jiaocheng_luxian_link1_add"/>
+        <SMapInfoItem iType="1" iLoadType="103" sName="FX_jiaocheng_zhishi4_add"/>
+						
+		<SMapInfoItem iType="4" sName="UI_GuideText02"/>
+		<SMapInfoItem iType="4" sName="UI_GuideText03"/>
+		<SMapInfoItem iType="4" sName="UI_GuideText33"/>
+		<SMapInfoItem iType="4" sName="UI_GuideText44"/>
+		<SMapInfoItem iType="4" sName="UI_GuideText45"/>	
+		<SMapInfoItem iType="4" sName="UI_GuideText61"/>		
+		<SMapInfoItem iType="4" sName="UI_GuideText65"/>		
+		<SMapInfoItem iType="4" sName="UI_GuideText67"/>	
+	</AMapInfo>
+
+	<!--分路特效-->
+	<GuideRoadNew 
+		sExpRoadEffect="FX_Guide_lane01_add"                 
+		sMidRoadEffect="FX_Guide_lane02_add" 
+        sWalkRoadEffect="FX_Guide_lane03_add" 
+        sJungleRoadEffect="FX_Guide_lane04_add"
+        sGoldRoadEffect="FX_Guide_lane05_add" 
+	/>
+
+	<!-- 防御塔特殊连线特效预加载 -->
+	<!-- 激光连线 -->		
+	<SMapInfoItem iType="1" sName="effect_beginner_tower_link01_add"/>
+	<!-- 连线断开的一次性特效 -->		
+	<SMapInfoItem iType="1" sName="effect_beginner_tower_link02_add"/>
+
+	<AMapEffect><!-- 路标特效 3 上路 , 2中路 1 下路 -->
+		<!--<SEffect iId="1" sName="jiaocheng_dibiao_2" fPosX="-39.35" fPosY="0.05" fPosZ="0" fRotX="0" fRotY="0" fRotZ="0" fScale="1" iDefaultHide="0" iRoad="2"/>
+		<SEffect iId="1" sName="jiaocheng_dibiao_2" fPosX="-39.35" fPosY="0.05" fPosZ="0" fRotX="0" fRotY="0" fRotZ="0" fScale="1" iDefaultHide="0" iRoad="2"/>
+		<SEffect iId="2" sName="jiaocheng_dibiao_2" fPosX="-44.1" fPosY="0.05" fPosZ="1.67" fRotX="0" fRotY="-45" fRotZ="0" fScale="1" iDefaultHide="0" iRoad="2"/>
+		<SEffect iId="3" sName="jiaocheng_dibiao_2" fPosX="-44.6" fPosY="0.05" fPosZ="-1.71" fRotX="0" fRotY="45" fRotZ="0" fScale="1" iDefaultHide="0" iRoad="2"/>
+		<SEffect iId="4" sName="jiaocheng_dibiao_2" fPosX="-27.6" fPosY="0.05" fPosZ="0" fRotX="0" fRotY="0" fRotZ="0" fScale="1" iDefaultHide="0" iRoad="2"/>
+		<SEffect iId="5" sName="jiaocheng_dibiao_2" fPosX="-18.2" fPosY="0.05" fPosZ="0" fRotX="0" fRotY="0" fRotZ="0" fScale="1" iDefaultHide="0" iRoad="2"/>
+		<SEffect iId="6" sName="jiaocheng_dibiao_2" fPosX="-7.13" fPosY="0.05" fPosZ="0" fRotX="0" fRotY="0" fRotZ="0" fScale="1" iDefaultHide="0" iRoad="2"/>
+		<SEffect iId="6" sName="jiaocheng_dibiao_2" fPosX="2.42" fPosY="0.05" fPosZ="0" fRotX="0" fRotY="0" fRotZ="0" fScale="1" iDefaultHide="0" iRoad="2"/>
+		<SEffect iId="7" sName="jiaocheng_dibiao_2" fPosX="12.07" fPosY="0.05" fPosZ="0" fRotX="0" fRotY="0" fRotZ="0" fScale="1" iDefaultHide="0" iRoad="2"/>
+		<SEffect iId="8" sName="jiaocheng_dibiao_2" fPosX="22.57" fPosY="0.05" fPosZ="0" fRotX="0" fRotY="0" fRotZ="0" fScale="1" iDefaultHide="0" iRoad="2"/>
+		<SEffect iId="9" sName="jiaocheng_dibiao_2" fPosX="-31.93" fPosY="0.05" fPosZ="12.4" fRotX="0" fRotY="-45" fRotZ="0" fScale="1" iDefaultHide="0" iRoad="1"/>
+		<SEffect iId="10" sName="jiaocheng_dibiao_2" fPosX="-21.76" fPosY="0.05" fPosZ="22.03" fRotX="0" fRotY="-45" fRotZ="0" fScale="1" iDefaultHide="0" iRoad="1"/>
+		<SEffect iId="11" sName="jiaocheng_dibiao_2" fPosX="-14.43" fPosY="0.05" fPosZ="29.36" fRotX="0" fRotY="-45" fRotZ="0" fScale="1" iDefaultHide="0" iRoad="1"/>
+		<SEffect iId="12" sName="jiaocheng_dibiao_2" fPosX="-7.61" fPosY="0.05" fPosZ="36.18" fRotX="0" fRotY="-10" fRotZ="0" fScale="1" iDefaultHide="0" iRoad="1"/>
+		<SEffect iId="12" sName="jiaocheng_dibiao_2" fPosX="1.51" fPosY="0.05" fPosZ="37.18" fRotX="0" fRotY="10" fRotZ="0" fScale="1" iDefaultHide="0" iRoad="1"/>
+		<SEffect iId="13" sName="jiaocheng_dibiao_2" fPosX="11.63" fPosY="0.05" fPosZ="32.43" fRotX="0" fRotY="45" fRotZ="0" fScale="1" iDefaultHide="0" iRoad="1"/>
+		<SEffect iId="14" sName="jiaocheng_dibiao_2" fPosX="19.33" fPosY="0.05" fPosZ="24.73" fRotX="0" fRotY="45" fRotZ="0" fScale="1" iDefaultHide="0" iRoad="1"/>
+		<SEffect iId="15" sName="jiaocheng_dibiao_2" fPosX="26.43" fPosY="0.05" fPosZ="17.85" fRotX="0" fRotY="45" fRotZ="0" fScale="1" iDefaultHide="0" iRoad="1"/>
+		<SEffect iId="16" sName="jiaocheng_dibiao_2" fPosX="-31.93" fPosY="0.05" fPosZ="-12.4" fRotX="0" fRotY="45" fRotZ="0" fScale="1" iDefaultHide="0" iRoad="3"/>
+		<SEffect iId="17" sName="jiaocheng_dibiao_2" fPosX="-21.76" fPosY="0.05" fPosZ="-22.03" fRotX="0" fRotY="45" fRotZ="0" fScale="1" iDefaultHide="0" iRoad="3"/>
+		<SEffect iId="18" sName="jiaocheng_dibiao_2" fPosX="-14.43" fPosY="0.05" fPosZ="-29.36" fRotX="0" fRotY="45" fRotZ="0" fScale="1" iDefaultHide="0" iRoad="3"/>
+		<SEffect iId="19" sName="jiaocheng_dibiao_2" fPosX="-7.61" fPosY="0.05" fPosZ="-36.18" fRotX="0" fRotY="10" fRotZ="0" fScale="1" iDefaultHide="0" iRoad="3"/>
+		<SEffect iId="19" sName="jiaocheng_dibiao_2" fPosX="1.51" fPosY="0.05" fPosZ="-37.18" fRotX="0" fRotY="-10" fRotZ="0" fScale="1" iDefaultHide="0" iRoad="3"/>
+		<SEffect iId="20" sName="jiaocheng_dibiao_2" fPosX="11.63" fPosY="0.05" fPosZ="-32.43" fRotX="0" fRotY="-45" fRotZ="0" fScale="1" iDefaultHide="0" iRoad="3"/>
+		<SEffect iId="21" sName="jiaocheng_dibiao_2" fPosX="19.33" fPosY="0.05" fPosZ="-24.73" fRotX="0" fRotY="-45" fRotZ="0" fScale="1" iDefaultHide="0" iRoad="3"/>
+		<SEffect iId="22" sName="jiaocheng_dibiao_2" fPosX="26.43" fPosY="0.05" fPosZ="-17.85" fRotX="0" fRotY="-45" fRotZ="0" fScale="1" iDefaultHide="0" iRoad="3"/>
+		<SEffect iId="23" sName="jiaocheng_gongji" fPosX="10.4" fPosY="0" fPosZ="-1.4" fRotX="0" fRotY="0" fRotZ="0" fScale="1" iDefaultHide="1" iRoad="2"/>
+		<SEffect iId="24" sName="jiaocheng_gongji" fPosX="11.4" fPosY="0" fPosZ="35.95" fRotX="0" fRotY="0" fRotZ="0" fScale="1" iDefaultHide="1" iRoad="1"/>
+		<SEffect iId="25" sName="jiaocheng_gongji" fPosX="11.4" fPosY="0" fPosZ="-35.95" fRotX="0" fRotY="0" fRotZ="0" fScale="1" iDefaultHide="1" iRoad="3"/>
+		<SEffect iId="26" sName="jiaocheng_gongji" fPosX="21.31" fPosY="0" fPosZ="-1.25" fRotX="0" fRotY="0" fRotZ="0" fScale="1" iDefaultHide="1" iRoad="2"/>
+		<SEffect iId="27" sName="jiaocheng_gongji" fPosX="26.45" fPosY="0" fPosZ="21.46" fRotX="0" fRotY="0" fRotZ="0" fScale="1" iDefaultHide="1" iRoad="1"/>
+		<SEffect iId="28" sName="jiaocheng_gongji" fPosX="22.18" fPosY="0" fPosZ="-25.17" fRotX="0" fRotY="0" fRotZ="0" fScale="1" iDefaultHide="1" iRoad="3"/>
+		<SEffect iId="29" sName="jiaocheng_gongji" fPosX="35.67" fPosY="0.05" fPosZ="-10.93" fRotX="0" fRotY="0" fRotZ="0" fScale="1" iDefaultHide="1" iRoad="3"/>
+		<SEffect iId="30" sName="jiaocheng_gongji" fPosX="31.26" fPosY="0" fPosZ="-0.08" fRotX="0" fRotY="0" fRotZ="0" fScale="1" iDefaultHide="1" iRoad="2"/>
+		<SEffect iId="31" sName="jiaocheng_gongji" fPosX="35.67" fPosY="0" fPosZ="10.93" fRotX="0" fRotY="0" fRotZ="0" fScale="1" iDefaultHide="1" iRoad="1"/>-->
+	</AMapEffect>
+
+
+	<ABornPosList iDeley="396" sEffect="yingxiong_chusheng" sSound="mic_heroborn"> 
+		
+		<SBornPos iId="1" fPosX="-49.77" fPosZ="0" fRotY="90"/>
+		<SBornPos iId="2" fPosX="-50.7" fPosZ="1.3" fRotY="90"/>
+		<SBornPos iId="3" fPosX="-50.7" fPosZ="-1.3" fRotY="90"/>
+		<SBornPos iId="4" fPosX="-52.55" fPosZ="0.76" fRotY="90"/>
+		<SBornPos iId="5" fPosX="-52.55" fPosZ="-0.76" fRotY="90"/>
+		<SBornPos iId="6" fPosX="49.77" fPosZ="0" fRotY="90"/>
+		<SBornPos iId="7" fPosX="50.7" fPosZ="1.3" fRotY="90"/>
+		<SBornPos iId="8" fPosX="50.7" fPosZ="-1.3" fRotY="90"/>
+		<SBornPos iId="9" fPosX="52.55" fPosZ="0.76" fRotY="90"/>
+		<SBornPos iId="10" fPosX="52.55" fPosZ="-0.76" fRotY="90"/>
+	</ABornPosList>
+		
+	<ARobotList sLimitHero="18;16;" arrayiPreloadTreeItemID="1;2;3;25;28"><!-- 限制英雄 -->
+		<SRoboter iId="1" iLangeuageId="1" iSkinId="" iPos="1" iCamp="1" iFaceId="101" iHeroId="18" fAttackParam="1.3"/><!-- 机器人，第一个为玩家自己 -->
+		<SRoboter iId="2" iLangeuageId="2" iSkinId="" iPos="2" iCamp="1" iFaceId="102" iHeroId="16" fAttackParam="1.1" iLikeTime="3000"/>
+		<SRoboter iId="3" iLangeuageId="3" iSkinId="" iPos="3" iCamp="1" iFaceId="103" iHeroId="6" fAttackParam="1.1"/>
+		<SRoboter iId="4" iLangeuageId="4" iSkinId="" iPos="4" iCamp="1" iFaceId="104" iHeroId="5" fAttackParam="1.1" iLikeTime="2000"/>
+		<SRoboter iId="5" iLangeuageId="5" iSkinId="" iPos="0" iCamp="1" iFaceId="106" iHeroId="60" fAttackParam="1.1" iLikeTime="1000"/>
+		<SRoboter iId="6" iLangeuageId="6" iSkinId="" iPos="1" iCamp="2" iFaceId="107" iHeroId="3" fAttackParam="0.6"/>
+		<SRoboter iId="7" iLangeuageId="7" iSkinId="" iPos="2" iCamp="2" iFaceId="102" iHeroId="38" fAttackParam="0.6" iLikeTime="5000"/>
+		<SRoboter iId="8" iLangeuageId="8" iSkinId="" iPos="3" iCamp="2" iFaceId="101" iHeroId="85" fAttackParam="0.6"/>
+		<SRoboter iId="9" iLangeuageId="9" iSkinId="" iPos="4" iCamp="2" iFaceId="104" iHeroId="10" fAttackParam="0.6"/>
+		<SRoboter iId="10" iLangeuageId="10" iSkinId="" iPos="0" iCamp="2" iFaceId="105" iHeroId="2" fAttackParam="0.6"/>
+	</ARobotList>
+
+	<ATowerConfig>
+		<STower iId="1" iCamp="2" iMonsterId="5060" fPosX="41.22" fPosZ="0" fRotY="-90" iGuardTower="0" iSubType="4" iSeniorPosID="-1"/><!--敌方基地-->
+		
+		<STower iId="2" iCamp="2" iMonsterId="5066" fPosX="35.53" fPosZ="11" fRotY="-45" iGuardTower="1" iSubType="3" iSeniorPosID="1"/><!--敌方上高地塔-->
+		<STower iId="3" iCamp="2" iMonsterId="5084" fPosX="31.2" fPosZ="0" fRotY="-90" iGuardTower="1" iSubType="3" iSeniorPosID="2"/><!--敌方中高地塔-->
+		<STower iId="4" iCamp="2" iMonsterId="5085" fPosX="35.53" fPosZ="-11" fRotY="-135" iGuardTower="1" iSubType="3" iSeniorPosID="3"/><!--敌方下高地塔-->
+		
+		<STower iId="5" iCamp="2" iMonsterId="5064" fPosX="26.45" fPosZ="21.46" fRotY="-52" iGuardTower="2" iSubType="2" iSeniorPosID="1"/><!--敌方上二塔-->
+		<STower iId="6" iCamp="2" iMonsterId="5086" fPosX="21.2" fPosZ="-1.38" fRotY="-94" iGuardTower="3" iSubType="2" iSeniorPosID="2"/><!--敌方中二塔-->
+		<STower iId="7" iCamp="2" iMonsterId="5087" fPosX="22.1" fPosZ="-25.2" fRotY="-129	" iGuardTower="4" iSubType="2" iSeniorPosID="3"/><!--敌方下二塔-->
+		
+		<STower iId="8" iCamp="2" iMonsterId="5058" fPosX="11.21" fPosZ="35.9" fRotY="-48" iGuardTower="5" iSubType="1" iSeniorPosID="1"/><!--敌方上外塔-->
+		<STower iId="9" iCamp="2" iMonsterId="5088" fPosX="10.18" fPosZ="-1.48" fRotY="-85" iGuardTower="6" iSubType="1" iSeniorPosID="2"/><!--敌方中外塔-->
+		<STower iId="10" iCamp="2" iMonsterId="5089" fPosX="11.77" fPosZ="-36.04" fRotY="-135" iGuardTower="7" iSubType="1" iSeniorPosID="3"/><!--敌方下外塔-->
+		
+		<STower iId="11" iCamp="1" iMonsterId="5059" fPosX="-41.22" fPosZ="0" fRotY="90" iGuardTower="0" iSubType="4" iSeniorPosID="-1"/><!--己方基地-->
+		
+		<STower iId="12" iCamp="1" iMonsterId="5065" fPosX="-35.53" fPosZ="-11" fRotY="135" iGuardTower="11" iSubType="3" iSeniorPosID="6"/><!--己方下高地塔-->
+		<STower iId="13" iCamp="1" iMonsterId="5065" fPosX="-31.2" fPosZ="0" fRotY="90" iGuardTower="11" iSubType="3" iSeniorPosID="5"/><!--己方中高地塔-->
+		<STower iId="14" iCamp="1" iMonsterId="5065" fPosX="-35.53" fPosZ="11" fRotY="45" iGuardTower="11" iSubType="3" iSeniorPosID="4"/><!--己方上高地塔-->
+		
+		<STower iId="15" iCamp="1" iMonsterId="5063" fPosX="-26.45" fPosZ="-21.46" fRotY="135" iGuardTower="12" iSubType="2" iSeniorPosID="6"/><!--己方下二塔-->
+		<STower iId="16" iCamp="1" iMonsterId="5063" fPosX="-21.2" fPosZ="1.38" fRotY="90" iGuardTower="13" iSubType="2" iSeniorPosID="5"/><!--己方中二塔-->
+		<STower iId="17" iCamp="1" iMonsterId="5063" fPosX="-22.1" fPosZ="25" fRotY="41" iGuardTower="14" iSubType="2" iSeniorPosID="4"/><!--己方上二塔-->
+		
+		<STower iId="18" iCamp="1" iMonsterId="5057" fPosX="-11.21" fPosZ="-35.9" fRotY="135" iGuardTower="15" iSubType="1" iSeniorPosID="6"/><!--己方下外塔-->
+		<STower iId="19" iCamp="1" iMonsterId="5057" fPosX="-10.18" fPosZ="1.48" fRotY="85" iGuardTower="16" iSubType="1" iSeniorPosID="5"/><!--己方中外塔-->
+		<STower iId="20" iCamp="1" iMonsterId="5057" fPosX="-11.77" fPosZ="36.04" fRotY="48" iGuardTower="17" iSubType="1" iSeniorPosID="4"/><!--己方上外塔-->
+		
+		<STower iId="21" iCamp="2" iMonsterId="5061" fPosX="52" fPosZ="0" fRotY="90" iGuardTower="0" iSubType="0" iSeniorPosID="-1"/><!--敌方泉水-->
+		<STower iId="22" iCamp="1" iMonsterId="5062" fPosX="-52" fPosZ="0" fRotY="45" iGuardTower="0" iSubType="0" iSeniorPosID="-1"/><!--己方泉水-->
+	</ATowerConfig>
+	
+	<APathConfig>
+		<SPosTarget iId="1" iCamp="2" fPosX="37.4" fPosZ="2.6" fRosY="-18" iStartTime="10066" >
+			<STarget iId="1" fPosX="34.67" fPosZ="9.63"/>
+			<STarget iId="2" fPosX="30.28" fPosZ="13.92"/>
+			<STarget iId="3" fPosX="24.02" fPosZ="19.84"/>
+			<STarget iId="4" fPosX="9.5" fPosZ="36.19"/>
+			<STarget iId="5" fPosX="5" fPosZ="39.5"/>			
+			<STarget iId="6" fPosX="0" fPosZ="39.5"/>
+			<STarget iId="7" fPosX="-5" fPosZ="39.5"/>
+			<STarget iId="8" fPosX="-9.5" fPosZ="36.19"/>
+			<STarget iId="9" fPosX="-24.02" fPosZ="19.84"/>
+			<STarget iId="10" fPosX="-30.28" fPosZ="13.92"/>
+			<STarget iId="11" fPosX="-34.67" fPosZ="9.63"/>
+			<STarget iId="12" fPosX="-38.4" fPosZ="0"/> 	
+		</SPosTarget>
+
+		<SPosTarget iId="2" iCamp="2" fPosX="36.4" fPosZ="0" fRosY="-72" iStartTime="10000" >
+			<STarget iId="1" fPosX="31.54" fPosZ="1.5"/>
+			<STarget iId="2" fPosX="24.77" fPosZ="0.82"/>
+			<STarget iId="3" fPosX="9.69" fPosZ="0.13"/>
+			<STarget iId="4" fPosX="0" fPosZ="0"/>
+			<STarget iId="5" fPosX="-9.69" fPosZ="-0.13"/>
+			<STarget iId="6" fPosX="-24.77" fPosZ="-0.82"/>
+			<STarget iId="7" fPosX="-31.54" fPosZ="-1.5"/>
+			<STarget iId="8" fPosX="-38.4" fPosZ="0"/>  
+		</SPosTarget>
+
+		<SPosTarget iId="3" iCamp="2" fPosX="37.4" fPosZ="-2.6" fRosY="-161" iStartTime="10132" >
+			<STarget iId="1" fPosX="34.67" fPosZ="-9.63"/>
+			<STarget iId="2" fPosX="30.28" fPosZ="-13.92"/>
+			<STarget iId="3" fPosX="24.02" fPosZ="-19.84"/>
+			<STarget iId="4" fPosX="9.5" fPosZ="-36.19"/>
+			<STarget iId="5" fPosX="5" fPosZ="-39.5"/>			
+			<STarget iId="6" fPosX="0" fPosZ="-39.5"/>
+			<STarget iId="7" fPosX="-5" fPosZ="-39.5"/>
+			<STarget iId="8" fPosX="-9.5" fPosZ="-36.19"/>
+			<STarget iId="9" fPosX="-24.02" fPosZ="-19.84"/>
+			<STarget iId="10" fPosX="-30.28" fPosZ="-13.92"/>
+			<STarget iId="11" fPosX="-34.67" fPosZ="-9.63"/>
+			<STarget iId="12" fPosX="-38.4" fPosZ="0"/>  	
+		</SPosTarget>
+
+		<SPosTarget iId="4" iCamp="1" fPosX="-37.4" fPosZ="2.6" fRosY="18" iStartTime="10066">
+			<STarget iId="1" fPosX="-34.67" fPosZ="9.63"/>
+			<STarget iId="2" fPosX="-30.28" fPosZ="13.92"/>
+			<STarget iId="3" fPosX="-24.02" fPosZ="19.84"/>
+			<STarget iId="4" fPosX="-9.5" fPosZ="36.19"/>
+			<STarget iId="5" fPosX="-5" fPosZ="39.5"/>			
+			<STarget iId="6" fPosX="0" fPosZ="39.5"/>
+			<STarget iId="7" fPosX="5" fPosZ="39.5"/>
+			<STarget iId="8" fPosX="9.5" fPosZ="36.19"/>
+			<STarget iId="9" fPosX="24.02" fPosZ="19.84"/>
+			<STarget iId="10" fPosX="30.28" fPosZ="13.92"/>
+			<STarget iId="11" fPosX="34.67" fPosZ="9.63"/>
+			<STarget iId="12" fPosX="38.4" fPosZ="0"/>	
+		</SPosTarget>
+
+		<SPosTarget iId="5" iCamp="1" fPosX="-36.4" fPosZ="0" fRosY="106" iStartTime="10000">
+			<STarget iId="1" fPosX="-31.54" fPosZ="-1.5"/>
+			<STarget iId="2" fPosX="-24.77" fPosZ="-0.82"/>
+			<STarget iId="3" fPosX="-9.69" fPosZ="-0.13"/>
+			<STarget iId="4" fPosX="0" fPosZ="0"/>
+			<STarget iId="5" fPosX="9.69" fPosZ="0.13"/>
+			<STarget iId="6" fPosX="24.77" fPosZ="0.82"/>
+			<STarget iId="7" fPosX="31.54" fPosZ="1.5"/>
+			<STarget iId="8" fPosX="38.4" fPosZ="0"/> 
+		</SPosTarget>
+
+		<SPosTarget iId="6" iCamp="1" fPosX="-37.4" fPosZ="-2.6" fRosY="161" iStartTime="10132">
+			<STarget iId="1" fPosX="-34.67" fPosZ="-9.63"/>
+			<STarget iId="2" fPosX="-30.28" fPosZ="-13.92"/>
+			<STarget iId="3" fPosX="-24.02" fPosZ="-19.84"/>
+			<STarget iId="4" fPosX="-9.5" fPosZ="-36.19"/>
+			<STarget iId="5" fPosX="-5" fPosZ="-39.5"/>
+			<STarget iId="6" fPosX="0" fPosZ="-39.5"/>
+			<STarget iId="7" fPosX="5" fPosZ="-39.5"/>
+			<STarget iId="8" fPosX="9.5" fPosZ="-36.19"/>
+			<STarget iId="9" fPosX="24.02" fPosZ="-19.84"/>
+			<STarget iId="10" fPosX="30.28" fPosZ="-13.92"/>
+			<STarget iId="11" fPosX="34.67" fPosZ="-9.63"/>
+			<STarget iId="12" fPosX="38.4" fPosZ="0"/> 
+		</SPosTarget>
+	</APathConfig>
+	
+	<!--AI优化所用的路点 iCamp:1表示蓝色方，2表示红色方-->
+	<AIOptimizationPath>
+		<SPosTargetAI iId="1" iCamp="2" fPosX="37.4" fPosZ="2.6" fRosY="-18" iStartTime="10066" > <!--下路-->
+			<STargetAI iId="1" fPosX="47.92" fPosZ="0"/>
+			<STargetAI iId="2" fPosX="5.33" fPosZ="39.84"/>
+			<STargetAI iId="3" fPosX="-5.33" fPosZ="39.84"/>
+			<STargetAI iId="4" fPosX="-47.92" fPosZ="0"/>	
+		</SPosTargetAI>
+		<SPosTargetAI iId="2" iCamp="2" fPosX="36.4" fPosZ="0" fRosY="-72" iStartTime="10000" ><!--中路-->
+			<STargetAI iId="1" fPosX="47.92" fPosZ="0"/>
+			<STargetAI iId="2" fPosX="-47.92" fPosZ="0"/>
+		</SPosTargetAI>
+		<SPosTargetAI iId="3" iCamp="2" fPosX="37.4" fPosZ="-2.6" fRosY="-161" iStartTime="10132" ><!--上路-->
+			<STargetAI iId="1" fPosX="47.92" fPosZ="0"/>
+			<STargetAI iId="2" fPosX="5.33" fPosZ="-39.84"/>
+			<STargetAI iId="3" fPosX="-5.33" fPosZ="-39.84"/>
+			<STargetAI iId="4" fPosX="-47.92" fPosZ="0"/>	
+		</SPosTargetAI>
+		<SPosTargetAI iId="4" iCamp="1" fPosX="-37.4" fPosZ="2.6" fRosY="18" iStartTime="10066"><!--上路-->
+			<STargetAI iId="1" fPosX="-47.92" fPosZ="0"/>
+			<STargetAI iId="2" fPosX="-5.33" fPosZ="39.84"/>
+			<STargetAI iId="3" fPosX="5.33" fPosZ="39.84"/>
+			<STargetAI iId="4" fPosX="47.92" fPosZ="0"/>	
+		</SPosTargetAI>
+		<SPosTargetAI iId="5" iCamp="1" fPosX="-36.4" fPosZ="0" fRosY="106" iStartTime="10000"><!--中路-->
+			<STargetAI iId="1" fPosX="-47.92" fPosZ="0"/>
+			<STargetAI iId="2" fPosX="47.92" fPosZ="0"/>
+		</SPosTargetAI>
+		<SPosTargetAI iId="6" iCamp="1" fPosX="-37.4" fPosZ="-2.6" fRosY="161" iStartTime="10132"><!--下路-->
+			<STargetAI iId="1" fPosX="-47.92" fPosZ="0"/>
+			<STargetAI iId="2" fPosX="-5.33" fPosZ="-39.84"/>
+			<STargetAI iId="3" fPosX="5.33" fPosZ="-39.84"/>
+			<STargetAI iId="4" fPosX="47.92" fPosZ="0"/>
+		</SPosTargetAI>
+	</AIOptimizationPath>
+
+	<ASoldierConfig iSoldierDelayTime="1000"  iWaveDelayTime="30000">
+	<!--从第 iStartBornWave 波开始出，到第 iEndBornWave 波出后就不再出，每 iWaveMuti 波出一次-->
+	<!--高地塔死亡前，且若当前波数小于 iWaveStart：无大龙buff，出 iBaseId；有大龙buff，出 iSpecialBaseId-->
+	<!--高地塔死亡前，且若当前波数大于等于 iWaveStart：无大龙buff，出 iWaveId；有大龙buff，出 iSpecialWaveId-->
+	<!--高地塔死亡后，无大龙buff，出 iSeniorId；有大龙buff，出 iSpecialSeniorId-->
+	<!--iSubBaseType->iBaseId/iSpecialBaseId 的小兵类型，iSubWaveType->iWaveId/iSpecialWaveId 的小兵类型，iSubSeniorIdType->iSeniorId/iSpecialSeniorId 的小兵类型。1近战2远程3炮车4超级近战，被塔打的次数6/5/8/18~20-->
+	<!--iShenGuiSwitch：0，正常逻辑默认出；1，红方下路/蓝方上路是神龟路才会出；2，红方下路/蓝方上路是非神龟路才会出-->
+		<SCamp iId="1" ><!--红方经验路-->		
+			<SSoldier iStartBornWave="1" iEndBornWave="0" iWaveMuti="1" iBaseId="4004" iWaveId="4004" iSeniorId="4004" iWaveStart="8" iSubBaseType="1" iSubWaveType="1" iSubSeniorIdType="1"/>
+			<SSoldier iStartBornWave="1" iEndBornWave="0" iWaveMuti="1" iBaseId="4004" iWaveId="4004" iSeniorId="4004" iWaveStart="8" iSubBaseType="1" iSubWaveType="1" iSubSeniorIdType="1"/>  		
+			<SSoldier iStartBornWave="1" iEndBornWave="0" iWaveMuti="1" iBaseId="4005" iWaveId="4005" iSeniorId="4005" iWaveStart="8" iSubBaseType="2" iSubWaveType="2" iSubSeniorIdType="2"/>
+			
+			<SSoldier iStartBornWave="1" iEndBornWave="0" iWaveMuti="1" iBaseId="5073" iWaveId="5073" iSeniorId="5073" iWaveStart="8" iSubBaseType="3" iSubWaveType="3" iSubSeniorIdType="3"/>					
+		</SCamp>
+		
+		<SCamp iId="2" ><!--红方中路-->
+			<SSoldier iStartBornWave="1" iEndBornWave="0" iWaveMuti="1" iBaseId="4004" iWaveId="4004" iSeniorId="4004" iWaveStart="8" iSubBaseType="1" iSubWaveType="1" iSubSeniorIdType="1"/>
+			<SSoldier iStartBornWave="1" iEndBornWave="0" iWaveMuti="1" iBaseId="4004" iWaveId="4004" iSeniorId="4004" iWaveStart="8" iSubBaseType="1" iSubWaveType="1" iSubSeniorIdType="1"/>  		
+			<SSoldier iStartBornWave="1" iEndBornWave="0" iWaveMuti="1" iBaseId="4005" iWaveId="4005" iSeniorId="4005" iWaveStart="8" iSubBaseType="2" iSubWaveType="2" iSubSeniorIdType="2"/>
+			<SSoldier iStartBornWave="1" iEndBornWave="0" iWaveMuti="1" iBaseId="5068" iWaveId="5068" iSeniorId="5068" iWaveStart="8" iSubBaseType="3" iSubWaveType="3" iSubSeniorIdType="3"/>
+		</SCamp>
+		
+		<SCamp iId="3" ><!--红方金币路-->	
+			<SSoldier iStartBornWave="1" iEndBornWave="2" iWaveMuti="1" iBaseId="5076"  iWaveId="5076" iSeniorId="5076" iWaveStart="8" iSubBaseType="1" iSubWaveType="1" iSubSeniorIdType="1"/>
+			<SSoldier iStartBornWave="1" iEndBornWave="2" iWaveMuti="1" iBaseId="5076"  iWaveId="5076" iSeniorId="5076" iWaveStart="8" iSubBaseType="1" iSubWaveType="1" iSubSeniorIdType="1"/>  		
+			<SSoldier iStartBornWave="1" iEndBornWave="2" iWaveMuti="1" iBaseId="5077"  iWaveId="5077" iSeniorId="5077" iWaveStart="8" iSubBaseType="2" iSubWaveType="2" iSubSeniorIdType="2"/>
+			
+			<SSoldier iStartBornWave="3" iEndBornWave="0" iWaveMuti="1" iBaseId="4004" iWaveId="4004" iSeniorId="4004" iWaveStart="8" iSubBaseType="1" iSubWaveType="1" iSubSeniorIdType="1"/>
+			<SSoldier iStartBornWave="3" iEndBornWave="0" iWaveMuti="1" iBaseId="4004" iWaveId="4004" iSeniorId="4004" iWaveStart="8" iSubBaseType="1" iSubWaveType="1" iSubSeniorIdType="1"/>  		
+			<SSoldier iStartBornWave="3" iEndBornWave="0" iWaveMuti="1" iBaseId="4005" iWaveId="4005" iSeniorId="4005" iWaveStart="8" iSubBaseType="2" iSubWaveType="2" iSubSeniorIdType="2"/>
+	
+			<SSoldier iStartBornWave="1" iEndBornWave="0" iWaveMuti="1" iBaseId="5071" iWaveId="5071" iSeniorId="5071" iWaveStart="8" iSubBaseType="3" iSubWaveType="3" iSubSeniorIdType="3" />				
+		</SCamp>
+		
+		<SCamp iId="4" ><!--蓝方经验路-->
+			<SSoldier iStartBornWave="1" iEndBornWave="0" iWaveMuti="1" iBaseId="4001" iWaveId="4001" iSeniorId="4001" iWaveStart="8" iSubBaseType="1" iSubWaveType="1" iSubSeniorIdType="1"/>
+			<SSoldier iStartBornWave="1" iEndBornWave="0" iWaveMuti="1" iBaseId="4001" iWaveId="4001" iSeniorId="4001" iWaveStart="8" iSubBaseType="1" iSubWaveType="1" iSubSeniorIdType="1"/>  		
+			<SSoldier iStartBornWave="1" iEndBornWave="0" iWaveMuti="1" iBaseId="4002" iWaveId="4002" iSeniorId="4002" iWaveStart="8" iSubBaseType="2" iSubWaveType="2" iSubSeniorIdType="2"/>	
+	
+			<SSoldier iStartBornWave="1" iEndBornWave="0" iWaveMuti="1" iBaseId="5072" iWaveId="5072" iSeniorId="5072" iWaveStart="8" iSubBaseType="3" iSubWaveType="3" iSubSeniorIdType="3"/>				
+		</SCamp>
+		
+		<SCamp iId="5" ><!--蓝方中路-->		
+			<SSoldier iStartBornWave="1" iEndBornWave="0" iWaveMuti="1" iBaseId="4001" iWaveId="4001" iSeniorId="4001" iWaveStart="8" iSubBaseType="1" iSubWaveType="1" iSubSeniorIdType="1"/>
+			<SSoldier iStartBornWave="1" iEndBornWave="0" iWaveMuti="1" iBaseId="4001" iWaveId="4001" iSeniorId="4001" iWaveStart="8" iSubBaseType="1" iSubWaveType="1" iSubSeniorIdType="1"/>  		
+			<SSoldier iStartBornWave="1" iEndBornWave="0" iWaveMuti="1" iBaseId="4002" iWaveId="4002" iSeniorId="4002" iWaveStart="8" iSubBaseType="2" iSubWaveType="2" iSubSeniorIdType="2"/>							
+			<SSoldier iStartBornWave="1" iEndBornWave="0" iWaveMuti="1" iBaseId="5067" iWaveId="5067" iSeniorId="5067" iWaveStart="8" iSubBaseType="2" iSubWaveType="2" iSubSeniorIdType="3"/>
+		</SCamp>
+		
+		<SCamp iId="6" ><!--蓝方金币路-->
+			<SSoldier iStartBornWave="1" iEndBornWave="2" iWaveMuti="1"  iBaseId="5074" iWaveId="5074" iSeniorId="5074" iWaveStart="8" iSubBaseType="1" iSubWaveType="1" iSubSeniorIdType="1"/>
+			<SSoldier iStartBornWave="1" iEndBornWave="2" iWaveMuti="1"  iBaseId="5074" iWaveId="5074" iSeniorId="5074" iWaveStart="8" iSubBaseType="1" iSubWaveType="1" iSubSeniorIdType="1"/>  		
+			<SSoldier iStartBornWave="1" iEndBornWave="2" iWaveMuti="1"  iBaseId="5075" iWaveId="5075" iSeniorId="5075" iWaveStart="8" iSubBaseType="2" iSubWaveType="2" iSubSeniorIdType="2"/>						
+
+			<SSoldier iStartBornWave="3" iEndBornWave="0" iWaveMuti="1"  iBaseId="4001" iWaveId="4001" iSeniorId="4001" iWaveStart="8" iSubBaseType="1" iSubWaveType="1" iSubSeniorIdType="1"/>
+			<SSoldier iStartBornWave="3" iEndBornWave="0" iWaveMuti="1"  iBaseId="4001" iWaveId="4001" iSeniorId="4001" iWaveStart="8" iSubBaseType="1" iSubWaveType="1" iSubSeniorIdType="1"/>  		
+			<SSoldier iStartBornWave="3" iEndBornWave="0" iWaveMuti="1"  iBaseId="4002" iWaveId="4002" iSeniorId="4002" iWaveStart="8" iSubBaseType="2" iSubWaveType="2" iSubSeniorIdType="2"/>							
+	
+			<SSoldier iStartBornWave="1" iEndBornWave="0" iWaveMuti="1"  iBaseId="5070" iWaveId="5070" iSeniorId="5070" iWaveStart="8" iSubBaseType="3" iSubWaveType="3" iSubSeniorIdType="3"/>
+		</SCamp>
+
+	</ASoldierConfig>
+	
+	<AMonsterCache>		
+		<SMonsterCache iId="1001" iCacheNum="24" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1002" iCacheNum="12" iEffId="1002" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1003" iCacheNum="6" iEffId="1003" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1004" iCacheNum="24" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1005" iCacheNum="12" iEffId="1002" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1006" iCacheNum="6" iEffId="1003" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1009" iCacheNum="1" iEffId="1009" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1007" iCacheNum="3" iEffId="1007" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1010" iCacheNum="1" iEffId="1010" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1008" iCacheNum="3" iEffId="1008" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1017" iCacheNum="6"/>  <!-- 蓝方超级兵(炮车）blue_SuperBrakeSoldier -->
+		<SMonsterCache iId="1018" iCacheNum="6"/>  <!-- 红方超级兵(炮车）red_SuperBrakeSoldier -->
+		<SMonsterCache iId="1019" iCacheNum="6"/>  <!-- 蓝方近战超级兵blue_SuperFighterSoldier -->
+		<SMonsterCache iId="1020" iCacheNum="6"/>  <!-- 蓝方远程超级兵blue_SuperWizardSoldier -->
+		<SMonsterCache iId="1021" iCacheNum="6"/>  <!-- 红方近战超级兵red_SuperFighterSoldier -->
+		<SMonsterCache iId="1022" iCacheNum="6"/>  <!-- 红方远程超级兵red_SuperWizardSoldier -->
+		<SMonsterCache iId="1085" iCacheNum="6"/>   <!-- 蓝方经验炮车 blue_expBrakeSoldier -->
+		<SMonsterCache iId="1086" iCacheNum="6"/>   <!-- 红方经验炮车 red_expBrakeSoldier -->
+		<SMonsterCache iId="1135" iCacheNum="6"/>    <!-- 蓝方金币炮车 blue_goldBrakeSoldier -->
+		<SMonsterCache iId="1136" iCacheNum="6"/>    <!-- 红方金币炮车 red_goldBrakeSoldier -->
+		<SMonsterCache iId="2002" iCacheNum="1" iEffId="2002" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="2003" iCacheNum="1" iEffId="2003" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="2004" iCacheNum="2" iEffId="2004" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="2005" iCacheNum="2" iEffId="2005" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="2006" iCacheNum="2" iEffId="2006" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="2007" iCacheNum="2" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="2008" iCacheNum="2" iEffId="2008" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="2009" iCacheNum="2" iEffId="2009" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="2010" iCacheNum="1" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="1"/>
+		<SMonsterCache iId="1013" iCacheNum="3" iEffId="1007" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1014" iCacheNum="3" iEffId="1008" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1015" iCacheNum="3" iEffId="1007" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1016" iCacheNum="3" iEffId="1008" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1017" iCacheNum="6" iEffId="1003" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1018" iCacheNum="6" iEffId="1003" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1019" iCacheNum="6" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1020" iCacheNum="6" iEffId="1002" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1021" iCacheNum="6" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1022" iCacheNum="6" iEffId="1002" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="2011" iCacheNum="2" iEffId="2011" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="2013" iCacheNum="2"/>
+	    <SMonsterCache iId="2012" iCacheNum="2" iEffId="2012" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>	
+		<SMonsterCache iId="5001" iCacheNum="24" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="5002" iCacheNum="12" iEffId="1002" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="5003" iCacheNum="6" iEffId="1003" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="5004" iCacheNum="24" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="5005" iCacheNum="12" iEffId="1002" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="5006" iCacheNum="6" iEffId="1003" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="5070" iCacheNum="4"/>
+		<SMonsterCache iId="5071" iCacheNum="4"/>
+		<SMonsterCache iId="5072" iCacheNum="4"/>
+		<SMonsterCache iId="5073" iCacheNum="4"/>	
+		<!-- 新版野怪		-->
+		<!--风暴之眼-->
+		<SMonsterCache iId="2050" iCacheNum="1"/>
+		<SMonsterCache iId="2051" iCacheNum="1"/>
+		<SMonsterCache iId="2052" iCacheNum="1"/>
+		<SMonsterCache iId="2053" iCacheNum="1"/>
+		<!--小甲虫（大甲虫死亡后爆的）-->
+		<SMonsterCache iId="2059" iCacheNum="2"/>
+		<!--小金币蟹（大金币蟹出现前）-->
+		<SMonsterCache iId="2011" iCacheNum="2"/>
+		<!--河道蟹-->
+		<SMonsterCache iId="2056" iCacheNum="2"/>
+		<!--动态阻挡-->
+		<SMonsterCache iId="2080" iCacheNum="1"/>	    
+		<SMonsterCache iId="2085" iCacheNum="1"/>
+		<!--空模型-->
+		<SMonsterCache iId="2091" iCacheNum="1"/>
+	</AMonsterCache>
+	<!-- iSubType 
+		OTHER = 0, //其他野怪
+        sishen = 1, //死神
+        zhumo = 2,//蛛魔
+        shengui = 3,//神龟
+        lingzhu = 4,//领主 -->
+	<!--<AMonsterConfig>
+        <SMonster iId="3" iMonsterId="2006" fPosX="-14.1" fPosZ="21.2" fRotY="120" iStartTime="32" iRefreshTime="60" iSubType="0" iUIShow="0" iPartner="0"/>
+		<SMonster iId="4" iMonsterId="2005" fPosX="-15.3" fPosZ="10.9" fRotY="150" iStartTime="33" iRefreshTime="120" iSubType="2" iPartner="2"/>
+		<SMonster iId="5" iMonsterId="2012" fPosX="-13.4" fPosZ="12.6" fRotY="150" iStartTime="33" iRefreshTime="120" iSubType="0" iPartner="2"/>
+		<SMonster iId="6" iMonsterId="2009" fPosX="-11.8" fPosZ="-12.5" fRotY="20" iStartTime="31" iRefreshTime="60" iSubType="0"/>
+		<SMonster iId="7" iMonsterId="2004" fPosX="-17.6" fPosZ="-13.3" fRotY="-92.7" iStartTime="33" iRefreshTime="120" iSubType="2"/>
+		<SMonster iId="8" iMonsterId="2008" fPosX="-10.8" fPosZ="-23.6" fRotY="-140" iStartTime="32" iRefreshTime="60" iSubType="0"/>
+		<SMonster iId="9" iMonsterId="2006" fPosX="14.1" fPosZ="-21.2" fRotY="-60" iStartTime="32" iRefreshTime="60" iSubType="0"/>
+		<SMonster iId="10" iMonsterId="2005" fPosX="15.3" fPosZ="-10.9" fRotY="-30" iStartTime="33" iRefreshTime="120" iSubType="2" iPartner="3"/>
+		<SMonster iId="11" iMonsterId="2012" fPosX="13.4" fPosZ="-12.6" fRotY="-30" iStartTime="33" iRefreshTime="120" iSubType="0" iPartner="3"/>
+		<SMonster iId="12" iMonsterId="2009" fPosX="11.8" fPosZ="12.5" fRotY="-160" iStartTime="31" iRefreshTime="60" iSubType="0"/>
+		<SMonster iId="13" iMonsterId="2004" fPosX="17.6" fPosZ="13.3" fRotY="87.3" iStartTime="33" iRefreshTime="120" iSubType="2"/>
+		<SMonster iId="14" iMonsterId="2008" fPosX="10.8" fPosZ="23.6" fRotY="40" iStartTime="32" iRefreshTime="60" iSubType="0"/>
+		<SMonster iId="15" iMonsterId="2011" fPosX="5.1" fPosZ="-29.8" fRotY="-90" iStartTime="60" iRefreshTime="120" iSubType="1"/>
+	    <SMonster iId="16" iMonsterId="2011" fPosX="-5.1" fPosZ="29.8" fRotY="90" iStartTime="60" iRefreshTime="120" iSubType="1"/>
+	</AMonsterConfig>-->
+	<!-- 小地图的野怪 怪物组   sMonsterIds SMonster的iId  fPosX fPosZ 小地图显示的坐标（场景坐标） iIcon 参考怪物配置的 iSubType  -->
+	<!--<AMonsterGroupConfig>
+		<SMonsterGroup  iGroupId="2" fPosX="-13.4" fPosZ="12.6" iIcon="2"/>
+		<SMonsterGroup  iGroupId="3" fPosX="13.4" fPosZ="-12.6" iIcon="2"/>
+	</AMonsterGroupConfig>-->
+
+	<!-- 防御塔攻击英雄时的警示特效 
+		<TowerAttackRetreatEffect fCenterX="-70" fCenterZ="0" sEffectName="FX_UI_jiaocheng_jiantou_add" fCenterX1="-24.5" fCenterZ1="70" fCenterX2="-24.5" fCenterZ2="-70"/>
+		<AEntityWarnRange sRedRange="FX_UI_guide_guangquan_TowerRangeRed2_add" sYellowRange="" sGreenRange="" sMonsterRange=""/>-->
+
+  <ARandomMonsterConfig iStartTime="120">
+    <SRandomMonsterList  iMinRefreshNum ="1" iMinRefreshTime ="1000000">
+          <SRMonster iMonsterId="2003" iIndex="1" fPosX="0.4" fPosZ="20.5" fRotY="180" iUiPos="1" iShowTime="119" iRefreshTime="180" iEndTime="240" iReplaceWaitTime="3" iSubType="3" iUIShow="0" iPartner="0" iPer="100" iEndIndex="1"/>
+          <SRMonster iMonsterId="2003" iIndex="2" fPosX="-0.8" fPosZ="-20.5" fRotY="0"  iUiPos="0" iShowTime="119" iRefreshTime="180" iEndTime="240" iReplaceWaitTime="3" iSubType="3" iUIShow="0" iPartner="0" iPer="100" iEndIndex="2"/>
+    </SRandomMonsterList>
+    <SRandomMonsterList iMinRefreshNum ="100" iMinRefreshTime ="1000000">
+          <SRMonster iMonsterId="2002" iIndex="1" fPosX="0.4" fPosZ="20.5" fRotY="180" iUiPos="0" iShowTime="119" iRefreshTime="240" iEndTime="0"  iAddEndTime="0" iReplaceWaitTime="0" iSubType="4" iUIShow="0" iPartner="0" iPer="100"/>
+          <SRMonster iMonsterId="2002" iIndex="2" fPosX="-0.8" fPosZ="-20.5" fRotY="0"  iUiPos="1" iShowTime="119" iRefreshTime="240" iEndTime="0"  iAddEndTime="0" iReplaceWaitTime="0" iSubType="4" iUIShow="0" iPartner="0" iPer="100"/>
+    </SRandomMonsterList>
+	
+  </ARandomMonsterConfig>
+	
+	<VBaseMoneyConfig iInitMoney="300" iFristHeadValue="0" iWageNum="2" iWageInterval="1" iWageStartTime="10" iStopContinueKillMoney="" iStopContinueKillExtra="" iStopContinueKillMax=""/>
+	<VRoleExp iBase="170" iLevelUp="110" fLvUpExpRate="0" iLevelMax="15" iInitLevel="1"/>
+	<VHeadExp iBase="95" iLevelExp="0" fLvUpExpRate="0" fContinueDeadPara="0" />
+	<VHeadMoney iBase="300" iContinueDeadSub="25" iContinueKillNum="3" iContinueKillAdd="25" iContinueDeadBack="0"/>
+	<VWageExp iWageBaseNum="2" iWageStartTime="45" fTimepara="0.5"/>
+	<VRewordPara iSoldierShareRange="7" fSoldierMoneyShareExtra="0.3" fSoldierExpShareExtra="0.3" iWildShareRange="5" fWildMoneyShareExtra="0.3" fWildExpShareExtra="0.3" fAssistShare="0.6" fKillSoldierMoneyExtra="0.28" fKillSoldierExpExtra="0.2" fKillWildMoneyExtra="1.35" fKillWildExpExtra="0.2" fAgo3TownMoneyShareRange="7" fAgo3TownMoneyShareBase="0" fAgo3TownMoneySharePer="0.1568"/>
+	<!--我方和敌方复活时间调整,iFriend为我方复活调整时间，iEnemy为敌方复活调整时间-->
+	<VRobotDeathTimeInCrease iFriend="-1000" iEnemy="1000"/>
+	<!-- 新版死亡时间参数，iBattleTime表示对局进行的时间（单位毫秒），iKill表示玩家获得的最高单/双/三/四/五杀数，iBase表示基础复活时间，iLevelUp表示每升一级额外增加复活时间，iTimeUp表示游戏时间每过1分钟额外增加复活时间
+	复活时间计算公式：X=iBase + Level*iLevelUp + floor(battle_time/60)*iTimeUp -->
+	<VWarmGuideDeathTime iBattleTime="900000" iKill="4">  
+        <SWarmGuideDeathTime iType="1" iBase="9500" iLevelUp="1500" iTimeUp="1000"/><!-- 客户端温暖关玩家复活时间实际走的还是常规配置，并且存在skillid=40043  effectid=4000043将复活时间缩短至30%  -->
+        <SWarmGuideDeathTime iType="2" iBase="9500" iLevelUp="1500" iTimeUp="1000"/><!-- 敌方AI的默认复活时间  -->
+        <SWarmGuideDeathTime iType="3" iBase="9500" iLevelUp="1500" iTimeUp="1000"/><!-- 满足iBattleTime或iKill时的敌方AI复活时间  -->
+		<SWarmGuideDeathTime iType="4" iBase="9500" iLevelUp="1500" iTimeUp="1000"/><!-- 友方AI的复活时间（不受iBattleTime和iKill的条件控制）  -->
+    </VWarmGuideDeathTime>
+	<!-- 老版死亡时间参数，如果配置了新版死亡时间参数，则老版失效-->
+	<VDeathTime iBase="9500" iLevelUp="1500" iTimeUp="1000"/>
+
+	
+	<VBattleSkill iFirst="20000" iSecond="20010" iEquipSkill="25790"/>
+	<VGameAword iBaseExp="40" iWinnerExtra="30" iTimeExtra="2" />
+	<VBattleMapSignCD iCd="2000"/>
+	<VBattleHeroVoice iCancelSpan="8" iPlayMin="10" iPlayMax="14"/>
+	<!--<VTowerInfo fTowerFreeAttackTime="10" fMainTowerWarningTime="10"/>-->
+	<VHeadPoolSize iMonsterSize="21" iMonsterMaxSize="300" iHeroSize="13" iHeroMaxSize="25" iCommonTowerSize="3" iCommonTowerMaxSize="12" iBaseTowerSize="1" iBaseTowerMaxSize="2" iBossSize="1" iBossMaxSize="5" iBuffCreepSize="2" iBuffCreepMaxSize="5" iCommonCreepSize="3" iCommonCreepMaxSize="10" iDpsRobotSize="0" iDpsRobotMaxSize="100" iSurvivalDyingSize="0" iSurvivalDyingMaxSize="0" iHeroDeadSize="0" iHeroDeadMaxSize="0" />
+<!--新版野怪基础信息配置-->
+<WildBasicContainer>
+<!--
+	iBasicId		唯一id（对应 常规野怪刷新时间 WildNormalBornConf、特殊野怪刷新时间 WildDeathBornConf 里的 iBasicId）
+	iMonsterId		野怪ID（读取Monster.csv表的数据）
+	iSubType		怪物类型（0普通野怪，1橙buff，2紫buff大，3神龟，4领主，6风暴眼等无实际效果，9金币蟹，其他未知；用于默认筛选和赛事上报数据区分）
+	iUIShow			小地图UI显示（0默认显示，10风暴眼特殊显示，100不显示）
+		iIconId			野怪icon（包括图标和坐标位置，对应 WildIconConf 里的 iIconId）
+	iPartnerId		怪物组id（目前仅紫buff用）
+	iReliveCount	复活次数（填0表示无限，暂未用其他）
+	iSkill			之前生存用的遗留功能（为1的时候会以 iMonsterId 作为技能id来释放这个技能）
+	iAutoDeathType	自动死亡的类型（1表示战场时间到了死亡，如小金币蟹、神龟，2表示持续一定时间死亡，如小甲虫）
+		iAutoDeathTime	自动死亡的战场时间
+		iStandbyTime	自动死亡时检测的free状态的时间（金币蟹、领主在脱战后5s才死亡并切换）
+	sRandPosIds		随机出生点（对应 WildRandPos 里的iId，分号隔开）
+		sRandWayIds		随机行走路径（对应 WildWalkWay 的iWayId，分号隔开）
+	iPreShowId		小地图提前显示配置（可提前显示 自定义图标+复活倒计时，对应 WildPreShow 的 iPreShowId）
+	arrayiPreSkillConfIds	提前释放技能的配置id组（支持填多个 iPreSkillConfId，分号隔开，该id对应 WildPreSkill 的 iPreSkillConfId）-->
+		<!--紫色BUFF-->
+		<WildBasicConf iBasicId="1" iMonsterId="2005" fPosX="-13.83" fPosZ="11.1" fRotY="-200" fRotX="0" fRotZ="" iSubType="2" iUIShow="0" iIconId="1" iPartnerId="1" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPreShowId="3" arrayiPreSkillConfIds="3;6;7;25;26"/><!-- 紫Buff1 -->
+		<WildBasicConf iBasicId="2" iMonsterId="2012" fPosX="-15.68" fPosZ="10.58" fRotY="160" iSubType="0" iUIShow="0" iIconId="1" iPartnerId="1" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime=""/><!-- 小紫Buff1 -->
+		<WildBasicConf iBasicId="3" iMonsterId="2005" fPosX="13.83" fPosZ="-11.1" fRotY="-30" iSubType="2" iUIShow="0" iIconId="3" iPartnerId="2" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPreShowId="3" arrayiPreSkillConfIds="5;8;9;27;28"/><!-- 紫Buff2 -->
+		<WildBasicConf iBasicId="4" iMonsterId="2012" fPosX="15.85" fPosZ="-10.83" fRotY="-30" iSubType="0" iUIShow="0" iIconId="3" iPartnerId="2" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime=""/><!-- 小紫Buff2 -->
+		<!--橙buff-->
+		<WildBasicConf iBasicId="9" iMonsterId="2004" fPosX="-18.1" fPosZ="-13.3" fRotY="-72.7" iSubType="1" iUIShow="0" iIconId="9" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPreShowId="3" arrayiPreSkillConfIds="10;11"/><!-- 橙Buff1 -->
+		<WildBasicConf iBasicId="10" iMonsterId="2004" fPosX="18.1" fPosZ="13.3" fRotY="107.3" iSubType="1" iUIShow="0" iIconId="10" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPreShowId="3" arrayiPreSkillConfIds="12;13"/><!-- 橙Buff2 -->
+		<!--普通野怪-->
+		<WildBasicConf iBasicId="5" iMonsterId="2006" fPosX="-14.1" fPosZ="21.2" fRotY="120"  iSubType="0" iUIShow="0" iIconId="5" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime=""/><!-- 蜥蜴人1 -->
+		<WildBasicConf iBasicId="6" iMonsterId="2006" fPosX="14.1" fPosZ="-21.2" fRotY="-60"  iSubType="0" iUIShow="0" iIconId="6" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime=""/><!-- 蜥蜴人2 -->
+		<WildBasicConf iBasicId="7" iMonsterId="2009" fPosX="-12.21" fPosZ="-11.7" fRotY="20" iSubType="0" iUIShow="0" iIconId="7" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime=""/><!-- 熊怪1 -->
+		<WildBasicConf iBasicId="8" iMonsterId="2009" fPosX="11.84" fPosZ="11.7" fRotY="-150" iSubType="0" iUIShow="0" iIconId="8" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime=""/><!-- 熊怪2 -->
+		<!--风暴之眼-->
+		<WildBasicConf iBasicId="11" iMonsterId="2050" fPosX="-12.1" fPosZ="17.4" fRotY="77.6"  iSubType="6" iUIShow="10" iIconId="11" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime=""/> <!-- 风暴之眼 右上 -->
+		<WildBasicConf iBasicId="12" iMonsterId="2051" fPosX="-12.8" fPosZ="-18.2" fRotY="119.3" iSubType="6" iUIShow="10" iIconId="12" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime=""/> <!-- 风暴之眼 左上 -->
+		<WildBasicConf iBasicId="13" iMonsterId="2052" fPosX="12.1" fPosZ="-17.4" fRotY="138" iSubType="6" iUIShow="10" iIconId="13" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime=""/> <!-- 风暴之眼 左下 -->
+		<WildBasicConf iBasicId="14" iMonsterId="2053" fPosX="12.8" fPosZ="18.2" fRotY="59.8" iSubType="6" iUIShow="10" iIconId="14" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime=""/> <!-- 风暴之眼 右下 -->
+		<!--甲虫-->
+		<WildBasicConf iBasicId="15" iMonsterId="2008" fPosX="-10.8" fPosZ="-23.6" fRotY="-140" iSubType="0" iUIShow="0" iIconId="15" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime=""/>
+		<WildBasicConf iBasicId="16" iMonsterId="2008" fPosX="11.06" fPosZ="23.5" fRotY="50" iSubType="0" iUIShow="0" iIconId="16" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime=""/>
+		<WildBasicConf iBasicId="22" iMonsterId="2059" fPosX="-10.8" fPosZ="-23.6" fRotY="-140" iSubType="0" iUIShow="0" iIconId="15" iPartnerId="0" iReliveCount="" iSkill="" iAutoDeathType="2"  iAutoDeathTime="15000" iStandbyTime="5000"/>
+		<WildBasicConf iBasicId="23" iMonsterId="2059" fPosX="11.06" fPosZ="23.5" fRotY="50" iSubType="0" iUIShow="0" iIconId="16" iPartnerId="0" iReliveCount="" iSkill="" iAutoDeathType="2"  iAutoDeathTime="15000" iStandbyTime="5000"/>
+		<!--金币蟹-->
+		<WildBasicConf iBasicId="24" iMonsterId="2011" fPosX="3.3" fPosZ="-30.14" fRotY="-90" iSubType="9" iUIShow="0" iIconId="17" iRoadType="1" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime=""/>
+		<WildBasicConf iBasicId="25" iMonsterId="2011" fPosX="-3.3" fPosZ="30.14" fRotY="90" iSubType="9" iUIShow="0" iIconId="18" iRoadType="3" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime=""/>
+		<!--河道中路小怪-->
+		<WildBasicConf iBasicId="19" iMonsterId="2056" fPosX="-5.5" fPosZ="15.5" fRotY="180" iSubType="5" iUIShow="100" iIconId="19" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPreShowId="4" sRandPosIds="1" sRandWayIds="1" arrayiPreSkillConfIds="1;14;15"/>
+		<WildBasicConf iBasicId="26" iMonsterId="2056" fPosX="5.5" fPosZ="-15.5" fRotY="180" iSubType="5" iUIShow="100" iIconId="26" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPreShowId="4" sRandPosIds="2" sRandWayIds="2" arrayiPreSkillConfIds="2;16;17"/>
+		<!--神龟/领主-->
+		<WildBasicConf iBasicId="20" iMonsterId="2003" fPosX="0.4" fPosZ="20.5" fRotY="180" iSubType="3" iUIShow="0" iIconId="20" iPartnerId="0" iReliveCount="" iSkill="" iAutoDeathType="1"  iAutoDeathTime="480000" iStandbyTime="5000" sRandPosIds="5;6" iPreShowId="1" arrayiPreSkillConfIds="18;20;29"/><!-- 神龟 -->
+		<WildBasicConf iBasicId="21" iMonsterId="2002" fPosX="0.4" fPosZ="20" fRotY="180" iSubType="4" iUIShow="0" iIconId="30" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" sRandPosIds="7;8" iPreShowId="2" arrayiPreSkillConfIds="19;20"/><!-- 领主 -->		
+		<!--动态阻挡-->	
+	    <WildBasicConf iBasicId="57" iMonsterId="2080" fPosX="-14.79" fPosY="0" fPosZ="12.8" fRotY="0" iSubType="6" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="0"/> <!-- 紫buff阻挡--> 
+	    <WildBasicConf iBasicId="58" iMonsterId="2085" fPosX="13" fPosY="0" fPosZ="-16" fRotY="0" iSubType="6" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="0"/> <!-- 紫buff阻挡--> 
+		
+		<!--神龟河道水流表现-->		
+       	<WildBasicConf iBasicId="70" iMonsterId="2091" fPosX="0"  fPosY="0" fPosZ="0" fRotX="0" fRotY="0"  iSubType="6" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1" /> <!-- 神龟河道水流表现-->      
+	
+	
+	</WildBasicContainer>
+
+	<!--普通野怪出生机制野怪配置-->
+	<WildNormalBornContainer>
+		<!--紫色BUFF-->
+	    <WildNormalBornConf iBasicId="1" iStartTime="19998" iRefreshTime="90000"/>
+		<WildNormalBornConf iBasicId="2" iStartTime="19998" iRefreshTime="90000"/>
+	    <WildNormalBornConf iBasicId="3" iStartTime="19998" iRefreshTime="90000"/>
+		<WildNormalBornConf iBasicId="4" iStartTime="19998" iRefreshTime="90000"/>
+	    <!--普通野怪-->
+	    <WildNormalBornConf iBasicId="5" iStartTime="40062" iRefreshTime="70000"/>
+		<WildNormalBornConf iBasicId="6" iStartTime="40062" iRefreshTime="70000"/>
+		<WildNormalBornConf iBasicId="7" iStartTime="31000" iRefreshTime="70000"/>
+		<WildNormalBornConf iBasicId="8" iStartTime="31000" iRefreshTime="70000"/>
+		<WildNormalBornConf iBasicId="9" iStartTime="20064" iRefreshTime="90000"/>
+		<WildNormalBornConf iBasicId="10" iStartTime="20064" iRefreshTime="90000"/>
+		<WildNormalBornConf iBasicId="11" iStartTime="40128" iRefreshTime="45000"/>
+		<WildNormalBornConf iBasicId="12" iStartTime="40194" iRefreshTime="45000"/>
+		<WildNormalBornConf iBasicId="13" iStartTime="40128" iRefreshTime="45000"/>
+		<WildNormalBornConf iBasicId="14" iStartTime="40194" iRefreshTime="45000"/>
+		<WildNormalBornConf iBasicId="24" iStartTime="42000" iRefreshTime="60000"/>
+		<WildNormalBornConf iBasicId="25" iStartTime="42000" iRefreshTime="60000"/>
+		
+		<!-- 紫buff阻挡--> 	
+	    <WildNormalBornConf iBasicId="57" iStartTime="19008" iRefreshTime="89000"/>
+	    <WildNormalBornConf iBasicId="58" iStartTime="19008" iRefreshTime="89000"/>	
+		<!-- 神龟河道水流表现-->
+		<WildNormalBornConf iBasicId="70" iStartTime="2000" iRefreshTime="7200000"/>
+	</WildNormalBornContainer>
+
+	<!--死亡后有特殊复活机制的野怪配置-->
+	<WildDeathBornContainer>
+	<!--
+		iConfId			配置唯一id
+		iBasicId		野怪配置id（对应 WildBasicConf 的 iBasicId）
+		iStartBorn		是否正常出生怪（1是，0需要通过其他怪物逻辑触发出生）
+		iStartTime		出生时间
+		iRefreshTime	复活时间
+		iShowStartTime	真正的显示头像UI出现的时间
+		iBornType		复活类型
+			1, 死亡后会不会立即复活，会让另外一只怪出生，另外一只怪的 iConfId 配置在 sBornPara 里（eg.甲虫）
+			2, 和 iBornType = 1 配合使用，死亡后会让自己出生前死掉的那只怪复活，之前死掉的怪的 iConfId 配置在 sBornPara 里，为了能获取那只怪的复活时间（eg.小甲虫）
+			10, 如果自己死的时候下次的复活时间小于指定的战斗时间，会正常复活; 指定的战斗时间配置在 sBornPara 的第1位里
+				如果自己死的时候下次的复活时间大于等于指定的战斗时间，则会让另外一只怪出生，另外一只怪的 iConfId 配置在 sBornPara 的第2位里（eg.神龟/小金币蟹）
+			11, 和 iBornType = 10 配合使用，自己死亡后会正常的复活（eg.领主/金币蟹）
+			12, 如果自己死的时候下次的复活时间小于指定的战斗时间，会正常复活; 指定的战斗时间配置在 sBornPara 里;
+				如果自己死的时候下次的复活时间大于等于指定的战斗时间，则不会再复活
+			13, 出生时会从 sBornPara 里填的 iConfId 里随机一个出生，该类型怪没有复活，每次都是出生
+	-->
+		<!--甲虫-->
+		<WildDeathBornConf iConfId="1" iBasicId="15" iStartBorn="1" iStartTime="39000" iRefreshTime="70000" iBornType="1" sBornPara="2"/>
+		<WildDeathBornConf iConfId="2" iBasicId="22" iStartBorn="0" iStartTime="0" iRefreshTime="1000" iBornType="2" sBornPara="1"/>
+		<WildDeathBornConf iConfId="3" iBasicId="16" iStartBorn="1" iStartTime="39000" iRefreshTime="70000" iBornType="1" sBornPara="4"/>
+		<WildDeathBornConf iConfId="4" iBasicId="23" iStartBorn="0" iStartTime="0" iRefreshTime="1000" iBornType="2" sBornPara="3"/>
+		<!--金币蟹-->
+		<!--河道中路小怪-->
+		<WildDeathBornConf iConfId="9" iBasicId="19" iStartBorn="1" iStartTime="48000" iRefreshTime="120000" iBornType="13" sBornPara="9;10"/>
+		<WildDeathBornConf iConfId="10" iBasicId="26" iStartBorn="0" iStartTime="48000" iRefreshTime="120000" iBornType="13" sBornPara="9;10"/>
+		<!--神龟-->
+		<WildDeathBornConf iConfId="11" iBasicId="20" iStartBorn="1" iStartTime="120000" iRefreshTime="120000" iBornType="10" sBornPara="480000;12"/>
+		<!--领主 iNextBornSearchRandPos为1时，表示从WildRandPosContainer找出和死亡怪的iPathId相同的WildRandPos，用来设置坐标和fRotY朝向-->
+		<WildDeathBornConf iConfId="12" iBasicId="21" iStartBorn="0" iStartTime="117000" iRefreshTime="177000" iShowStartTime="3000" iBornType="11" sBornPara="" iNextBornSearchRandPos="1"/>
+	</WildDeathBornContainer>
+	
+		<!--随机出生点-->
+	<WildRandPosContainer>
+		<WildRandPos iId="1" fPosX="-5" fPosZ="15" fRotY="0" fRotX="0" fRotZ="" iPathId=""/>
+		<WildRandPos iId="2" fPosX="5" fPosZ="-15" fRotY="0"/>
+		<WildRandPos iId="5" fPosX="0.4" fPosZ="20.5" fRotY="180" iPathId="4"/>
+		<WildRandPos iId="6" fPosX="-0.8" fPosZ="-20.5" fRotY="0" iPathId="6"/>
+		<WildRandPos iId="7" fPosX="0.4" fPosZ="20.5" fRotY="200" iPathId="4"/>
+		<WildRandPos iId="8" fPosX="-0.8" fPosZ="-20.5" fRotY="20" iPathId="6"/>
+	</WildRandPosContainer>
+
+	<!--随机寻路点和出生点-->
+	<WildWalkWayContainer>
+		<WildWalkWay iWayId="1" fPosX="-5" fPosZ="15" fRotY="90" iPathId="">
+			<SSTarget iId="1" fPosX="-1" fPosZ="15"/>
+			<SSTarget iId="2" fPosX="-1.5" fPosZ="12"/>
+			<SSTarget iId="3" fPosX="-1.5" fPosZ="9.5"/>
+			<SSTarget iId="4" fPosX="-1" fPosZ="8.5"/>
+			<SSTarget iId="5" fPosX="0" fPosZ="8.5"/>
+			<SSTarget iId="6" fPosX="1" fPosZ="9.5"/>
+			<SSTarget iId="7" fPosX="2" fPosZ="12"/>
+			<SSTarget iId="8" fPosX="2.5" fPosZ="15"/>
+		</WildWalkWay>
+		<WildWalkWay iWayId="2" fPosX="5" fPosZ="-15"  fRotY="-90">
+			<SSTarget iId="1" fPosX="1" fPosZ="-15"/>
+			<SSTarget iId="2" fPosX="1.5" fPosZ="-12"/>
+			<SSTarget iId="3" fPosX="1.5" fPosZ="-9.5"/>
+			<SSTarget iId="4" fPosX="1" fPosZ="-8.5"/>
+			<SSTarget iId="5" fPosX="0" fPosZ="-8.5"/>
+			<SSTarget iId="6" fPosX="-1" fPosZ="-9.5"/>
+			<SSTarget iId="7" fPosX="-2" fPosZ="-12"/>
+			<SSTarget iId="4" fPosX="-2.5" fPosZ="-15"/>				
+		</WildWalkWay>
+	</WildWalkWayContainer>
+
+	<!--额外的根据monsterId 自定义icon，目前只支持icon，不支持坐标-->
+	<!--因为循环比较多，小兵基数也比较多，所以目前只支持光明领主-->
+	<ExtraIconContainer>
+		<ExtraIconConf iMonId="2010" iIconId="28"/>
+	</ExtraIconContainer>
+
+	<!--野怪小地图icon和坐标的修正配置-->
+	<WildIconContainer>
+		<WildIconConf  iIconId="1" iType="0" fPosX="-13.7" fPosZ="11.6" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffAtk"/> <!-- 紫Buff1 -->
+		<WildIconConf  iIconId="3" iType="0" fPosX="14.4" fPosZ="-12.2" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffAtk"/> <!-- 紫Buff2 -->
+		<WildIconConf  iIconId="5" iType="0" fPosX="-13.8" fPosZ="20.7" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffRecover"/> <!-- 蜥蜴人1 -->
+		<WildIconConf  iIconId="6" iType="0" fPosX="14.1" fPosZ="-21.2" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffRecover"/> <!-- 蜥蜴人2 -->
+		<WildIconConf  iIconId="7" iType="0" fPosX="-11.8" fPosZ="-12.5" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffRecover"/> <!-- 独眼兽/熊2 -->
+		<WildIconConf  iIconId="8" iType="0" fPosX="11.8" fPosZ="12.5" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffRecover"/> <!-- 独眼兽/熊1 -->
+		<WildIconConf  iIconId="9" iType="0" fPosX="-16.3" fPosZ="-12.7" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffAtk"/> <!-- 橙Buff1 -->
+		<WildIconConf  iIconId="10" iType="0" fPosX="16.2" fPosZ="12.9" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffAtk"/> <!-- 橙Buff2 -->
+		<WildIconConf  iIconId="11" iType="0" fPosX="-12.1" fPosZ="17.4" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffWind"/> <!-- 风暴之眼 右上 -->
+		<WildIconConf  iIconId="12" iType="0" fPosX="-12.8" fPosZ="-18.2" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffWind"/> <!-- 风暴之眼 左上 -->
+		<WildIconConf  iIconId="13" iType="0" fPosX="12.1" fPosZ="-17.4" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffWind"/> <!-- 风暴之眼 左下 -->
+		<WildIconConf  iIconId="14" iType="0" fPosX="12.8" fPosZ="18.2" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffWind"/> <!-- 风暴之眼 右下 -->
+		<WildIconConf  iIconId="15" iType="0" fPosX="-9.9" fPosZ="-22.5" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffRecover"/> <!-- 甲虫1 -->
+		<WildIconConf  iIconId="16" iType="0" fPosX="10.7" fPosZ="22.5" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffRecover"/> <!-- 甲虫2 -->
+		<WildIconConf  iIconId="17" iType="0" fPosX="4" fPosZ="-28.2" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffGold"/> <!-- 小金币蟹1 -->
+		<WildIconConf  iIconId="18" iType="0" fPosX="-4" fPosZ="28.2" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffGold"/> <!-- 小金币蟹2 -->
+		<WildIconConf  iIconId="19" iType="0" fPosX="0" fPosZ="11" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_Monster03"/> <!-- 石岬灵龟 右下 -->
+		<WildIconConf  iIconId="20" fPosX="0" fPosZ="0" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_Turtle01"/> <!-- 神龟 -->		
+		<WildIconConf  iIconId="26" iType="0" fPosX="0" fPosZ="-11" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_Monster03"/> <!-- 石岬灵龟 左上 -->
+		  <WildIconConf  iIconId="27" fPosX="0" fPosZ="0" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_Lord03"/> <!-- 堕落领主强化（效果调用） -->
+		<WildIconConf  iIconId="28" fPosX="0" fPosZ="0" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_Lord03"/> <!-- 光明领主图标用 -->
+		  <WildIconConf  iIconId="29" fPosX="0" fPosZ="0" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_Lord03"/> <!-- 光明领主强化（效果调用） -->
+		<WildIconConf  iIconId="30" fPosX="0" fPosZ="0" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_Lord03"/> <!-- 默认领主 -->
+		  <WildIconConf  iIconId="31" fPosX="0" fPosZ="0" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_Lord04"/> <!-- 堕落领主二次强化（效果调用） -->
+		<WildIconConf  iIconId="32" fPosX="0" fPosZ="0" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_Lord04"/> <!-- 光明领主二次强化（效果调用） -->
+	</WildIconContainer>
+	
+	<!--提前释放技能-->
+	<!--
+		iPreSkillConfId	唯一id
+		iPreTime		提前时间
+		arrayiParams  第0位 2进制开关，2进制第0位，iPreTime代表是否是出生前的时间，否则是死亡后的时间，true代表出生前
+					  第1位 让指定iBasicId的野怪释放技能，填0还是老逻辑万能怪放
+					  例子：0;iBasicId 是出生前的时间
+							1;iBasicId 是死亡后的时间
+	-->
+	<WildPreShowContainer>
+		<WildPreSkill iPreSkillConfId="1" iPreTime="1800" fPosX="-6.59" fPosZ="15.1" iSkillId="33099" arrayiParams=""/>
+		<WildPreSkill iPreSkillConfId="2" iPreTime="1800" fPosX="6.59" fPosZ="-15.1" iSkillId="33097" arrayiParams=""/>			
+		<!--蓝buff树叶-->		
+		<WildPreSkill iPreSkillConfId="3" iPreTime="0" fPosX="0" fPosZ="0" iSkillId="30822" arrayiParams="1;57"/>
+		<WildPreSkill iPreSkillConfId="5" iPreTime="0" fPosX="0" fPosZ="0" iSkillId="30827" arrayiParams="1;58"/>
+		<!--蓝buff点场景特效-->
+		<WildPreSkill iPreSkillConfId="6" iPreTime="2500" fPosX="0" fPosZ="0" iSkillId="31411" arrayiParams="0;60"/>
+		<WildPreSkill iPreSkillConfId="7" iPreTime="500" fPosX="0" fPosZ="0" iSkillId="31412" arrayiParams="1;60"/>	
+		<WildPreSkill iPreSkillConfId="8" iPreTime="2500" fPosX="0" fPosZ="0" iSkillId="31411" arrayiParams="0;61"/>
+		<WildPreSkill iPreSkillConfId="9" iPreTime="500" fPosX="0" fPosZ="0" iSkillId="31412" arrayiParams="1;61"/>
+		<!--红buff点场景特效-->
+		<WildPreSkill iPreSkillConfId="10" iPreTime="2300" fPosX="0" fPosZ="0" iSkillId="31421" arrayiParams="0;62"/>
+		<WildPreSkill iPreSkillConfId="11" iPreTime="500" fPosX="0" fPosZ="0" iSkillId="31422" arrayiParams="1;62"/>
+		<WildPreSkill iPreSkillConfId="12" iPreTime="2300" fPosX="0" fPosZ="0" iSkillId="31421" arrayiParams="0;63"/>
+		<WildPreSkill iPreSkillConfId="13" iPreTime="500" fPosX="0" fPosZ="0" iSkillId="31422" arrayiParams="1;63"/>
+		<!--地图蓝buff青雀特殊表现-->		
+		<WildPreSkill iPreSkillConfId="25" iPreTime="0" fPosX="0" fPosZ="0" iSkillId="31460" arrayiParams="0;66"/>
+		<WildPreSkill iPreSkillConfId="26" iPreTime="0" fPosX="0" fPosZ="0" iSkillId="31461" arrayiParams="1;66"/>	
+		<WildPreSkill iPreSkillConfId="27" iPreTime="0" fPosX="0" fPosZ="0" iSkillId="31460" arrayiParams="0;67"/>
+		<WildPreSkill iPreSkillConfId="28" iPreTime="0" fPosX="0" fPosZ="0" iSkillId="31461" arrayiParams="1;67"/>	
+		<!--神龟出生前/死亡后表现-->
+		<WildPreSkill iPreSkillConfId="29" iPreTime="10000" fPosX="0" fPosZ="0" iSkillId="31541" arrayiParams="0;70"/><!--神龟出生前10s-->	
+				
+	</WildPreShowContainer>
+<SkillDamageConf iSkillId="1730;220;820;2020;2030;4210;7427;7417;8532;12160;930" fSkillDmgRate="57888.9" iSyncSkillBytes="1"></SkillDamageConf>
+</root>

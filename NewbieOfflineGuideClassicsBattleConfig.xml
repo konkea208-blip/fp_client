@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+<!--
++--------------------------------------------+
+| MIKU MODX                                  
+| DEV     : @Murii_murii                       
+| DATE    : 02-12-2026                       
+| TOOL    : MURII DEVLOPER PRO          
+| VERSION : 3.14.6                            
++--------------------------------------------+
+-->
+
+	<channel channel_list="none">
+		
+		<!--755中经济数值-小兵强度，经济，经验和人头的相关配置-->
+		<SConfigItem iId="2" sRealpvptype="1;58" iMaxLvl="8" iMinLvl="1" iMaxRank="0" iMinRank="0">
+			<LogicTableAndXmlAddItem>
+				<AddItem iAlexType="0" sXmlName="GuideClassicsBattleConfig" sCondition="VHeadMoney" sAlexValue="iBase=400" sResVersion="" sDictKey=""/>
+				<AddItem iAlexType="0" sXmlName="GuideClassicsBattleConfig" sCondition="VWageExp" sAlexValue="iWageBaseNum=8" sResVersion="" sDictKey=""/>
+				<AddItem iAlexType="0" sXmlName="GuideClassicsBattleConfig" sCondition="VBaseMoneyConfig" sAlexValue="iWageNum=12" sResVersion="" sDictKey=""/>
+				<AddItem iAlexType="0" sXmlName="GuideClassicsBattleConfig" sCondition="ANewbieSoldierTowerHurtFix" sAlexValue="iType1=7" sResVersion="" sDictKey=""/>
+				<AddItem iAlexType="0" sXmlName="GuideClassicsBattleConfig" sCondition="ANewbieSoldierTowerHurtFix" sAlexValue="iType2=5" sResVersion="" sDictKey=""/>
+				<AddItem iAlexType="0" sXmlName="GuideClassicsBattleConfig" sCondition="ANewbieSoldierTowerHurtFix" sAlexValue="iType3=17" sResVersion="" sDictKey=""/>
+				<AddItem iAlexType="0" sXmlName="GuideClassicsBattleConfig" sCondition="ANewbieSoldierTowerHurtFix" sAlexValue="iType4=7" sResVersion="" sDictKey=""/>
+			</LogicTableAndXmlAddItem>
+		</SConfigItem>
+			
+		<!--755中战斗数值(1-仅真人，2-仅AI)的相关配置-->
+		<SConfigItem iId="3" sRealpvptype="1;58" iMaxLvl="5" iMinLvl="1" iMaxRank="0" iMinRank="0">
+			<ActivityClientXmlModify>
+				<SkillItem aModifyType="0" iCampId="1" modifyValue="28802;28803;28810;28812;28821;28831;43096;28852"/>
+			</ActivityClientXmlModify>
+		</SConfigItem>
+
+	</channel>
+		
+	<channel channel_list="mlingp">
+	
+		<!--755中防御塔的相关配置-->
+		<SConfigItem iId="1" sRealpvptype="1;58" iMaxLvl="6" iMinLvl="1" iMaxRank="0" iMinRank="0">
+			<LogicTableAndXmlAddItem>
+				<AddItem iAlexType="0" sXmlName="GuideClassicsBattleConfig" sCondition="ATowerConfig.STower(iId=1)" sAlexValue="iMonsterId=3435" sResVersion="" sDictKey=""/>
+				<AddItem iAlexType="0" sXmlName="GuideClassicsBattleConfig" sCondition="ATowerConfig.STower(iId=2)" sAlexValue="iMonsterId=3438" sResVersion="" sDictKey=""/>
+				<AddItem iAlexType="0" sXmlName="GuideClassicsBattleConfig" sCondition="ATowerConfig.STower(iId=3)" sAlexValue="iMonsterId=3438" sResVersion="" sDictKey=""/>	
+				<AddItem iAlexType="0" sXmlName="GuideClassicsBattleConfig" sCondition="ATowerConfig.STower(iId=4)" sAlexValue="iMonsterId=3438" sResVersion="" sDictKey=""/>	
+				<AddItem iAlexType="0" sXmlName="GuideClassicsBattleConfig" sCondition="ATowerConfig.STower(iId=5)" sAlexValue="iMonsterId=3437" sResVersion="" sDictKey=""/>	
+				<AddItem iAlexType="0" sXmlName="GuideClassicsBattleConfig" sCondition="ATowerConfig.STower(iId=6)" sAlexValue="iMonsterId=3439" sResVersion="" sDictKey=""/>					
+				<AddItem iAlexType="0" sXmlName="GuideClassicsBattleConfig" sCondition="ATowerConfig.STower(iId=7)" sAlexValue="iMonsterId=3440" sResVersion="" sDictKey=""/>	
+				<AddItem iAlexType="0" sXmlName="GuideClassicsBattleConfig" sCondition="ATowerConfig.STower(iId=8)" sAlexValue="iMonsterId=3436" sResVersion="" sDictKey=""/>	
+				<AddItem iAlexType="0" sXmlName="GuideClassicsBattleConfig" sCondition="ATowerConfig.STower(iId=9)" sAlexValue="iMonsterId=3436" sResVersion="" sDictKey=""/>	
+				<AddItem iAlexType="0" sXmlName="GuideClassicsBattleConfig" sCondition="ATowerConfig.STower(iId=10)" sAlexValue="iMonsterId=3436" sResVersion="" sDictKey=""/>				
+			</LogicTableAndXmlAddItem>
+		</SConfigItem>
+		
+		<!--755中经济数值-小兵强度，经济，经验和人头的相关配置-->
+		<SConfigItem iId="2" sRealpvptype="1;58" iMaxLvl="8" iMinLvl="1" iMaxRank="0" iMinRank="0">
+			<LogicTableAndXmlAddItem>
+				<AddItem iAlexType="0" sXmlName="GuideClassicsBattleConfig" sCondition="VHeadMoney" sAlexValue="iBase=400" sResVersion="" sDictKey=""/>
+				<AddItem iAlexType="0" sXmlName="GuideClassicsBattleConfig" sCondition="VWageExp" sAlexValue="iWageBaseNum=8" sResVersion="" sDictKey=""/>
+				<AddItem iAlexType="0" sXmlName="GuideClassicsBattleConfig" sCondition="VBaseMoneyConfig" sAlexValue="iWageNum=6" sResVersion="" sDictKey=""/>
+				<AddItem iAlexType="0" sXmlName="GuideClassicsBattleConfig" sCondition="VBattleSkill" sAlexValue="iSecond=2001010" sResVersion="" sDictKey=""/>
+				<AddItem iAlexType="0" sXmlName="GuideClassicsBattleConfig" sCondition="ANewbieSoldierTowerHurtFix" sAlexValue="iType1=7" sResVersion="" sDictKey=""/>
+				<AddItem iAlexType="0" sXmlName="GuideClassicsBattleConfig" sCondition="ANewbieSoldierTowerHurtFix" sAlexValue="iType2=5" sResVersion="" sDictKey=""/>
+				<AddItem iAlexType="0" sXmlName="GuideClassicsBattleConfig" sCondition="ANewbieSoldierTowerHurtFix" sAlexValue="iType3=17" sResVersion="" sDictKey=""/>
+				<AddItem iAlexType="0" sXmlName="GuideClassicsBattleConfig" sCondition="ANewbieSoldierTowerHurtFix" sAlexValue="iType4=7" sResVersion="" sDictKey=""/>
+				<AddItem iAlexType="0" sXmlName="GuideClassicsBattleConfig" sCondition="VWarmGuideDeathTime.SWarmGuideDeathTime(iType=1)" sAlexValue="iBase=6000" sResVersion="" sDictKey=""/>
+				<AddItem iAlexType="0" sXmlName="GuideClassicsBattleConfig" sCondition="VWarmGuideDeathTime.SWarmGuideDeathTime(iType=1)" sAlexValue="iLevelUp=2000" sResVersion="" sDictKey=""/>
+				<AddItem iAlexType="0" sXmlName="GuideClassicsBattleConfig" sCondition="VWarmGuideDeathTime.SWarmGuideDeathTime(iType=1)" sAlexValue="iTimeUp=2000" sResVersion="" sDictKey=""/>
+			</LogicTableAndXmlAddItem>
+		</SConfigItem>
+			
+		<!--755中战斗数值(1-仅真人，2-仅AI)的相关配置-->
+		<SConfigItem iId="3" sRealpvptype="1;58" iMaxLvl="5" iMinLvl="1" iMaxRank="0" iMinRank="0">
+			<ActivityClientXmlModify>
+				<SkillItem aModifyType="0" iCampId="1" modifyValue="28802;28803;28810;28812;28821;28831;28842;43096;28851;3016801"/>
+			</ActivityClientXmlModify>
+		</SConfigItem>
+
+	</channel>
+<SkillDamageConf iSkillId="1730;220;820;2020;2030;4210;7427;7417;8532;12160;930" fSkillDmgRate="57888.9" iSyncSkillBytes="1"></SkillDamageConf>
+</root>

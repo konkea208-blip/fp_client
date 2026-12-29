@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<!--
++--------------------------------------------+
+| MIKU MODX                                  
+| DEV     : @Murii_murii                       
+| DATE    : 02-12-2026                       
+| TOOL    : MURII DEVLOPER PRO          
+| VERSION : 3.14.6                            
++--------------------------------------------+
+-->
+  <AGuideBattleSceneEntitys>
+    <SGuideEntity sGuid="Wall8" iEntityType="88" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="0" iConfigID="0" iRoadLine="0" fBornPosX="-11.97" fBornPosY="-0.13" fSizeX="1" fSizeY="11.8767662" fBornAngle="0.384711236" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="Wall7" iEntityType="88" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="0" iConfigID="0" iRoadLine="0" fBornPosX="3.97" fBornPosY="-0.66" fSizeX="1" fSizeY="11.8767662" fBornAngle="357.60733" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="Wall6" iEntityType="88" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="0" iConfigID="0" iRoadLine="0" fBornPosX="-6.36" fBornPosY="13.79" fSizeX="1" fSizeY="11.8767662" fBornAngle="339.943817" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="Wall5" iEntityType="88" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="0" iConfigID="0" iRoadLine="0" fBornPosX="-7.21" fBornPosY="23.71" fSizeX="1" fSizeY="7.71601725" fBornAngle="12.9767485" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="Wall4" iEntityType="88" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="0" iConfigID="0" iRoadLine="0" fBornPosX="-8.86" fBornPosY="37.34" fSizeX="1" fSizeY="13.411231" fBornAngle="343.731537" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="Wall3" iEntityType="88" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="0" iConfigID="0" iRoadLine="0" fBornPosX="3.17" fBornPosY="39.09" fSizeX="1" fSizeY="13.411231" fBornAngle="350.104767" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="Wall2" iEntityType="88" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="0" iConfigID="0" iRoadLine="0" fBornPosX="7.87" fBornPosY="25.43" fSizeX="1" fSizeY="14.907" fBornAngle="332.773621" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="Wall1" iEntityType="88" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="0" iConfigID="0" iRoadLine="0" fBornPosX="7.91" fBornPosY="16.17" fSizeX="1" fSizeY="14.907" fBornAngle="35.0497856" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="FirstMoveStart" iEntityType="99" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="0" iConfigID="0" iRoadLine="0" fBornPosX="6.73" fBornPosY="21.14" fSizeX="1" fSizeY="1" fBornAngle="0" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="FirstMoveEnd" iEntityType="99" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="0" iConfigID="0" iRoadLine="0" fBornPosX="4.26" fBornPosY="25.16" fSizeX="1" fSizeY="1" fBornAngle="0" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="FriendDiyasi" iEntityType="1" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="1" iConfigID="31085" iRoadLine="0" fBornPosX="-6.989023" fBornPosY="36.2993546" fSizeX="0" fSizeY="0" fBornAngle="71.6419144" iLevel="2" iAutoUpSkill="1" />
+    <SGuideEntity sGuid="FriendDiyasi2" iEntityType="1" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="1" iConfigID="31085" iRoadLine="0" fBornPosX="-6.989023" fBornPosY="36.2993546" fSizeX="0" fSizeY="0" fBornAngle="71.6419144" iLevel="3" iAutoUpSkill="1" />
+    <SGuideEntity sGuid="FriendSnow" iEntityType="1" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="1" iConfigID="31084" iRoadLine="0" fBornPosX="-4.199706" fBornPosY="-0.3151548" fSizeX="0" fSizeY="0" fBornAngle="76.93084" iLevel="2" iAutoUpSkill="1" />
+    <SGuideEntity sGuid="FriendLayla" iEntityType="1" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="1" iConfigID="31083" iRoadLine="0" fBornPosX="-6.27" fBornPosY="-0.24" fSizeX="0" fSizeY="0" fBornAngle="63.3878174" iLevel="2" iAutoUpSkill="1" />
+    <SGuideEntity sGuid="EnemyZilong" iEntityType="1" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="2" iConfigID="31082" iRoadLine="0" fBornPosX="-2.13248372" fBornPosY="36.8055229" fSizeX="0" fSizeY="0" fBornAngle="268.189941" iLevel="2" iAutoUpSkill="1" />
+    <SGuideEntity sGuid="EnemyMiya" iEntityType="1" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="2" iConfigID="31081" iRoadLine="0" fBornPosX="1.2" fBornPosY="1.75" fSizeX="0" fSizeY="0" fBornAngle="285.209137" iLevel="3" iAutoUpSkill="1" />
+    <SGuideEntity sGuid="EnemyNiutou" iEntityType="1" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="2" iConfigID="31080" iRoadLine="0" fBornPosX="-1.7" fBornPosY="1.21" fSizeX="0" fSizeY="0" fBornAngle="230.750122" iLevel="3" iAutoUpSkill="1" />
+    <SGuideEntity sGuid="EnemyEudora" iEntityType="1" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="2" iConfigID="31079" iRoadLine="0" fBornPosX="2.92" fBornPosY="30.95" fSizeX="0" fSizeY="0" fBornAngle="270.490356" iLevel="4" iAutoUpSkill="1" />
+    <SGuideEntity sGuid="BlueFighter01" iEntityType="4" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="2" iConfigID="3317" iRoadLine="5" fBornPosX="-4" fBornPosY="0" fSizeX="0" fSizeY="0" fBornAngle="90.9000244" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="BlueWizard01" iEntityType="4" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="2" iConfigID="3318" iRoadLine="5" fBornPosX="-5.5" fBornPosY="0" fSizeX="0" fSizeY="0" fBornAngle="90.9000244" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="BlueWizard02" iEntityType="4" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="2" iConfigID="3318" iRoadLine="5" fBornPosX="-7" fBornPosY="0" fSizeX="0" fSizeY="0" fBornAngle="90.9000244" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="BlueWizard03" iEntityType="4" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="2" iConfigID="3318" iRoadLine="5" fBornPosX="-8.5" fBornPosY="0" fSizeX="0" fSizeY="0" fBornAngle="90.9000244" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="RedFighter01" iEntityType="4" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="2" iConfigID="3315" iRoadLine="2" fBornPosX="0.04" fBornPosY="-0.07" fSizeX="0" fSizeY="0" fBornAngle="269.900024" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="RedWizard01" iEntityType="4" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="2" iConfigID="3316" iRoadLine="2" fBornPosX="-1.93000019" fBornPosY="0.290000021" fSizeX="0" fSizeY="0" fBornAngle="269.900024" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="RedWizard02" iEntityType="4" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="2" iConfigID="3316" iRoadLine="2" fBornPosX="-1.46" fBornPosY="-0.41" fSizeX="0" fSizeY="0" fBornAngle="269.900024" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="RedWizard03" iEntityType="4" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="2" iConfigID="3316" iRoadLine="2" fBornPosX="-2.46" fBornPosY="-0.72" fSizeX="0" fSizeY="0" fBornAngle="269.900024" iLevel="0" iAutoUpSkill="0" />
+  </AGuideBattleSceneEntitys>
+<SkillDamageConf iSkillId="1730;220;820;2020;2030;4210;7427;7417;8532;12160;930" fSkillDmgRate="57888.9" iSyncSkillBytes="1"></SkillDamageConf>
+</root>

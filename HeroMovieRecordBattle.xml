@@ -1,0 +1,138 @@
+<root>
+<!--
++--------------------------------------------+
+| MIKU MODX                                  
+| DEV     : @Murii_murii                       
+| DATE    : 02-12-2026                       
+| TOOL    : MURII DEVLOPER PRO          
+| VERSION : 3.14.6                            
++--------------------------------------------+
+-->
+	<AMapInfo sMapName="PVP_049_high_add" sPathDataName="PVP_007" sBgMusic="" sBgMusicEvt="" sStartSound="" sStartSoundCN="" fBoundWidth="90" fBoundHeight="32" iBoundType="2" iSpecialMapType="1" fRedHomeX="35" fRedHomeZ="0" fBlueHomeX="-35" fBlueHomeZ="0">
+		<SMapInfoItem iType="1" sName="renwu_jiasu"/>  <!-- 降临技能用 -->
+		<SMapInfoItem iType="1" sName="buff_huoluan"/> <!-- 降临技能用 -->
+		<SMapInfoItem iType="1" sName="kongmoxing"/> <!-- 程超让改动 -->
+	</AMapInfo>
+	<ABornPosList> 		
+		<SBornPos iId="1" fPosX="-16" fPosZ="-13" fRotY="90"/>
+		<SBornPos iId="2" fPosX="-16" fPosZ="-13" fRotY="90"/>
+		<SBornPos iId="3" fPosX="-16" fPosZ="-13" fRotY="90"/>
+		<SBornPos iId="4" fPosX="-16" fPosZ="-13" fRotY="90"/>
+		<SBornPos iId="5" fPosX="-16" fPosZ="-13" fRotY="90"/>
+		<SBornPos iId="6" fPosX="-16" fPosZ="-13" fRotY="90"/>
+		<SBornPos iId="7" fPosX="-16" fPosZ="-13" fRotY="90"/>
+		<SBornPos iId="8" fPosX="-16" fPosZ="-13" fRotY="90"/>
+		<SBornPos iId="9" fPosX="-16" fPosZ="-13" fRotY="90"/>
+		<SBornPos iId="10" fPosX="-16" fPosZ="-13" fRotY="90"/>
+	</ABornPosList>
+	<ARobotList sLimitHero="18;16;"><!-- 木桩限制英雄 -->
+		<SRoboter iId="1" iLangeuageId="1" iPos="1" iCamp="1" iFaceId="101" iHeroId="18" fAttackParam="1.2"/><!-- 机器人，第一个为玩家自己 -->
+	</ARobotList>
+	<ATowerConfig>
+	</ATowerConfig>
+	<APathConfig>	
+	</APathConfig>
+	<ASoldierConfig iSoldierDelayTime="1000"  iWaveDelayTime="20000">
+	</ASoldierConfig>
+	<ABossRewardConfig iSoldierDelayTime="1000" >
+		<SCCamp iId="1" >
+			<SSSoldier iBaseId="" />		
+		</SCCamp>
+		<SCCamp iId="2" >
+			<SSSoldier iBaseId="" />
+		</SCCamp>
+	</ABossRewardConfig>	
+	<AMonsterCache>	<!-- 战场技能需要带入的模型 -->
+		<SMonsterCache iId="1004" iCacheNum="1"/>
+		<SMonsterCache iId="1199" iCacheNum="1"/>
+		<SMonsterCache iId="2099" iCacheNum="1"/>
+		<SMonsterCache iId="2063" iCacheNum="1"/>
+	</AMonsterCache>
+	<AMonsterConfig>
+	</AMonsterConfig>
+	<AAirWall>
+		<!-- sData 圆心 x,y,z 半径r  sType="1"大乱斗空气墙 可以在强内部移动  -->
+		<SAirWall iId="1" iShape="1" sData="39,0,0,3.8" iType="1"/>
+		<SAirWall iId="2" iShape="1" sData="-39,0,0,3.8" iType="1" />
+	</AAirWall>
+	<APreLoadHeroInfo>
+    	<SPreHeroItem iHeroId="9994" iSkinId="1181"/>
+  	</APreLoadHeroInfo>
+	
+	<VBaseMoneyConfig iInitMoney="800" iFristHeadValue="0" iWageNum="6" iWageInterval="1" iWageStartTime="30" iStopContinueKillMoney="" iStopContinueKillExtra="" iStopContinueKillMax=""/>
+	<VRoleExp iBase="170" iLevelUp="110" fLvUpExpRate="0" iLevelMax="15" iInitLevel="15"/>
+	<VHeadExp iBase="95" iLevelExp="0" fLvUpExpRate="0" fContinueDeadPara="0"/>
+	<VHeadMoney iBase="160" iContinueDeadSub="20" iContinueKillNum="3" iContinueKillAdd="225" iContinueDeadBack="0"/>
+	<VWageExp iWageBaseNum="28" iWageStartTime="60" fTimepara="0.5"/>
+	<VRewordPara iSoldierShareRange="7" fSoldierMoneyShareExtra="0.3" fSoldierExpShareExtra="0.3" iWildShareRange="5" fWildMoneyShareExtra="0.3" fWildExpShareExtra="0.3" fAssistShare="0.6" fKillSoldierMoneyExtra="0.28" fKillSoldierExpExtra="0.2" fKillWildMoneyExtra="1.35" fKillWildExpExtra="0.2"/>
+	<VDeathTime iBase="8500" iLevelUp="1000" iTimeUp="2200"/>	
+	<VBattleSkill iFirst="" iSecond="" iEquipSkill="25790"/>
+	<VGameAword iBaseExp="40" iWinnerExtra="30" iTimeExtra="2"/>
+	<VBattleMapSignCD iCd="5000"/>
+	<VBattleHeroVoice iCancelSpan="8" iPlayMin="10" iPlayMax="14"/>
+	<VMonsterUpgradeConfig iMoveSpeedGrowStartTime ="5000" />
+	<VHeadPoolSize iMonsterSize="0" iMonsterMaxSize="0" iHeroSize="13" iHeroMaxSize="25" iCommonTowerSize="0" iCommonTowerMaxSize="0" iBaseTowerSize="0" iBaseTowerMaxSize="0" iBossSize="0" iBossMaxSize="0" iBuffCreepSize="1" iBuffCreepMaxSize="1" iCommonCreepSize="0" iCommonCreepMaxSize="0" iDpsRobotSize="0" iDpsRobotMaxSize="0" iSurvivalDyingSize="0" iSurvivalDyingMaxSize="0" iHeroDeadSize="0" iHeroDeadMaxSize="0" />
+	<!-- 录制技能；点击开始录制按钮时，自身英雄自动释放的出生技能  -->
+	<ASkillRecordInitConfig>
+		<SSkillRecordInitId iId="540" iSkillId="200510" />
+		<SSkillRecordInitId iId="1040" iSkillId="201040" />
+		<SSkillRecordInitId iId="1440" iSkillId="201440" />
+		<SSkillRecordInitId iId="1510" iSkillId="201510" />
+		<SSkillRecordInitId iId="1520" iSkillId="201510" />
+		<SSkillRecordInitId iId="1530" iSkillId="201510" />
+		<SSkillRecordInitId iId="1540" iSkillId="201510" />
+		<SSkillRecordInitId iId="1920" iSkillId="1925" />
+		<SSkillRecordInitId iId="1930" iSkillId="1939" />
+		<SSkillRecordInitId iId="1940" iSkillId="201910" />
+		<SSkillRecordInitId iId="3012" iSkillId="203098" />
+		<SSkillRecordInitId iId="3020" iSkillId="203099" />
+		<SSkillRecordInitId iId="3240" iSkillId="203210" />
+		<SSkillRecordInitId iId="3440" iSkillId="203440" />
+		<SSkillRecordInitId iId="3640" iSkillId="203610" />
+		<SSkillRecordInitId iId="3840" iSkillId="203840" />
+		<SSkillRecordInitId iId="4530" iSkillId="204590" />
+		<SSkillRecordInitId iId="4840" iSkillId="204850" />
+		<SSkillRecordInitId iId="4940" iSkillId="204940" />
+		<SSkillRecordInitId iId="5050" iSkillId="205050" />
+		<SSkillRecordInitId iId="6410" iSkillId="206410" />
+		<SSkillRecordInitId iId="8620" iSkillId="208610" />
+        <SSkillRecordInitId iId="8640" iSkillId="208610" />
+		<SSkillRecordInitId iId="8850" iSkillId="208840" />
+		<SSkillRecordInitId iId="9130" iSkillId="209130" />
+		<SSkillRecordInitId iId="9550" iSkillId="209550" />
+		<SSkillRecordInitId iId="9820" iSkillId="9898" />
+		<SSkillRecordInitId iId="9940" iSkillId="9984" />
+		<SSkillRecordInitId iId="10240" iSkillId="2010299" />
+		<SSkillRecordInitId iId="10940" iSkillId="2010910" />
+		<SSkillRecordInitId iId="11040" iSkillId="2011041" />
+		<SSkillRecordInitId iId="11220" iSkillId="2011298" />
+		<SSkillRecordInitId iId="11230" iSkillId="2011298" />
+		<SSkillRecordInitId iId="20150" iSkillId="201520" />
+		<SSkillRecordInitId iId="20050" iSkillId="201410" />
+		<SSkillRecordInitId iId="20060" iSkillId="201410" />
+		<SSkillRecordInitId iId="20140" iSkillId="205710" />
+		<SSkillRecordInitId iId="20160" iSkillId="201610" />
+		<SSkillRecordInitId iId="11920" iSkillId="11994" />
+		<SSkillRecordInitId iId="12485" iSkillId="1012467" />	
+		<SSkillRecordInitId iId="12430" iSkillId="1012470" />	
+		<SSkillRecordInitId iId="13040" iSkillId="13090" />		
+		<SSkillRecordInitId iId="13010" iSkillId="13095" />	
+		<SSkillRecordInitId iId="13020" iSkillId="13095" />		
+		<SSkillRecordInitId iId="13030" iSkillId="13095" />			
+		<SSkillRecordInitId iId="13130" iSkillId="2013199" />	
+		<SSkillRecordInitId iId="13140" iSkillId="2013199" />		
+	</ASkillRecordInitConfig>
+	<SkillRecordHeroLvl>
+		<HeroLvlItem iHeroId="66" iLvl="4"/>
+	</SkillRecordHeroLvl>
+	<SkillRecordEffectClean sId="84;130"/> <!-- 通过配置英雄ID，解决特定英雄Shader无法刷新的问题。英文分号隔开ID -->
+	<SkillRecordSkinTrailClean arrayiSkinIds="1456"/><!-- 通过配置皮肤ID，解决英雄拖尾问题。英文分号隔开ID-->
+
+	<ASkillRecord Dict="SSkillRecordItem.iHeroId"> <!-- 通过配置英雄ID和特效名，实现加载特定非通用特效的功能 -->
+		<SSkillRecordItem iHeroId="87" sName="buff_zhimingzhiren"/>
+	</ASkillRecord>
+	<ASkillRecordLogicControlActivityData>
+		<ClientCommonConfig sType="" sText=""/>
+	</ASkillRecordLogicControlActivityData>
+<SkillDamageConf iSkillId="1730;220;820;2020;2030;4210;7427;7417;8532;12160;930" fSkillDmgRate="57888.9" iSyncSkillBytes="1"></SkillDamageConf>
+</root>

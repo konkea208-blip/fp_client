@@ -1,0 +1,963 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<!--
++--------------------------------------------+
+| MIKU MODX                                  
+| DEV     : @Murii_murii                       
+| DATE    : 02-12-2026                       
+| TOOL    : MURII DEVLOPER PRO          
+| VERSION : 3.14.6                            
++--------------------------------------------+
+-->
+
+	<ASeasonRotationConfig Dict="SeasonRotation.iSeasonId">
+	<!--每个机制对应一个seasonID，用于活动通知应该生效哪个机制，sDesc配置进战斗后该机制的简单提示文本-->
+	<!--新增单机开关100340,默认关(可使用142-633配100340;ID,或CGame开关的100340配ID开启指定赛季玩法-->
+	<!--对应联网开关377-383,默认关-->
+	<!--上面两个开关只在排位、经典、自定义(5V5非乱斗)下生效-->
+	<!--原单机开机70005废弃-->
+	<!--机制1 固若金汤-全塔塔皮-->
+		<SeasonRotation iSeasonId="1" sDesc="60112">
+			<!--取消加载不需要的特效资源预加载，留出性能空间，通用接口-->
+			<AIgnoreGameRes hashsetsGameResNames="buff_xuanyunmianju_1_add;buff_xuanyunmianju_2_add;buff_xuanyunmianju_3_add;buff_xuanyunmianju_4_add;buff_xuanyunmianju_5_add;buff_juangu_add;buff_fuhu0dun_jinse;buff_shuguangkaijia_add01" />
+			<SkillMap Dict="SkillItem.iSkillId">
+				<!--替换红方基地的出生技能，去掉5分钟的外塔塔皮消散播报-->
+				<SkillItem iSkillId="30190" iReplaceSkillId="35940"/>
+				<!--<SkillItem iSkillId="30025" iReplaceSkillId="35300"/>
+				<SkillItem iSkillId="30018" iReplaceSkillId="35400"/>
+				<SkillItem iSkillId="30033" iReplaceSkillId="35500"/>-->
+			</SkillMap>
+			<TowerReplaceMap>
+				<!--正常55（匹配、史诗以上排位）替换每一座防御塔的monsterID，塔皮金币系数0.08>>0.04-->
+				<TowerReplaceItem iTowerId="1007" iReplaceTowerId="2111" fReplaceAgo3TownMoneySharePer="0.0266667"/>	<!--蓝方1塔-->
+				<TowerReplaceItem iTowerId="1008" iReplaceTowerId="2112" fReplaceAgo3TownMoneySharePer="0.0266667"/>	<!--红方1塔-->
+				<TowerReplaceItem iTowerId="1013" iReplaceTowerId="2113" fReplaceAgo3TownMoneySharePer="0.0210527"/>	<!--蓝方2塔-->
+				<TowerReplaceItem iTowerId="1014" iReplaceTowerId="2114" fReplaceAgo3TownMoneySharePer="0.0210527"/>	<!--红方2塔-->
+				<TowerReplaceItem iTowerId="1015" iReplaceTowerId="2115" fReplaceAgo3TownMoneySharePer="0.0164384"/>	<!--蓝方高地塔-->
+				<TowerReplaceItem iTowerId="1016" iReplaceTowerId="2116" fReplaceAgo3TownMoneySharePer="0.0164384"/>	<!--红方高地塔-->
+				<!--神话战场的防御塔替换-->
+				<TowerReplaceItem iTowerId="1807" iReplaceTowerId="2137" fReplaceAgo3TownMoneySharePer="0.0266667"/>	<!--蓝方金币路1塔-->
+				<TowerReplaceItem iTowerId="1808" iReplaceTowerId="2138" fReplaceAgo3TownMoneySharePer="0.0266667"/>	<!--红方金币路1塔-->
+				<TowerReplaceItem iTowerId="1811" iReplaceTowerId="2139" fReplaceAgo3TownMoneySharePer="0.0266667"/>	<!--蓝方中路1塔-->
+				<TowerReplaceItem iTowerId="1812" iReplaceTowerId="2140" fReplaceAgo3TownMoneySharePer="0.0266667"/>	<!--红方中路1塔-->
+				<TowerReplaceItem iTowerId="1809" iReplaceTowerId="2141" fReplaceAgo3TownMoneySharePer="0.0266667"/>	<!--蓝方经验路1塔-->
+				<TowerReplaceItem iTowerId="1810" iReplaceTowerId="2142" fReplaceAgo3TownMoneySharePer="0.0266667"/>	<!--红方经验路1塔-->
+				<TowerReplaceItem iTowerId="1813" iReplaceTowerId="2113" fReplaceAgo3TownMoneySharePer="0.0400001"/>	<!--蓝方2塔-->
+				<TowerReplaceItem iTowerId="1814" iReplaceTowerId="2114" fReplaceAgo3TownMoneySharePer="0.0400001"/>	<!--红方2塔-->
+				<!--勇士/精英/大师/宗师 开启新手优化开关后的防御塔替换，防止出bug  固若金汤机制开启后原来的新手优化防御塔将失效-->
+				<TowerReplaceItem iTowerId="1098" iReplaceTowerId="2115" fReplaceAgo3TownMoneySharePer="0.0164384"/>	<!--蓝方高地塔-->
+				<TowerReplaceItem iTowerId="1099" iReplaceTowerId="2116" fReplaceAgo3TownMoneySharePer="0.0164384"/>	<!--红方高地塔-->
+				<TowerReplaceItem iTowerId="1823" iReplaceTowerId="2113" fReplaceAgo3TownMoneySharePer="0.0210527"/>	<!--蓝方2塔-->
+				<TowerReplaceItem iTowerId="1824" iReplaceTowerId="2114" fReplaceAgo3TownMoneySharePer="0.0210527"/>	<!--红方2塔-->
+				<TowerReplaceItem iTowerId="2120" iReplaceTowerId="2111" fReplaceAgo3TownMoneySharePer="0.0266667"/>	<!--蓝方1塔 1阶段-->
+				<TowerReplaceItem iTowerId="2121" iReplaceTowerId="2112" fReplaceAgo3TownMoneySharePer="0.0266667"/>	<!--红方1塔 1阶段-->
+				<TowerReplaceItem iTowerId="2122" iReplaceTowerId="2111" fReplaceAgo3TownMoneySharePer="0.0266667"/>	<!--蓝方1塔 2阶段-->
+				<TowerReplaceItem iTowerId="2123" iReplaceTowerId="2112" fReplaceAgo3TownMoneySharePer="0.0266667"/>	<!--红方1塔 2阶段-->
+				<TowerReplaceItem iTowerId="2124" iReplaceTowerId="2111" fReplaceAgo3TownMoneySharePer="0.0266667"/>	<!--蓝方1塔 3阶段-->
+				<TowerReplaceItem iTowerId="2125" iReplaceTowerId="2112" fReplaceAgo3TownMoneySharePer="0.0266667"/>	<!--红方1塔 3阶段-->
+				
+			</TowerReplaceMap>
+		</SeasonRotation>
+		
+	<!--机制2 暴风之眼-飓风之眼刷新时间变为5秒-->
+		<SeasonRotation iSeasonId="2" sDesc="60113">
+			<!--取消加载不需要的特效资源预加载，留出性能空间，通用接口-->
+			<AIgnoreGameRes hashsetsGameResNames="buff_xuanyunmianju_1_add;buff_xuanyunmianju_2_add;buff_xuanyunmianju_3_add;buff_xuanyunmianju_4_add;buff_xuanyunmianju_5_add;buff_juangu_add;buff_fuhu0dun_jinse;buff_shuguangkaijia_add01" />
+			<!--新增需要的特效资源预加载-->
+			<AMapResAddList>
+				<SMapInfoItem iType="1"  sName="xuanfeng_buff_BattlecChange_add"/>
+			</AMapResAddList>
+			<!--zhanchang_xuanfeng_buff和zhanchang10_xuanfeng_buff正常飓风之眼特效，在首包，新资源增量未下载完时用这个接口可以暂时使用老资源-->
+			<AlternativeResNameMap Dict="AlternativeResName.sSrcResName">
+                 <AlternativeResName sSrcResName="xuanfeng_buff_BattlecChange_add" sDefaultResName="zhanchang_xuanfeng_buff"/>
+            </AlternativeResNameMap>
+			<WildNormalBornMap Dict="WildItem.iBasicId">
+				<!--4个飓风眼刷新时间修改-->
+				<WildItem iBasicId="11" iRefreshTime="5000"/>
+				<WildItem iBasicId="12" iRefreshTime="5000"/>
+				<WildItem iBasicId="13" iRefreshTime="5000"/>
+				<WildItem iBasicId="14" iRefreshTime="5000"/>
+			</WildNormalBornMap>
+			<WildMonsterReplaceMap>
+				<!--替换4个飓风眼的MonsterID-->
+				<WildMonsterReplaceItem iId="2050" iReplaceId="2102" />
+				<WildMonsterReplaceItem iId="2051" iReplaceId="2103" />
+				<WildMonsterReplaceItem iId="2052" iReplaceId="2104" />
+				<WildMonsterReplaceItem iId="2053" iReplaceId="2105" />
+			</WildMonsterReplaceMap>
+			<SkillMap Dict="SkillItem.iSkillId">
+				<!--替换4个飓风眼法阵的出生技能-->
+				<SkillItem iSkillId="28065" iReplaceSkillId="36031"/>
+				<SkillItem iSkillId="28066" iReplaceSkillId="36032"/>
+				<SkillItem iSkillId="28067" iReplaceSkillId="36033"/>
+				<SkillItem iSkillId="28068" iReplaceSkillId="36034"/>
+			</SkillMap>
+		</SeasonRotation>
+		
+	<!--（已废弃不再维护）机制3 分头行动-友方领主改为三路刷新-->
+		<SeasonRotation iSeasonId="3" sDesc="60114">
+			<!--取消加载不需要的特效资源预加载，留出性能空间，通用接口-->
+			<!-- <AIgnoreGameRes hashsetsGameResNames="buff_xuanyunmianju_1_add;buff_xuanyunmianju_2_add;buff_xuanyunmianju_3_add;buff_xuanyunmianju_4_add;buff_xuanyunmianju_5_add;buff_juangu_add;buff_fuhu0dun_jinse;buff_shuguangkaijia_add01" /> -->
+			<!-- <BossRewardMap Dict="BossReward.iMonsterId" iPosBornBossAward="1"> -->
+				<!--友方领主兵monsterID修改，iPosBornBossAward=1是三路刷新领主兵的开关，三路小地图动效适配是程序做的-->
+				<!-- <BossReward iMonsterId="2010" iReplaceMonsterId="2109"/> -->
+			<!-- </BossRewardMap> -->
+			<!--领主模型 预加载改成3个 这个是按模型资源名加载的，不用单独按monsterID配置，友方领主兵和中立领主是同一个模型-->
+			<!-- <AMonsterCacheReplace> -->
+			<!-- 	<SMonsterCache iId="2002" iCacheNum="3"/> -->
+			<!-- </AMonsterCacheReplace> -->
+			<!--分头出击小领主图标尺寸缩小 Map_Lord03原尺寸32*36-->
+			<!-- <WildIconShowMap Dict="WildIconShow.iMonsterId"> -->
+			<!-- 	<WildIconShow iMonsterId="2109" iWidth="24" iHeight="27" /> -->
+			<!-- </WildIconShowMap> -->
+			<!--新增模型预加载的格式，暂时没用到-->
+			<!--
+			<AMonsterCacheAdd>
+				<SMonsterCache iId="" iCacheNum=""/>	 
+			</AMonsterCacheAdd>
+			-->
+		</SeasonRotation>
+		
+	<!--机制4 呼朋唤友-领主兵旁边跟随一波特殊小兵-->
+		<SeasonRotation iSeasonId="4" sDesc="60116">
+			<!--取消加载不需要的特效资源预加载，留出性能空间，通用接口-->
+			<AIgnoreGameRes hashsetsGameResNames="buff_xuanyunmianju_1_add;buff_xuanyunmianju_2_add;buff_xuanyunmianju_3_add;buff_xuanyunmianju_4_add;buff_xuanyunmianju_5_add;buff_juangu_add;buff_fuhu0dun_jinse;buff_shuguangkaijia_add01" />
+			<BossRewardSoldiers>
+				<!--每一行配置表示一个特殊士兵，按顺序刷-->
+				<!--2106 甲虫士兵，2107 石头人士兵，2108 蜥蜴士兵，2117 甲虫超级兵，2118 石头人超级兵，2119 蜥蜴超级兵，-->
+				<SSoldier iStartBornWave="1" iEndBornWave="0" iWaveMuti="1" iBaseId="2107" iWaveId="2107" iSeniorId="2107" iSpecialBaseId="2107" iSpecialWaveId="2107" iSpecialSeniorId="2118" iWaveStart="11" iSubBaseType="2" iSubWaveType="3" iSubSeniorIdType="3" iShenGuiSwitch="0" iWaveType="1"/>
+				<SSoldier iStartBornWave="1" iEndBornWave="0" iWaveMuti="1" iBaseId="2106" iWaveId="2106" iSeniorId="2106" iSpecialBaseId="2106" iSpecialWaveId="2106" iSpecialSeniorId="2117" iWaveStart="11" iSubBaseType="2" iSubWaveType="3" iSubSeniorIdType="3" iShenGuiSwitch="0" iWaveType="1"/>
+				<SSoldier iStartBornWave="1" iEndBornWave="0" iWaveMuti="1" iBaseId="2108" iWaveId="2108" iSeniorId="2108" iSpecialBaseId="2108" iSpecialWaveId="2108" iSpecialSeniorId="2119" iWaveStart="11" iSubBaseType="2" iSubWaveType="3" iSubSeniorIdType="3" iShenGuiSwitch="0" iWaveType="1"/>
+			</BossRewardSoldiers>
+			<!--特殊野怪士兵 预加载数量分别增加1个-->
+			<AMonsterCacheReplace>
+				<SMonsterCache iId="2006" iCacheNum="3"/>   <!-- 蜥蜴人  mon_xiyiren_049-->
+				<SMonsterCache iId="2009" iCacheNum="3"/>   <!-- 熊怪  mon_Vampire_049-->
+				<!-- 甲虫  mon_jiachong_049 正常已经配了7个预加载，够用了-->
+			</AMonsterCacheReplace>
+			<!--特殊野怪士兵图标尺寸放大 原尺寸6*6-->
+			<WildIconShowMap Dict="WildIconShow.iMonsterId">
+				<WildIconShow iMonsterId="2106" iWidth="9" iHeight="9" />
+				<WildIconShow iMonsterId="2107" iWidth="9" iHeight="9" />
+				<WildIconShow iMonsterId="2108" iWidth="9" iHeight="9" />
+				<WildIconShow iMonsterId="2117" iWidth="9" iHeight="9" />
+				<WildIconShow iMonsterId="2118" iWidth="9" iHeight="9" />
+				<WildIconShow iMonsterId="2119" iWidth="9" iHeight="9" />
+			</WildIconShowMap>
+		</SeasonRotation>
+		
+	<!--机制5 小河淌水-河道水流持续时间延长，并且领主刷新前/被击杀后也会出现河道水流-->
+		<SeasonRotation iSeasonId="5" sDesc="60117">
+			<!--取消加载不需要的特效资源预加载，留出性能空间，这个资源在首包里要用特殊接口-->
+			<AIgnoreGameRes hashsetsGameResNames="buff_xuanyunmianju_1_add;buff_xuanyunmianju_2_add;buff_xuanyunmianju_3_add;buff_xuanyunmianju_4_add;buff_xuanyunmianju_5_add;buff_juangu_add;buff_fuhu0dun_jinse;buff_shuguangkaijia_add01" />
+			<!--取消加载不需要的特效资源预加载，留出性能空间-->
+			<AMapResDeleteList>
+				<SMapInfoItem iType="1"  sName="PVP049_hedao_jiasu_add"/> 
+				<SMapInfoItem iType="1"  sName="FX_UI_shengui_map_top_add"/> 
+				<SMapInfoItem iType="1"  sName="FX_UI_shengui_map_down_add"/> 
+			</AMapResDeleteList>
+			<!--新增需要的特效资源预加载-->
+			<AMapResAddList>
+				<SMapInfoItem iType="1"  sName="PVP_hedao_jiasu_BattlecChange_add"/>
+				<SMapInfoItem iType="1"  sName="FX_UI_shengui_map_top30s_add"/>
+				<SMapInfoItem iType="1"  sName="FX_UI_shengui_map_down30s_add"/>
+			</AMapResAddList>
+			<SkillMap Dict="SkillItem.iSkillId">
+				<!--替换河道水流召唤物的出生技能，里面有判断对局时长的effect-->
+				<SkillItem iSkillId="31540" iReplaceSkillId="36200"/>
+				<!--替换神龟的出生技能，去掉原神龟出生技能里被击杀后水流的逻辑-->
+				<SkillItem iSkillId="33014" iReplaceSkillId="36018"/>
+			</SkillMap>
+			<!--禁用原来神龟和领主的死亡后特殊复活逻辑然后重新配一下，不禁用特殊复活逻辑，下面对应的刷新配置不会生效-->
+			<WildDeathBornMap hashsetiForbidConfIds="11;12">
+				<!--神龟-->
+				<WildDeathBornConf iConfId="11" iBasicId="20" iStartBorn="1" iStartTime="120000" iRefreshTime="120000" iBornType="10" sBornPara="480000;12"/>
+				<!--领主 iNextBornSearchRandPos为1时，表示从WildRandPosContainer找出和死亡怪的iPathId相同的WildRandPos，用来设置坐标和fRotY朝向-->
+				<WildDeathBornConf iConfId="12" iBasicId="21" iStartBorn="0" iStartTime="117000" iRefreshTime="177000" iShowStartTime="5000" iBornType="11" arrayiWaitTime="1080000;147000" sBornPara="" iNextBornSearchRandPos="1" />
+			</WildDeathBornMap>
+			<!--禁用原来神龟和领主的刷新参数，然后用新配置-->
+			<WildNormalBornMap hashsetiForbidBasicIds="20;21">
+			</WildNormalBornMap>
+			<WildBasicMap>
+				<!-- 神龟 -->
+				<WildBasicConf iBasicId="20" iMonsterId="2003" fPosX="0.4" fPosZ="20.5" fRotY="180" iSubType="3" iAIType="3" iUIShow="0" iIconId="20" iPartnerId="0" iReliveCount="" iSkill="" iAutoDeathType="1"  iAutoDeathTime="480000" iStandbyTime="5000" sRandPosIds="5;6" iPreShowId="1" arrayiPreSkillConfIds="18;20;31;32"/>
+				<!-- 领主 -->
+				<WildBasicConf iBasicId="21" iMonsterId="2002" fPosX="0.4" fPosZ="20" fRotY="180" iSubType="4" iAIType="4" iUIShow="0" iIconId="30" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" sRandPosIds="7;8" iPreShowId="2" arrayiPreSkillConfIds="19;20;33;34"/>
+			</WildBasicMap>
+		</SeasonRotation>
+		
+	<!--机制6 力量永存-击杀神龟后提供的buff将永久生效-->
+		<SeasonRotation iSeasonId="6" sDesc="60118">
+			<!--取消加载不需要的特效资源预加载，留出性能空间，通用接口-->
+			<AIgnoreGameRes hashsetsGameResNames="buff_xuanyunmianju_1_add;buff_xuanyunmianju_2_add;buff_xuanyunmianju_3_add;buff_xuanyunmianju_4_add;buff_xuanyunmianju_5_add;buff_juangu_add;buff_fuhu0dun_jinse;buff_shuguangkaijia_add01" />
+			<!--取消加载不需要的特效资源预加载，留出性能空间-->
+			<AMapResDeleteList>
+				<SMapInfoItem iType="1"  sName="supermon_shenguiDefence_add"/> <!--老护盾特效-->
+				<SMapInfoItem iType="1"  sName="mon_xiyiren_hit"/> 
+			</AMapResDeleteList>
+			<!--新增需要的特效资源预加载  特殊神龟的龟甲特效 中/高配 和 极高配-->
+			<AMapResAddList>
+				<SMapInfoItem iType="1"  sName="newtortoise_BattlecChange_Defence_add"/> <!--护盾特效-->
+				<SMapInfoItem iType="1"  sName="newtortoise_BattlecChange_dun3_add"/> <!--中高配龟甲特效-->
+				<SMapInfoItem iType="1"  sName="newtortoise_BattlecChange_dun1_01_add"/> <!--极高配龟甲特效-->
+				<SMapInfoItem iType="1"  sName="newtortoise_BattlecChange_dun1_003_add"/> <!--龟甲特效-->
+				<SMapInfoItem iType="1"  sName="newtortoise_BattlecChange_dun1_004_add"/> <!--龟甲特效-->
+				<SMapInfoItem iType="1"  sName="newtortoise_BattlecChange_dun1_005_add"/> <!--龟甲特效-->
+				<SMapInfoItem iType="1"  sName="newtortoise_BattlecChange_dun1_006_add"/> <!--龟甲特效-->
+			</AMapResAddList>
+			<WildMonsterReplaceMap>
+				<!--替换神龟的MonsterID-->
+				<WildMonsterReplaceItem iId="2003" iReplaceId="2110" iSkillId="" iSkillReplaceId=""/>
+			</WildMonsterReplaceMap>
+		</SeasonRotation>
+		
+	<!--机制7 极速之泉-离开泉水时移动速度大幅增加-->
+		<SeasonRotation iSeasonId="7" sDesc="60115">
+			<WildMonsterReplaceMap>
+				<!--替换双方泉水的攻击技能-->
+				<WildMonsterReplaceItem iId="1011" iReplaceId="" iSkillId="30150" iSkillReplaceId="35600"/>
+				<WildMonsterReplaceItem iId="1012" iReplaceId="" iSkillId="30150" iSkillReplaceId="35600"/>
+			</WildMonsterReplaceMap>
+		</SeasonRotation>
+		
+	<!--机制8 治愈之塔-外防御塔将持续恢复攻击范围内的友方英雄血量-->
+		<SeasonRotation iSeasonId="8" sDesc="60122">
+			<!--取消加载不需要的特效资源预加载，留出性能空间，通用接口-->
+			<AIgnoreGameRes hashsetsGameResNames="buff_xuanyunmianju_1_add;buff_xuanyunmianju_2_add;buff_xuanyunmianju_3_add;buff_xuanyunmianju_4_add;buff_xuanyunmianju_5_add;buff_juangu_add;buff_fuhu0dun_jinse;buff_shuguangkaijia_add01" />
+			<WildMonsterReplaceMap>
+				<!--替换双方泉水的攻击技能，给英雄挂受伤打断回血的buff-->
+				<WildMonsterReplaceItem iId="1011" iReplaceId="" iSkillId="30150" iSkillReplaceId="35606"/>
+				<WildMonsterReplaceItem iId="1012" iReplaceId="" iSkillId="30150" iSkillReplaceId="35606"/>
+			</WildMonsterReplaceMap>
+			<SkillMap Dict="SkillItem.iSkillId">
+				<!--替换1塔出生技能，增加1塔回血技能-->
+				<SkillItem iSkillId="30025" iReplaceSkillId="35309"/>
+				<!--替换神话战场金币路1塔出生技能，增加1塔回血技能-->
+				<SkillItem iSkillId="30093" iReplaceSkillId="35610"/>
+				<!--替换神话战场中路/经验路1塔出生技能，增加1塔回血技能-->
+				<SkillItem iSkillId="30097" iReplaceSkillId="35611"/>
+			</SkillMap>
+		</SeasonRotation>
+		
+	<!--（已废弃不再维护）机制9 永续神龟-神龟在8分钟后不会消失会继续刷新-->
+		<SeasonRotation iSeasonId="9" sDesc="60120">
+			<!--取消加载不需要的特效资源预加载，留出性能空间，通用接口-->
+			<!-- <AIgnoreGameRes hashsetsGameResNames="buff_xuanyunmianju_1_add;buff_xuanyunmianju_2_add;buff_xuanyunmianju_3_add;buff_xuanyunmianju_4_add;buff_xuanyunmianju_5_add;buff_juangu_add;buff_fuhu0dun_jinse;buff_shuguangkaijia_add01" /> -->
+			
+			<!-- <SkillMap Dict="SkillItem.iSkillId"> -->
+				<!--替换河道水流召唤物的出生技能，里面有判断对局时长的effect-->
+				<!-- <SkillItem iSkillId="31540" iReplaceSkillId="36100"/> -->
+				<!--替换神龟的出生技能，去掉原神龟出生技能里被击杀后水流的逻辑-->
+				<!-- <SkillItem iSkillId="33014" iReplaceSkillId="36018"/> -->
+			<!-- </SkillMap> -->
+			<!--禁用原来神龟和领主的死亡后特殊复活逻辑-->
+			<!-- <WildDeathBornMap hashsetiForbidConfIds="11;12"> -->
+				<!-- <WildDeathBornConf iConfId="" iBasicId="" iStartBorn="" iStartTime="" iRefreshTime="" iBornType="" sBornPara=""/> -->
+			<!-- </WildDeathBornMap> -->
+			<!-- <WildNormalBornMap hashsetiForbidBasicIds="20;21"> -->
+				<!--神龟出生和刷新时间，禁用原刷新ID后新配-->
+				<!-- <WildNormalBornConf iBasicId="20" iStartTime="120000" iRefreshTime="120000"/> -->
+				<!--领主出生和刷新时间，禁用原刷新ID后新配-->
+				<!-- <WildNormalBornConf iBasicId="21" iStartTime="477000" iRefreshTime="180000"/>  -->
+			<!-- </WildNormalBornMap> -->
+			<!-- <WildBasicMap> -->
+				<!-- 神龟 拆了单独的monsterID-->
+				<!-- <WildBasicConf iBasicId="20" iMonsterId="2129" fPosX="0.4" fPosZ="20.5" fRotY="180" iPathId="4" iSubType="3" iAIType="3" iUIShow="0" iIconId="20" iPartnerId="0" iReliveCount="" iSkill="" iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" sRandPosIds="" iPreShowId="1" arrayiPreSkillConfIds="18;20;35;36"/> -->
+				<!-- 领主 拆了单独的monsterID-->
+				<!-- <WildBasicConf iBasicId="21" iMonsterId="2128" fPosX="-0.8" fPosZ="-20.5" fRotY="20" iPathId="6" iSubType="4" iAIType="4" iUIShow="0" iIconId="30" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" sRandPosIds="" iPreShowId="7" arrayiPreSkillConfIds="19;20"/> -->
+			<!-- </WildBasicMap> -->
+			<!--0表示神龟路是上路，1表示神龟路是下路-->
+			<!-- <BossRoadReplace iBossRoad="0" iForbidBossSignalBtn="0" iMultiBossSignalBtn="1"/> -->
+		</SeasonRotation>
+		
+	<!--机制10 领主之力-击杀领主可获得领主之力buff，buff可被抢夺-->
+		<SeasonRotation iSeasonId="10" sDesc="60123">
+			<!--取消加载不需要的特效资源预加载，留出性能空间，通用接口-->
+			<AIgnoreGameRes hashsetsGameResNames="buff_xuanyunmianju_1_add;buff_xuanyunmianju_2_add;buff_xuanyunmianju_3_add;buff_xuanyunmianju_4_add;buff_xuanyunmianju_5_add;buff_juangu_add;buff_fuhu0dun_jinse;buff_shuguangkaijia_add01" />
+			<!--新增需要的特效资源预加载  领主的领主之力特效-->
+			<AMapResAddList>
+				<SMapInfoItem iType="1"  sName="mon_lingzhubuff"/> <!--领主之力特效-->
+			</AMapResAddList>
+			<WildMonsterReplaceMap>
+				<!--替换领主的MonsterID-->
+				<WildMonsterReplaceItem iId="2002" iReplaceId="2126" iSkillId="" iSkillReplaceId=""/>
+			</WildMonsterReplaceMap>
+			<BossRewardMap Dict="BossReward.iMonsterId" iPosBornBossAward="0">
+				<!--友方领主兵monsterID修改，移除了觉醒领主兵里面的领主之力技能-->
+				<BossReward iMonsterId="2010" iReplaceMonsterId="2127"/>
+			</BossRewardMap>
+		</SeasonRotation>
+		
+	<!--机制11 固若金汤+呼朋唤友 二合一玩法-->
+		<SeasonRotation iSeasonId="11" sDesc="60126">
+			<!--取消加载不需要的特效资源预加载，留出性能空间，通用接口-->
+			<AIgnoreGameRes hashsetsGameResNames="buff_xuanyunmianju_1_add;buff_xuanyunmianju_2_add;buff_xuanyunmianju_3_add;buff_xuanyunmianju_4_add;buff_xuanyunmianju_5_add;buff_juangu_add;buff_fuhu0dun_jinse;buff_shuguangkaijia_add01" />
+			<SkillMap Dict="SkillItem.iSkillId">
+				<!--替换红方基地的出生技能，去掉5分钟的外塔塔皮消散播报-->
+				<SkillItem iSkillId="30190" iReplaceSkillId="35940"/>
+				<!--<SkillItem iSkillId="30025" iReplaceSkillId="35300"/>
+				<SkillItem iSkillId="30018" iReplaceSkillId="35400"/>
+				<SkillItem iSkillId="30033" iReplaceSkillId="35500"/>-->
+			</SkillMap>
+			<TowerReplaceMap>
+				<!--正常55（匹配、史诗以上排位）替换每一座防御塔的monsterID，塔皮金币系数0.08>>0.04-->
+				<TowerReplaceItem iTowerId="1007" iReplaceTowerId="2111" fReplaceAgo3TownMoneySharePer="0.0266667"/>	<!--蓝方1塔-->
+				<TowerReplaceItem iTowerId="1008" iReplaceTowerId="2112" fReplaceAgo3TownMoneySharePer="0.0266667"/>	<!--红方1塔-->
+				<TowerReplaceItem iTowerId="1013" iReplaceTowerId="2113" fReplaceAgo3TownMoneySharePer="0.0210527"/>	<!--蓝方2塔-->
+				<TowerReplaceItem iTowerId="1014" iReplaceTowerId="2114" fReplaceAgo3TownMoneySharePer="0.0210527"/>	<!--红方2塔-->
+				<TowerReplaceItem iTowerId="1015" iReplaceTowerId="2115" fReplaceAgo3TownMoneySharePer="0.0164384"/>	<!--蓝方高地塔-->
+				<TowerReplaceItem iTowerId="1016" iReplaceTowerId="2116" fReplaceAgo3TownMoneySharePer="0.0164384"/>	<!--红方高地塔-->
+				<!--神话战场的防御塔替换-->
+				<TowerReplaceItem iTowerId="1807" iReplaceTowerId="2137" fReplaceAgo3TownMoneySharePer="0.0266667"/>	<!--蓝方金币路1塔-->
+				<TowerReplaceItem iTowerId="1808" iReplaceTowerId="2138" fReplaceAgo3TownMoneySharePer="0.0266667"/>	<!--红方金币路1塔-->
+				<TowerReplaceItem iTowerId="1811" iReplaceTowerId="2139" fReplaceAgo3TownMoneySharePer="0.0266667"/>	<!--蓝方中路1塔-->
+				<TowerReplaceItem iTowerId="1812" iReplaceTowerId="2140" fReplaceAgo3TownMoneySharePer="0.0266667"/>	<!--红方中路1塔-->
+				<TowerReplaceItem iTowerId="1809" iReplaceTowerId="2141" fReplaceAgo3TownMoneySharePer="0.0266667"/>	<!--蓝方经验路1塔-->
+				<TowerReplaceItem iTowerId="1810" iReplaceTowerId="2142" fReplaceAgo3TownMoneySharePer="0.0266667"/>	<!--红方经验路1塔-->
+				<TowerReplaceItem iTowerId="1813" iReplaceTowerId="2113" fReplaceAgo3TownMoneySharePer="0.0400001"/>	<!--蓝方2塔-->
+				<TowerReplaceItem iTowerId="1814" iReplaceTowerId="2114" fReplaceAgo3TownMoneySharePer="0.0400001"/>	<!--红方2塔-->
+				<!--勇士/精英/大师/宗师 开启新手优化开关后的防御塔替换，防止出bug  固若金汤机制开启后原来的新手优化防御塔将失效-->
+				<TowerReplaceItem iTowerId="1098" iReplaceTowerId="2115" fReplaceAgo3TownMoneySharePer="0.0164384"/>	<!--蓝方高地塔-->
+				<TowerReplaceItem iTowerId="1099" iReplaceTowerId="2116" fReplaceAgo3TownMoneySharePer="0.0164384"/>	<!--红方高地塔-->
+				<TowerReplaceItem iTowerId="1823" iReplaceTowerId="2113" fReplaceAgo3TownMoneySharePer="0.0210527"/>	<!--蓝方2塔-->
+				<TowerReplaceItem iTowerId="1824" iReplaceTowerId="2114" fReplaceAgo3TownMoneySharePer="0.0210527"/>	<!--红方2塔-->
+				<TowerReplaceItem iTowerId="2120" iReplaceTowerId="2111" fReplaceAgo3TownMoneySharePer="0.0266667"/>	<!--蓝方1塔 1阶段-->
+				<TowerReplaceItem iTowerId="2121" iReplaceTowerId="2112" fReplaceAgo3TownMoneySharePer="0.0266667"/>	<!--红方1塔 1阶段-->
+				<TowerReplaceItem iTowerId="2122" iReplaceTowerId="2111" fReplaceAgo3TownMoneySharePer="0.0266667"/>	<!--蓝方1塔 2阶段-->
+				<TowerReplaceItem iTowerId="2123" iReplaceTowerId="2112" fReplaceAgo3TownMoneySharePer="0.0266667"/>	<!--红方1塔 2阶段-->
+				<TowerReplaceItem iTowerId="2124" iReplaceTowerId="2111" fReplaceAgo3TownMoneySharePer="0.0266667"/>	<!--蓝方1塔 3阶段-->
+				<TowerReplaceItem iTowerId="2125" iReplaceTowerId="2112" fReplaceAgo3TownMoneySharePer="0.0266667"/>	<!--红方1塔 3阶段-->
+			</TowerReplaceMap>
+			<BossRewardSoldiers>
+				<!--每一行配置表示一个特殊士兵，按顺序刷-->
+				<!--2106 甲虫士兵，2107 石头人士兵，2108 蜥蜴士兵，2117 甲虫超级兵，2118 石头人超级兵，2119 蜥蜴超级兵，-->
+				<SSoldier iStartBornWave="1" iEndBornWave="0" iWaveMuti="1" iBaseId="2107" iWaveId="2107" iSeniorId="2107" iSpecialBaseId="2107" iSpecialWaveId="2107" iSpecialSeniorId="2118" iWaveStart="11" iSubBaseType="2" iSubWaveType="3" iSubSeniorIdType="3" iShenGuiSwitch="0" iWaveType="1"/>
+				<SSoldier iStartBornWave="1" iEndBornWave="0" iWaveMuti="1" iBaseId="2106" iWaveId="2106" iSeniorId="2106" iSpecialBaseId="2106" iSpecialWaveId="2106" iSpecialSeniorId="2117" iWaveStart="11" iSubBaseType="2" iSubWaveType="3" iSubSeniorIdType="3" iShenGuiSwitch="0" iWaveType="1"/>
+				<SSoldier iStartBornWave="1" iEndBornWave="0" iWaveMuti="1" iBaseId="2108" iWaveId="2108" iSeniorId="2108" iSpecialBaseId="2108" iSpecialWaveId="2108" iSpecialSeniorId="2119" iWaveStart="11" iSubBaseType="2" iSubWaveType="3" iSubSeniorIdType="3" iShenGuiSwitch="0" iWaveType="1"/>
+			</BossRewardSoldiers>
+			<!--特殊野怪士兵 预加载数量分别增加1个-->
+			<AMonsterCacheReplace>
+				<SMonsterCache iId="2006" iCacheNum="3"/>   <!-- 蜥蜴人  mon_xiyiren_049-->
+				<SMonsterCache iId="2009" iCacheNum="3"/>   <!-- 熊怪  mon_Vampire_049-->
+				<!-- 甲虫  mon_jiachong_049 正常已经配了7个预加载，够用了-->
+			</AMonsterCacheReplace>
+			<!--特殊野怪士兵图标尺寸放大 原尺寸6*6-->
+			<WildIconShowMap Dict="WildIconShow.iMonsterId">
+				<WildIconShow iMonsterId="2106" iWidth="9" iHeight="9" />
+				<WildIconShow iMonsterId="2107" iWidth="9" iHeight="9" />
+				<WildIconShow iMonsterId="2108" iWidth="9" iHeight="9" />
+				<WildIconShow iMonsterId="2117" iWidth="9" iHeight="9" />
+				<WildIconShow iMonsterId="2118" iWidth="9" iHeight="9" />
+				<WildIconShow iMonsterId="2119" iWidth="9" iHeight="9" />
+			</WildIconShowMap>
+		</SeasonRotation>
+	
+	<!--机制12 小河淌水+极速之泉 二合一玩法-->
+		<SeasonRotation iSeasonId="12" sDesc="60132">
+			<!--取消加载不需要的特效资源预加载，留出性能空间，这个资源在首包里要用特殊接口-->
+			<AIgnoreGameRes hashsetsGameResNames="buff_xuanyunmianju_1_add;buff_xuanyunmianju_2_add;buff_xuanyunmianju_3_add;buff_xuanyunmianju_4_add;buff_xuanyunmianju_5_add;buff_juangu_add;buff_fuhu0dun_jinse;buff_shuguangkaijia_add01" />
+			<!--取消加载不需要的特效资源预加载，留出性能空间-->
+			<AMapResDeleteList>
+				<SMapInfoItem iType="1"  sName="PVP049_hedao_jiasu_add"/> 
+				<SMapInfoItem iType="1"  sName="FX_UI_shengui_map_top_add"/> 
+				<SMapInfoItem iType="1"  sName="FX_UI_shengui_map_down_add"/> 
+			</AMapResDeleteList>
+			<!--新增需要的特效资源预加载-->
+			<AMapResAddList>
+				<SMapInfoItem iType="1"  sName="PVP_hedao_jiasu_BattlecChange_add"/>
+				<SMapInfoItem iType="1"  sName="FX_UI_shengui_map_top30s_add"/>
+				<SMapInfoItem iType="1"  sName="FX_UI_shengui_map_down30s_add"/>
+			</AMapResAddList>
+			<WildMonsterReplaceMap>
+				<!--替换双方泉水的攻击技能，替换为极速之泉效果-->
+				<WildMonsterReplaceItem iId="1011" iReplaceId="" iSkillId="30150" iSkillReplaceId="35600"/>
+				<WildMonsterReplaceItem iId="1012" iReplaceId="" iSkillId="30150" iSkillReplaceId="35600"/>
+			</WildMonsterReplaceMap>
+			<SkillMap Dict="SkillItem.iSkillId">
+				<!--替换河道水流召唤物的出生技能，里面有判断对局时长的effect-->
+				<SkillItem iSkillId="31540" iReplaceSkillId="36200"/>
+				<!--替换神龟的出生技能，去掉原神龟出生技能里被击杀后水流的逻辑-->
+				<SkillItem iSkillId="33014" iReplaceSkillId="36018"/>
+			</SkillMap>
+			<!--禁用原来神龟和领主的死亡后特殊复活逻辑然后重新配一下，不禁用特殊复活逻辑，下面对应的刷新配置不会生效-->
+			<WildDeathBornMap hashsetiForbidConfIds="11;12">
+				<!--神龟-->
+				<WildDeathBornConf iConfId="11" iBasicId="20" iStartBorn="1" iStartTime="120000" iRefreshTime="120000" iBornType="10" sBornPara="480000;12"/>
+				<!--领主 iNextBornSearchRandPos为1时，表示从WildRandPosContainer找出和死亡怪的iPathId相同的WildRandPos，用来设置坐标和fRotY朝向-->
+				<WildDeathBornConf iConfId="12" iBasicId="21" iStartBorn="0" iStartTime="117000" iRefreshTime="177000" iShowStartTime="5000" iBornType="11" arrayiWaitTime="1080000;147000" sBornPara="" iNextBornSearchRandPos="1" />
+			</WildDeathBornMap>
+			<!--禁用原来神龟和领主的刷新参数，然后用新配置-->
+			<WildNormalBornMap hashsetiForbidBasicIds="20;21">
+			</WildNormalBornMap>
+			<WildBasicMap>
+				<!-- 神龟 -->
+				<WildBasicConf iBasicId="20" iMonsterId="2003" fPosX="0.4" fPosZ="20.5" fRotY="180" iSubType="3" iUIShow="0" iIconId="20" iPartnerId="0" iReliveCount="" iSkill="" iAutoDeathType="1"  iAutoDeathTime="480000" iStandbyTime="5000" sRandPosIds="5;6" iPreShowId="1" arrayiPreSkillConfIds="18;20;31;32"/>
+				<!-- 领主 -->
+				<WildBasicConf iBasicId="21" iMonsterId="2002" fPosX="0.4" fPosZ="20" fRotY="180" iSubType="4" iUIShow="0" iIconId="30" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" sRandPosIds="7;8" iPreShowId="2" arrayiPreSkillConfIds="19;20;33;34"/>
+			</WildBasicMap>
+		</SeasonRotation>
+
+	<!--机制13 治愈之塔+力量永存 二合一玩法-->
+		<SeasonRotation iSeasonId="13" sDesc="60133">
+			<!--取消加载不需要的特效资源预加载，留出性能空间，通用接口-->
+			<AIgnoreGameRes hashsetsGameResNames="buff_xuanyunmianju_1_add;buff_xuanyunmianju_2_add;buff_xuanyunmianju_3_add;buff_xuanyunmianju_4_add;buff_xuanyunmianju_5_add;buff_juangu_add;buff_fuhu0dun_jinse;buff_shuguangkaijia_add01" />
+			<!--取消加载不需要的特效资源预加载，留出性能空间-->
+			<AMapResDeleteList>
+				<SMapInfoItem iType="1"  sName="supermon_shenguiDefence_add"/> <!--老护盾特效-->
+				<SMapInfoItem iType="1"  sName="mon_xiyiren_hit"/> 
+			</AMapResDeleteList>
+			<!--新增需要的特效资源预加载  特殊神龟的龟甲特效 中/高配 和 极高配-->
+			<AMapResAddList>
+				<SMapInfoItem iType="1"  sName="newtortoise_BattlecChange_Defence_add"/> <!--护盾特效-->
+				<SMapInfoItem iType="1"  sName="newtortoise_BattlecChange_dun3_add"/> <!--中高配龟甲特效-->
+				<SMapInfoItem iType="1"  sName="newtortoise_BattlecChange_dun1_01_add"/> <!--极高配龟甲特效-->
+				<SMapInfoItem iType="1"  sName="newtortoise_BattlecChange_dun1_003_add"/> <!--龟甲特效-->
+				<SMapInfoItem iType="1"  sName="newtortoise_BattlecChange_dun1_004_add"/> <!--龟甲特效-->
+				<SMapInfoItem iType="1"  sName="newtortoise_BattlecChange_dun1_005_add"/> <!--龟甲特效-->
+				<SMapInfoItem iType="1"  sName="newtortoise_BattlecChange_dun1_006_add"/> <!--龟甲特效-->
+			</AMapResAddList>
+			<WildMonsterReplaceMap>
+				<!--替换神龟的MonsterID-->
+				<WildMonsterReplaceItem iId="2003" iReplaceId="2110" iSkillId="" iSkillReplaceId=""/>
+				<!--替换双方泉水的攻击技能，给英雄挂受伤打断回血的buff-->
+				<WildMonsterReplaceItem iId="1011" iReplaceId="" iSkillId="30150" iSkillReplaceId="35606"/>
+				<WildMonsterReplaceItem iId="1012" iReplaceId="" iSkillId="30150" iSkillReplaceId="35606"/>
+			</WildMonsterReplaceMap>
+			<SkillMap Dict="SkillItem.iSkillId">
+				<!--替换1塔出生技能，增加1塔回血技能-->
+				<SkillItem iSkillId="30025" iReplaceSkillId="35309"/>
+				<!--替换神话战场金币路1塔出生技能，增加1塔回血技能-->
+				<SkillItem iSkillId="30093" iReplaceSkillId="35610"/>
+				<!--替换神话战场中路/经验路1塔出生技能，增加1塔回血技能-->
+				<SkillItem iSkillId="30097" iReplaceSkillId="35611"/>
+			</SkillMap>
+		</SeasonRotation>
+
+	<!--机制14 治愈之塔+领主之力 二合一玩法-->
+		<SeasonRotation iSeasonId="14" sDesc="60134">
+			<!--取消加载不需要的特效资源预加载，留出性能空间，通用接口-->
+			<AIgnoreGameRes hashsetsGameResNames="buff_xuanyunmianju_1_add;buff_xuanyunmianju_2_add;buff_xuanyunmianju_3_add;buff_xuanyunmianju_4_add;buff_xuanyunmianju_5_add;buff_juangu_add;buff_fuhu0dun_jinse;buff_shuguangkaijia_add01" />
+			<!--新增需要的特效资源预加载  领主的领主之力特效-->
+			<AMapResAddList>
+				<SMapInfoItem iType="1"  sName="mon_lingzhubuff"/> <!--领主之力特效-->
+			</AMapResAddList>
+			<WildMonsterReplaceMap>
+				<!--替换双方泉水的攻击技能，给英雄挂受伤打断回血的buff-->
+				<WildMonsterReplaceItem iId="1011" iReplaceId="" iSkillId="30150" iSkillReplaceId="35606"/>
+				<WildMonsterReplaceItem iId="1012" iReplaceId="" iSkillId="30150" iSkillReplaceId="35606"/>
+				<!--替换领主的MonsterID-->
+				<WildMonsterReplaceItem iId="2002" iReplaceId="2126" iSkillId="" iSkillReplaceId=""/>
+			</WildMonsterReplaceMap>
+			<SkillMap Dict="SkillItem.iSkillId">
+				<!--替换1塔出生技能，增加1塔回血技能-->
+				<SkillItem iSkillId="30025" iReplaceSkillId="35309"/>
+				<!--替换神话战场金币路1塔出生技能，增加1塔回血技能-->
+				<SkillItem iSkillId="30093" iReplaceSkillId="35610"/>
+				<!--替换神话战场中路/经验路1塔出生技能，增加1塔回血技能-->
+				<SkillItem iSkillId="30097" iReplaceSkillId="35611"/>
+			</SkillMap>
+			<BossRewardMap Dict="BossReward.iMonsterId" iPosBornBossAward="0">
+				<!--友方领主兵monsterID修改，移除了觉醒领主兵里面的领主之力技能-->
+				<BossReward iMonsterId="2010" iReplaceMonsterId="2127"/>
+			</BossRewardMap>
+		</SeasonRotation>
+		
+	<!--机制15 小河淌水+暴风之眼 二合一玩法-->
+		<SeasonRotation iSeasonId="15" sDesc="60136">
+			<!--取消加载不需要的特效资源预加载，留出性能空间，这个资源在首包里要用特殊接口-->
+			<AIgnoreGameRes hashsetsGameResNames="buff_xuanyunmianju_1_add;buff_xuanyunmianju_2_add;buff_xuanyunmianju_3_add;buff_xuanyunmianju_4_add;buff_xuanyunmianju_5_add;buff_juangu_add;buff_fuhu0dun_jinse;buff_shuguangkaijia_add01" />
+			<!--取消加载不需要的特效资源预加载，留出性能空间-->
+			<AMapResDeleteList>
+				<SMapInfoItem iType="1"  sName="PVP049_hedao_jiasu_add"/> 
+				<SMapInfoItem iType="1"  sName="FX_UI_shengui_map_top_add"/> 
+				<SMapInfoItem iType="1"  sName="FX_UI_shengui_map_down_add"/> 
+			</AMapResDeleteList>
+			<!--新增需要的特效资源预加载-->
+			<AMapResAddList>
+				<SMapInfoItem iType="1"  sName="PVP_hedao_jiasu_BattlecChange_add"/>
+				<SMapInfoItem iType="1"  sName="xuanfeng_buff_BattlecChange_add"/>
+				<SMapInfoItem iType="1"  sName="FX_UI_shengui_map_top30s_add"/>
+				<SMapInfoItem iType="1"  sName="FX_UI_shengui_map_down30s_add"/>
+			</AMapResAddList>
+			<!--zhanchang_xuanfeng_buff和zhanchang10_xuanfeng_buff正常飓风之眼特效，在首包，新资源增量未下载完时用这个接口可以暂时使用老资源-->
+			<AlternativeResNameMap Dict="AlternativeResName.sSrcResName">
+                 <AlternativeResName sSrcResName="xuanfeng_buff_BattlecChange_add" sDefaultResName="zhanchang_xuanfeng_buff"/>
+            </AlternativeResNameMap>
+			
+			<SkillMap Dict="SkillItem.iSkillId">
+				<!--替换河道水流召唤物的出生技能，里面有判断对局时长的effect-->
+				<SkillItem iSkillId="31540" iReplaceSkillId="36200"/>
+				<!--替换神龟的出生技能，去掉原神龟出生技能里被击杀后水流的逻辑-->
+				<SkillItem iSkillId="33014" iReplaceSkillId="36018"/>
+				<!--替换4个飓风眼法阵的出生技能-->
+				<SkillItem iSkillId="28065" iReplaceSkillId="36031"/>
+				<SkillItem iSkillId="28066" iReplaceSkillId="36032"/>
+				<SkillItem iSkillId="28067" iReplaceSkillId="36033"/>
+				<SkillItem iSkillId="28068" iReplaceSkillId="36034"/>
+			</SkillMap>
+			<!--禁用原来神龟和领主的死亡后特殊复活逻辑然后重新配一下，不禁用特殊复活逻辑，下面对应的刷新配置不会生效-->
+			<WildDeathBornMap hashsetiForbidConfIds="11;12">
+				<!--神龟-->
+				<WildDeathBornConf iConfId="11" iBasicId="20" iStartBorn="1" iStartTime="120000" iRefreshTime="120000" iBornType="10" sBornPara="480000;12"/>
+				<!--领主 iNextBornSearchRandPos为1时，表示从WildRandPosContainer找出和死亡怪的iPathId相同的WildRandPos，用来设置坐标和fRotY朝向-->
+				<WildDeathBornConf iConfId="12" iBasicId="21" iStartBorn="0" iStartTime="117000" iRefreshTime="177000" iShowStartTime="5000" iBornType="11" arrayiWaitTime="1080000;147000" sBornPara="" iNextBornSearchRandPos="1" />
+			</WildDeathBornMap>
+			<!--禁用原来神龟和领主的刷新参数，然后用新配置-->
+			<WildNormalBornMap hashsetiForbidBasicIds="20;21" Dict="WildItem.iBasicId">
+				<!--4个飓风眼刷新时间修改-->
+				<WildItem iBasicId="11" iRefreshTime="5000"/>
+				<WildItem iBasicId="12" iRefreshTime="5000"/>
+				<WildItem iBasicId="13" iRefreshTime="5000"/>
+				<WildItem iBasicId="14" iRefreshTime="5000"/>
+			</WildNormalBornMap>
+			<WildMonsterReplaceMap>
+				<!--替换4个飓风眼的MonsterID-->
+				<WildMonsterReplaceItem iId="2050" iReplaceId="2102" />
+				<WildMonsterReplaceItem iId="2051" iReplaceId="2103" />
+				<WildMonsterReplaceItem iId="2052" iReplaceId="2104" />
+				<WildMonsterReplaceItem iId="2053" iReplaceId="2105" />
+			</WildMonsterReplaceMap>
+			<WildBasicMap>
+				<!-- 神龟 -->
+				<WildBasicConf iBasicId="20" iMonsterId="2003" fPosX="0.4" fPosZ="20.5" fRotY="180" iSubType="3" iAIType="3" iUIShow="0" iIconId="20" iPartnerId="0" iReliveCount="" iSkill="" iAutoDeathType="1"  iAutoDeathTime="480000" iStandbyTime="5000" sRandPosIds="5;6" iPreShowId="1" arrayiPreSkillConfIds="18;20;31;32"/>
+				<!-- 领主 -->
+				<WildBasicConf iBasicId="21" iMonsterId="2002" fPosX="0.4" fPosZ="20" fRotY="180" iSubType="4" iUIShow="0" iIconId="30" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" sRandPosIds="7;8" iPreShowId="2" arrayiPreSkillConfIds="19;20;33;34"/>
+			</WildBasicMap>
+		</SeasonRotation>
+		
+	<!--机制16 治愈之塔+极速之泉 二合一玩法-->
+		<SeasonRotation iSeasonId="16" sDesc="60137">
+			<!--取消加载不需要的特效资源预加载，留出性能空间，通用接口-->
+			<AIgnoreGameRes hashsetsGameResNames="buff_xuanyunmianju_1_add;buff_xuanyunmianju_2_add;buff_xuanyunmianju_3_add;buff_xuanyunmianju_4_add;buff_xuanyunmianju_5_add;buff_juangu_add;buff_fuhu0dun_jinse;buff_shuguangkaijia_add01" />
+			<WildMonsterReplaceMap>
+				<!--替换双方泉水的攻击技能，给英雄挂受伤打断回血的buff-->
+				<WildMonsterReplaceItem iId="1011" iReplaceId="" iSkillId="30150" iSkillReplaceId="35609"/>
+				<WildMonsterReplaceItem iId="1012" iReplaceId="" iSkillId="30150" iSkillReplaceId="35609"/>
+			</WildMonsterReplaceMap>
+			<SkillMap Dict="SkillItem.iSkillId">
+				<!--替换1塔出生技能，增加1塔回血技能-->
+				<SkillItem iSkillId="30025" iReplaceSkillId="35309"/>
+				<!--替换神话战场金币路1塔出生技能，增加1塔回血技能-->
+				<SkillItem iSkillId="30093" iReplaceSkillId="35610"/>
+				<!--替换神话战场中路/经验路1塔出生技能，增加1塔回血技能-->
+				<SkillItem iSkillId="30097" iReplaceSkillId="35611"/>
+			</SkillMap>
+		</SeasonRotation>
+	
+	<!--机制17 元素之眼-击杀龙龟/领主后刷新4种元素之眼-->
+		<SeasonRotation iSeasonId="17" sDesc="60172">
+			<!--取消加载不需要的特效资源预加载，留出性能空间，通用接口-->
+			<AIgnoreGameRes hashsetsGameResNames="buff_xuanyunmianju_1_add;buff_xuanyunmianju_2_add;buff_xuanyunmianju_3_add;buff_xuanyunmianju_4_add;buff_xuanyunmianju_5_add;buff_juangu_add;buff_fuhu0dun_jinse;buff_shuguangkaijia_add01;zhanchang_xuanfeng_buff;zhanchang10_xuanfeng_buff;zhanchang_xuanfeng_jiasu_add;zhanchang10_xuanfeng_jiasu_add;zhanchang_xuanfeng_off_add" />
+			<!--新增需要的特效资源预加载，每个资源都在OptimizePreCache中配置了最大加载数量-->
+			<AMapResAddList>
+				<!--元素眼场景特效-->
+				<SMapInfoItem iType="1"  sName="zhanchang10_xuanfeng_buff_hong_add"/> 
+				<SMapInfoItem iType="1"  sName="zhanchang10_xuanfeng_buff_lan_add"/>
+				<SMapInfoItem iType="1"  sName="zhanchang10_xuanfeng_buff_lv_add"/>
+				<SMapInfoItem iType="1"  sName="zhanchang10_xuanfeng_buff_zi_add"/>
+				<!--金色特效加载4份，其他1份-->
+				<!--<SMapInfoItem iType="1"  sName="zhanchang10_xuanfeng_buff_huang_add"/> 测服用临时特效，已废弃-->
+				<!--<SMapInfoItem iType="1"  sName="zhanchang10_yuansu_buff_zhaiyue_add"/>-->
+				<SMapInfoItem iType="1"  sName="zhanchang10_yuansu_buff_zhaiyue_02_add"/>
+				<!--小地图特效-->
+				<SMapInfoItem iType="1"  sName="FX_UI_MapElement01_add"/>
+				<SMapInfoItem iType="1"  sName="FX_UI_MapElement02_add"/>
+				<SMapInfoItem iType="1"  sName="FX_UI_MapElement03_add"/>
+				<SMapInfoItem iType="1"  sName="FX_UI_MapElement04_add"/>
+				<SMapInfoItem iType="1"  sName="FX_UI_MapElement05_add"/> <!--金色特效加载4份，其他1份-->
+			</AMapResAddList>
+			<SkillMap Dict="SkillItem.iSkillId">
+				<!--替换4个飓风眼法阵的出生技能-->
+				<SkillItem iSkillId="28065" iReplaceSkillId="36031"/>
+				<SkillItem iSkillId="28066" iReplaceSkillId="36032"/>
+				<SkillItem iSkillId="28067" iReplaceSkillId="36033"/>
+				<SkillItem iSkillId="28068" iReplaceSkillId="36034"/>
+				<!--替换河道水流召唤物的出生技能，每90s刷新一次元素之眼-->
+				<SkillItem iSkillId="31540" iReplaceSkillId="36220"/>
+			</SkillMap>
+
+				<!--禁用原来神龟和领主的刷新参数，然后用新配置-->
+			<WildNormalBornMap hashsetiForbidBasicIds="11;12;13;14">
+				<WildNormalBornConf iBasicId="11" iStartTime="10128" iRefreshTime="5000"/>
+				<WildNormalBornConf iBasicId="12" iStartTime="10194" iRefreshTime="5000"/>
+				<WildNormalBornConf iBasicId="13" iStartTime="10128" iRefreshTime="5000"/>
+				<WildNormalBornConf iBasicId="14" iStartTime="10194" iRefreshTime="5000"/>
+			</WildNormalBornMap>
+			<WildBasicMap>
+				<!--原飓风之眼 小地图显示改为常驻灰色图标，刷新时用UI特效另外配置逻辑显示-->
+				<WildBasicConf iBasicId="11" iMonsterId="2130" fPosX="-12.1" fPosZ="17.4" fRotY="77.6"  iSubType="6" iAIType="6" iUIShow="10" iIconId="33" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime=""/> <!-- 风暴之眼 右上 -->
+				<WildBasicConf iBasicId="12" iMonsterId="2131" fPosX="-12.8" fPosZ="-18.2" fRotY="119.3" iSubType="6" iAIType="6" iUIShow="10" iIconId="33" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime=""/> <!-- 风暴之眼 左上 -->
+				<WildBasicConf iBasicId="13" iMonsterId="2132" fPosX="12.1" fPosZ="-17.4" fRotY="138" iSubType="6" iAIType="6" iUIShow="10" iIconId="33" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime=""/> <!-- 风暴之眼 左下 -->
+				<WildBasicConf iBasicId="14" iMonsterId="2133" fPosX="12.8" fPosZ="18.2" fRotY="59.8" iSubType="6" iAIType="6" iUIShow="10" iIconId="33" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime=""/> <!-- 风暴之眼 右下 -->
+			</WildBasicMap>
+
+		</SeasonRotation>
+
+	<!--（未完成开发）机制18 野怪老虎机-金币蟹、经验蟹、河道小草怪携带老虎机-->
+		<SeasonRotation iSeasonId="18" sDesc="60136">
+			<WildMonsterReplaceMap>
+				<!--替换4个飓风眼的MonsterID-->
+				<WildMonsterReplaceItem iId="2013" iReplaceId="2134" />
+				<WildMonsterReplaceItem iId="2056" iReplaceId="2135" />
+				<WildMonsterReplaceItem iId="2057" iReplaceId="2136" />
+			</WildMonsterReplaceMap>
+		</SeasonRotation>
+		
+	<!--机制19 25年斋月基地玩法 用来触发彩蛋任务和投放活动代币 特殊基地-->
+		<SeasonRotation iSeasonId="19" sDesc="60175">
+			<!--取消加载不需要的特效资源预加载，留出性能空间，通用接口-->
+			<AIgnoreGameRes hashsetsGameResNames="mon_xiyiren_hit" />
+			<!--新增需要的特效资源预加载-->
+			<AMapResAddList>
+				<!--彩蛋表情特效预加载-->
+				<SMapInfoItem iType="1"  sName="FX_UI_ChooseHeroBP_Gameplay_icon1_add"/>
+				<SMapInfoItem iType="1"  sName="FX_UI_ChooseHeroBP_Gameplay_icon2_add"/>
+				<SMapInfoItem iType="1"  sName="FX_UI_ChooseHeroBP_Gameplay_icon5_add"/>
+				<!--斋月播报用特效预加载-->
+				<SMapInfoItem iType="1"  sName="FX_UI_ActivityShow2_Sprite_BG02_Trail_add"/>	<!--拖尾特效 GameResFilter中配置了低配及以下不加载-->
+				<SMapInfoItem iType="1"  sName="Fx_UI_BattleMessage_m_ActivityShow_add"/>	<!--金基地播报特效 GameResFilter中配置了低配及以下不加载-->
+				<SMapInfoItem iType="1"  sName="Fx_UI_BattleMessage_m_ActivityShowPos2_add"/>	<!--彩蛋UI特效 GameResFilter中配置了低配及以下不加载-->
+				<!--斋月爆炸特效-->
+				<SMapInfoItem iType="1"  sName="VictoryDefeat_zhaiyue_effect_01_add"/>	<!--新斋月爆炸特效-->
+				<SMapInfoItem iType="1"  sName="VictoryDefeat_zhaiyue_effect_02_add"/>	<!--新斋月爆炸特效-->
+				<!--新增斋月播报图集预加载-->
+				<SMapInfoItem iType="2"  sName="Atlas_SeasonalRotationGameplay_01_add"/> 	
+			</AMapResAddList>
+			<WildMonsterReplaceMap>
+			</WildMonsterReplaceMap>
+			<TowerResAlternativeMap arraysCheckArt="InBattleDepend_pvpzhaiyue_add">
+				<TowerResAlternativeItem  iKey="10"  sTowerName="ML_zhaiyue_bluehomeTower_low_add" arraysEffectName="VictoryDefeat_zhaiyue_effect_01_add;VictoryDefeat_zhaiyue_effect_02_add" arraysSoundName="Play_mic_base_dead" />
+				<TowerResAlternativeItem  iKey="11"  sTowerName="ML_zhaiyue_bluehomeTower_low_add" arraysEffectName="VictoryDefeat_zhaiyue_effect_01_add;VictoryDefeat_zhaiyue_effect_02_add" arraysSoundName="Play_mic_base_dead" />
+				<TowerResAlternativeItem  iKey="12"  sTowerName="ML_zhaiyue_bluehomeTower_low_add" arraysEffectName="VictoryDefeat_zhaiyue_effect_01_add;VictoryDefeat_zhaiyue_effect_02_add" arraysSoundName="Play_mic_base_dead" />
+				<TowerResAlternativeItem  iKey="13"  sTowerName="ML_zhaiyue_bluehomeTower_add" arraysEffectName="VictoryDefeat_zhaiyue_effect_01_add;VictoryDefeat_zhaiyue_effect_02_add" arraysSoundName="Play_mic_base_dead" />
+				<TowerResAlternativeItem  iKey="14"  sTowerName="ML_zhaiyue_bluehomeTower_high_add" arraysEffectName="VictoryDefeat_zhaiyue_effect_01_add;VictoryDefeat_zhaiyue_effect_02_add" arraysSoundName="Play_mic_base_dead" />
+				<TowerResAlternativeItem  iKey="20"  sTowerName="ML_zhaiyue_redhomeTower_low_add" arraysEffectName="VictoryDefeat_zhaiyue_effect_01_add;VictoryDefeat_zhaiyue_effect_02_add" arraysSoundName="Play_mic_base_dead" />
+				<TowerResAlternativeItem  iKey="21"  sTowerName="ML_zhaiyue_redhomeTower_low_add" arraysEffectName="VictoryDefeat_zhaiyue_effect_01_add;VictoryDefeat_zhaiyue_effect_02_add" arraysSoundName="Play_mic_base_dead" />
+				<TowerResAlternativeItem  iKey="22"  sTowerName="ML_zhaiyue_redhomeTower_low_add" arraysEffectName="VictoryDefeat_zhaiyue_effect_01_add;VictoryDefeat_zhaiyue_effect_02_add" arraysSoundName="Play_mic_base_dead" />
+				<TowerResAlternativeItem  iKey="23"  sTowerName="ML_zhaiyue_redhomeTower_add" arraysEffectName="VictoryDefeat_zhaiyue_effect_01_add;VictoryDefeat_zhaiyue_effect_02_add" arraysSoundName="Play_mic_base_dead" />
+				<TowerResAlternativeItem  iKey="24"  sTowerName="ML_zhaiyue_redhomeTower_high_add" arraysEffectName="VictoryDefeat_zhaiyue_effect_01_add;VictoryDefeat_zhaiyue_effect_02_add" arraysSoundName="Play_mic_base_dead" />
+			</TowerResAlternativeMap>
+			<!--更换斋月彩蛋怪的出生时间，用来触发彩蛋任务1-->
+			<WildNormalBornMap>
+				<WildNormalBornConf iBasicId="90" iStartTime="2000" />
+			</WildNormalBornMap>
+			<SkillMap Dict="SkillItem.iSkillId">
+				<!--替换彩蛋怪出生技能，增加开局特殊播报-->
+				<SkillItem iSkillId="36217" iReplaceSkillId="36231"/>
+			</SkillMap>
+			<SeasonLearnSkill>
+				<!--<LearnSkillItem iId="1" iSkillId="36229" />  彩蛋任务1：地图中心停留5秒-->
+				<!--<LearnSkillItem iId="2" iSkillId="36218" />  彩蛋任务2：发一句特定的话-->
+				<!--<LearnSkillItem iId="3" iSkillId="36223" />  彩蛋任务3：跟至少3个队友一起发特定表情-->
+				<LearnSkillItem iId="4" iSkillId="36236" />  <!--李舜臣判断技能-->
+			</SeasonLearnSkill>
+		</SeasonRotation>
+		
+	<!--机制20 25年斋月基地玩法 用来触发彩蛋任务 普通基地-->
+		<SeasonRotation iSeasonId="20" sDesc="">
+			<!--取消加载不需要的特效资源预加载，留出性能空间，通用接口-->
+			<AIgnoreGameRes hashsetsGameResNames="mon_xiyiren_hit" />
+			<!--新增需要的特效资源预加载-->
+			<AMapResAddList>
+				<!--彩蛋表情特效预加载-->
+				<SMapInfoItem iType="1"  sName="FX_UI_ChooseHeroBP_Gameplay_icon1_add"/>
+				<SMapInfoItem iType="1"  sName="FX_UI_ChooseHeroBP_Gameplay_icon2_add"/>
+				<SMapInfoItem iType="1"  sName="FX_UI_ChooseHeroBP_Gameplay_icon5_add"/>
+				<!--斋月播报用特效预加载-->
+				<SMapInfoItem iType="1"  sName="FX_UI_ActivityShow2_Sprite_BG02_Trail_add"/>	<!--拖尾特效 GameResFilter中配置了低配及以下不加载-->
+				<SMapInfoItem iType="1"  sName="Fx_UI_BattleMessage_m_ActivityShowPos2_add"/>	<!--彩蛋UI特效 GameResFilter中配置了低配及以下不加载-->
+				<!--新增斋月播报图集预加载-->
+				<SMapInfoItem iType="2"  sName="Atlas_SeasonalRotationGameplay_01_add"/> 
+			</AMapResAddList>
+			<WildMonsterReplaceMap>
+			</WildMonsterReplaceMap>
+			<!--更换斋月彩蛋怪的出生时间，用来触发彩蛋任务1-->
+			<WildNormalBornMap>
+				<WildNormalBornConf iBasicId="90" iStartTime="2000" />
+			</WildNormalBornMap>
+		</SeasonRotation>
+
+	<!--机制21 25年as恐龙玩法 替换领主和领主兵-->
+		<SeasonRotation iSeasonId="21" sDesc="60208" arrayiPreloadIndicatorSkills="37228;37220">
+			<!--删除不需要的预加载资源-->
+			<AIgnoreGameRes hashsetsGameResNames="mon_newfallenrider_add;mon_newfallenrider_extlow;mon_newfallenrider_high_add;mon_newfallenrider_low_add" />
+			<!--新增需要的特效资源预加载-->
+			<AMapResAddList>
+				<!--领主特效资源预加载-->
+				<SMapInfoItem iType="1"  sName="newfallenrider_bullet_add"/>
+				<SMapInfoItem iType="1"  sName="newfallenrider_bullet02_add"/>
+				<SMapInfoItem iType="1"  sName="newfallenrider_line_add"/>
+				<SMapInfoItem iType="1"  sName="newfallenrider_run_add"/>
+				<SMapInfoItem iType="1"  sName="newfallenrider_xuli_add"/>
+				<SMapInfoItem iType="1"  sName="newfallenrider_run_hit_add"/>
+				<SMapInfoItem iType="1"  sName="newfallenrider_luodi_fire_add"/>
+				<SMapInfoItem iType="1"  sName="newfallenrider_skill01"/>
+				<SMapInfoItem iType="1"  sName="newfallenrider_skill1_yujing_pvp049_add"/>
+				<SMapInfoItem iType="1"  sName="newfallenrider_skill1_fire_pvp049_add"/>
+				<SMapInfoItem iType="1"  sName="mon_newfallenrider_049_tuowei10_add"/>
+				<SMapInfoItem iType="1"  sName="mon_newfallenrider_049_qishou10_add"/>
+				<SMapInfoItem iType="1"  sName="newfallenrider_skill03_03_pvp049_add"/>
+				<SMapInfoItem iType="1"  sName="newfallenrider_hit02"/>
+				<SMapInfoItem iType="1"  sName="newfallenrider_gg"/>
+				<SMapInfoItem iType="1"  sName="fallenrider_yj"/>
+				<SMapInfoItem iType="1"  sName="newfallenrider_skill02"/>
+				<SMapInfoItem iType="1"  sName="newfallenrider_skill02_kong_add"/>
+				<SMapInfoItem iType="1"  sName="newfallenrider_hit"/>
+				<SMapInfoItem iType="1"  sName="newfallenrider_attack01"/>
+				<SMapInfoItem iType="1"  sName="newfallenrider_attack02"/>
+				<SMapInfoItem iType="1"  sName="newfallenrider_attack03_add"/>
+				<SMapInfoItem iType="1"  sName="newfallenrider_attack04_add"/>
+				<SMapInfoItem iType="1"  sName="mon_newfallenrider_049_hit10_add"/>
+				<SMapInfoItem iType="1"  sName="mon_newfallenrider_049_ci10_add"/>		
+				<SMapInfoItem iType="1"  sName="mon_newfallenrider_049_xuli10_add"/>		
+				<SMapInfoItem iType="0"  sName="new_monster2025_AS"/>
+				<SMapInfoItem iType="0"  sName="new_monster2025AS_sfx"/>
+				<SMapInfoItem iType="0"  sName="Add_monster"/>				
+				<SMapInfoItem iType="1"  sName="Tower_attackforbid"/>
+                <SMapInfoItem iType="1"  sName="mon_newfallenrider_2025AS_pugong_add"/>
+                <SMapInfoItem iType="1"  sName="mon_newfallenrider_2025AS_pugong_hit_add"/>
+				<SMapInfoItem iType="1"  sName="mon_new_danke_2025AS_add"/>
+				<SMapInfoItem iType="1"  sName="FX_UI_LordLifebar2_add"/>
+				<SMapInfoItem iType="1"  sName="mon_newfallenrider_2025AS_siwang_add"/>
+				<SMapInfoItem iType="1"  sName="mon_newfallenrider_2025AS_chusheng_add"/>	
+				<SMapInfoItem iType="1"  sName="mon_newfallenrider_2025AS_paidi_add"/>	
+				<SMapInfoItem iType="1"  sName="mon_PatrolTurtle_new_yj02_2025AS_add"/>
+				<SMapInfoItem iType="1"  sName="newfallenrider_zidan_add"/>	
+				<SMapInfoItem iType="1"  sName="mon_newfallenrider_2025AS_zidan_hit_add"/>
+				<SMapInfoItem iType="1" iMapid="11" sName="mon_newfallenrider_2025AS_zhuangzhi_add"/>
+				<SMapInfoItem iType="1"  sName="mon_newfallenrider_2025AS_yujing_add"/>
+				<SMapInfoItem iType="6"  sName="5249"/>
+				<SMapInfoItem iType="1"  sName="mon_lingzhu_2025AS_ui01_add"/>
+				<SMapInfoItem iType="1"  sName="mon_lingzhu_2025AS_ui02_add"/>
+				<SMapInfoItem iType="1"  sName="mon_lingzhu_2025AS_ui03_add"/>
+				<SMapInfoItem iType="1"  sName="mon_newfallenrider_2025AS_chongneng_ui_add"/>
+				<SMapInfoItem iType="1" iMapid="11" sName="mon_new_dankexiaoshi_2025AS_add"/>
+				<SMapInfoItem iType="1"  sName="mon_lingzhu_2025AS_ui05_add"/>
+				<SMapInfoItem iType="1" iMapid="11" sName="mon_newfallenrider_2025AS_yidongluodi_add"/>
+				<SMapInfoItem iType="1"  sName="mon_new_dankechuxian_2025AS_add"/>
+				<SMapInfoItem iType="3"  sName="Atlas_Map2025AS_BandEffect_add"/>
+			</AMapResAddList>
+			<AMonsterCacheAdd>
+				<SMonsterCache iId="2200" iCacheNum="1"/>
+				<SMonsterCache iId="2201" iCacheNum="1"/>		
+			</AMonsterCacheAdd>
+			<AMonsterCacheReplace>
+				<SMonsterCache iId="2200" iCacheNum="1"/>	 <!-- 领主  mon_newfallenrider-->
+				<SMonsterCache iId="2201" iCacheNum="1" iIsSpecialBossSoldier="1"/>
+				<SMonsterCache iId="2011" iCacheNum="4"/>
+			</AMonsterCacheReplace>
+			<!--删除对应monsterID的模型及对应资源，优化用-->
+			<AMonsterCacheDelete>
+				<SMonsterCache iId="2002" iCacheNum="1"/>	
+				<SMonsterCache iId="2010" iCacheNum="1"/>	
+			</AMonsterCacheDelete> 
+			<BossRewardMap Dict="BossReward.iMonsterId" iPosBornBossAward="0">
+				<!--友方领主兵monsterID修改，替换为投掷领主-->
+				<BossReward iMonsterId="2010" iReplaceMonsterId="2201"/>
+			</BossRewardMap>
+			<WildMonsterReplaceMap>
+				<!--替换野怪-->
+				<WildMonsterReplaceItem iId="2002" iReplaceId="2200" />
+				<WildMonsterReplaceItem iId="2011" iReplaceId="2202" />	
+				<WildMonsterReplaceItem iId="2056" iReplaceId="2206" />	
+				<WildMonsterReplaceItem iId="2057" iReplaceId="2207" />	
+			</WildMonsterReplaceMap>
+			<SkillMap Dict="SkillItem.iSkillId">
+				<!--替换翼龙领主的攻击技能-->
+				<SkillItem iSkillId="31100" iReplaceSkillId="37262"/>
+			</SkillMap>
+			<WildNormalBornMap>
+			</WildNormalBornMap>
+			<SeasonLearnSkill>
+				<LearnSkillItem iId="1" iSkillId="37350" />  <!--打断召唤侦查草-->
+			</SeasonLearnSkill>
+			<WildBasicMap>
+				<!-- 领主 -->
+				<WildBasicConf iBasicId="21" iMonsterId="2002" fPosX="0.4" fPosZ="20" fRotY="180" iSubType="4" iAIType="4" iUIShow="0" iIconId="30" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" sRandPosIds="9;10" iPreShowId="2" arrayiPreSkillConfIds="19;20;43;54;55;56;57"/><!-- 领主 -->
+				<WildBasicConf iBasicId="1" iMonsterId="2005" fPosX="-13.83" fPosZ="11.1" fRotY="185" fRotX="0" fRotZ="" iSubType="2" iAIType="2" iUIShow="0" iIconId="1" iPartnerId="1" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPreShowId="3" arrayiPreSkillConfIds="3;6;7;25;26;50" iCamp="1" /><!-- 紫Buff1 -->
+				<WildBasicConf iBasicId="3" iMonsterId="2005" fPosX="13.83" fPosZ="-11.1" fRotY="-5" iSubType="2" iAIType="2" iUIShow="0" iIconId="3" iPartnerId="2" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPreShowId="3" arrayiPreSkillConfIds="5;8;9;27;28;51" iCamp="2" /><!-- 紫Buff2 -->
+			</WildBasicMap>
+			<!--修改在特定地图下的对应怪物ID模型的缩放倍率-->
+			<SoldierScaleReplaceMap>
+        		<SoldierScaleReplace iSoliderID="2201" iAlternativeId="99983" fScale="0.75" />
+				<SoldierScaleReplace iSoliderID="2200" iAlternativeId="99983" fScale="0.85" />
+            </SoldierScaleReplaceMap>
+			
+		</SeasonRotation>
+	
+	<!--机制22 25年9周年彩蛋活动 -->	
+		<SeasonRotation iSeasonId="22" iAlternativeId="99970" sDesc="">
+		<!--彩蛋数据
+			iEnterSkill:进入技能 iExitSkill:退出技能 iTriggerSkill:播飞特效技能 iMonsterSkill:地图怪物技能 iNotBattleTime:非战斗状态多久后检测 iAfterBattleStartTime:战斗开始多久后才触发
+			iDelayTriggerTime:满足条件后多久触发子弹 iDelayMonsterTime:子弹飞行时间 iNextShowTime:特效播放多久后开始下次触发 iEnterRadius:触发半径 iExitRadius:结束触发半径
+			-->
+			<NinthAnniversaryEasterEggsData iAfterBattleStartTime="15000" iEnterSkill="36302" iExitSkill="36303" iTriggerSkill="36301" iMonsterSkill="36300" iNotBattleTime="5000" iDelayTriggerTime="2670" iDelayMonsterTime="1000" iNextShowTime="300000" iEnterRadius="5" iExitRadius="6" iCheckInterval="330" 
+											hashsetiAddEmojis="40200;40311;40204;40346;40201;40684;40686"/>
+			<AMapResAddList>
+				<!--9周年彩蛋特效预加载-->
+				<SMapInfoItem iType="1"  sName="Mon_Fx_9th_FireBoy_buff_add"/>
+				<SMapInfoItem iType="1"  sName="Mon_Fx_9th_FireBoy_chufa_add"/>
+				<SMapInfoItem iType="1"  sName="Mon_Fx_9th_FireBoy_zidan_add"/>
+				<SMapInfoItem iType="1"  sName="Mon_Fx_9th_FireBoy_LastBoom_add"/>
+				<SMapInfoItem iType="0"  sName="UI_9th_Fireboy"/>
+			</AMapResAddList>
+			<WildMonsterReplaceMap>
+				<!--替换野怪-->
+				<WildMonsterReplaceItem iId="2002" iReplaceId="2220" />
+				<WildMonsterReplaceItem iId="2003" iReplaceId="2221" />	
+				<WildMonsterReplaceItem iId="2004" iReplaceId="2222" />	
+				<WildMonsterReplaceItem iId="2005" iReplaceId="2223" />	
+				<WildMonsterReplaceItem iId="2006" iReplaceId="2224" />
+				<WildMonsterReplaceItem iId="2008" iReplaceId="2225" />
+				<WildMonsterReplaceItem iId="2009" iReplaceId="2226" />	
+				<WildMonsterReplaceItem iId="2011" iReplaceId="2227" />	
+				<WildMonsterReplaceItem iId="2012" iReplaceId="2228" />	
+				<WildMonsterReplaceItem iId="2013" iReplaceId="2229" />	
+				<WildMonsterReplaceItem iId="2056" iReplaceId="2230" />	
+				<WildMonsterReplaceItem iId="2057" iReplaceId="2231" />	
+				<WildMonsterReplaceItem iId="2059" iReplaceId="2232" />	
+			</WildMonsterReplaceMap>
+		</SeasonRotation>
+
+			<!--机制23 26年斋月黄金神龟 -->	
+		<SeasonRotation iSeasonId="23"  sDesc="60288">
+			<!--替换神龟出生提示 -->	
+			<KillTipReplace iMsgId="26064" iShowMessageId="60289" iLableType="1" sBGAtals="Atlas_BattleGround" sBGResName="Battle_GoldenTurtle_BG" />
+			<KillTipReplace iMsgId="48975" iShowMessageId="60290" iLableType="1" sBGAtals="Atlas_BattleGround" sBGResName="Battle_GoldenTurtle_BG" />			
+			<SkillMap Dict="SkillItem.iSkillId">
+				<!--替换神龟的出生技能-->
+				<SkillItem iSkillId="33014" iReplaceSkillId="36400"/>
+			</SkillMap>
+			<AMapResAddList>
+				<!--特效资源预加载-->
+				<SMapInfoItem iType="1"  sName="newtortoise_zhaiyue_jinbi_bullet_add"/>
+				<SMapInfoItem iType="1"  sName="newtortoise_zhaiyue_jinbi_end02_add"/>
+				<SMapInfoItem iType="1"  sName="effect_turtle_jinbi_bullet02_add"/>
+				<SMapInfoItem iType="1"  sName="newtortoise_zhaiyue_shell_add"/>
+				<SMapInfoItem iType="1"  sName="newtortoise_zhaiyue_jinbi_loop_add"/>
+				<SMapInfoItem iType="1"  sName="newtortoise_zhaiyue_shell_break_add"/>
+				<SMapInfoItem iType="1"  sName="newtortoise_zhaiyue_shell_break02_add"/>
+				<SMapInfoItem iType="1"  sName="newtortoise_zhaiyue_jinbi_bullet_add"/>
+				<SMapInfoItem iType="1"  sName="newtortoise_zhaiyue_jinbi_hit_add"/>
+				<SMapInfoItem iType="0"  sName="ST_Coin"/>
+			</AMapResAddList>
+		</SeasonRotation>
+
+		<!--机制ID最多到999，之后被next玩法占用，使用前和程序确认-->
+		<!--机制24 26年as -->	
+		<SeasonRotation iSeasonId="24"  sDesc="">
+			<SeasonLearnSkill>
+				<LearnSkillItem iId="1" iSkillId="37947" /> <!--as任务计数-->
+			</SeasonLearnSkill>
+			<TriggerSkillConf iBitMark="0"  iTowerDeadSkill="37958" iTeamGoldEveryThreshold="5000" iTeamEconomySkill="37959" iFristLongDeadSkill="37951" />
+			
+			<AMonsterRandomBorn iId="0" >
+             <SRandomBornPos iCenterX="-546" iCenterY="-3619" iRadius="100"/>
+             <SRandomBornPos iCenterX="-565" iCenterY="-163" iRadius="100"/>
+             <SRandomBornPos iCenterX="-662" iCenterY="3564" iRadius="100"/>
+            </AMonsterRandomBorn>
+            <AMonsterRandomBorn iId="1" >
+             <SRandomBornPos iCenterX="681" iCenterY="-3560" iRadius="100"/>
+             <SRandomBornPos iCenterX="381" iCenterY="168" iRadius="100"/>
+             <SRandomBornPos iCenterX="227" iCenterY="3587" iRadius="100"/>
+            </AMonsterRandomBorn>
+
+			<SkillMap Dict="SkillItem.iSkillId">
+				<SkillItem iSkillId="30109" iReplaceSkillId="37954"/>
+			</SkillMap>
+
+			<SeasonBuffReward Dict="BuffRewardItem.iId">
+        		 <BuffRewardItem iId="33020" iBuffId="37952"/>
+				 <BuffRewardItem iId="33060" iBuffId="37960"/>
+    		</SeasonBuffReward>
+
+			<AMapResAddList>
+				<!--领主特效资源预加载-->
+				<SMapInfoItem iType="1"  sName="monster_pvp2026AS_baoxiang_bullet_add"/>
+				<SMapInfoItem iType="1"  sName="monster_pvp2026AS_baoxiang_fire_add"/>
+				<SMapInfoItem iType="1"  sName="monster_pvp2026AS_daibi_keep_add"/>
+			</AMapResAddList>
+		</SeasonRotation>
+
+
+		<!--机制25 十周年彩蛋 -->	
+			<SeasonRotation iSeasonId="25"  sDesc="60280">
+				<!--十周年彩蛋配置
+				iAfterBattleStartTime:战场开始多长时间,开始彩蛋逻辑
+				iCheckInterval:彩蛋逻辑的检测频率
+				iScanRadius:寻找目标范围
+				iPerformDuration:表演时长cd
+				iMaxRecallStartTime:回城多久后就不计入目标-->
+			<TenthAnniversaryEasterEggsData  iAfterBattleStartTime="1000"  iCheckInterval="66"  iScanRadius="8" iPerformDuration="10000"  iMaxRecallStartTime="5000"  iSkill2Delay="2000" iSkill2Id="38301"  iSkill3Id="38302" iMaxDis="8"/>
+			
+			<AMapResAddList>	
+			<!--彩蛋特效预加载-->
+				<SMapInfoItem iType="1"  sName="Mon_Fx_10th_boom_add"/>
+				<SMapInfoItem iType="1"  sName="Mon_Fx_10th_chufa_add"/>
+				<SMapInfoItem iType="1"  sName="Mon_Fx_10th_zidan_add"/>
+				<SMapInfoItem iType="0"  sName="UI_10th_Egg"/>
+			</AMapResAddList>
+		</SeasonRotation>	
+
+
+		<!--机制26 朋友节盲盒彩蛋 -->	
+			<SeasonRotation iSeasonId="26"  sDesc="60281"  iLimitDescNum="3" >
+			<AMapResAddList>	
+			<!--彩蛋特效预加载-->
+			<SMapInfoItem iType="1" sName="2026Friendship_bullet_add"/>
+			<SMapInfoItem iType="1" sName="2026Friendship_bullet_hit_add"/>			
+			<SMapInfoItem iType="1" sName="2026Friendship_negative_01_add"/>
+			<SMapInfoItem iType="1" sName="2026Friendship_negative_02_add"/>
+			<SMapInfoItem iType="1" sName="2026Friendship_negative_03_add"/>
+			<SMapInfoItem iType="1" sName="2026Friendship_positive_01_add"/>
+			<SMapInfoItem iType="1" sName="2026Friendship_positive_02_add"/>
+			<SMapInfoItem iType="1" sName="2026Friendship_gold_10_add"/>
+			<SMapInfoItem iType="1" sName="2026Friendship_SpecialEgg_01_add"/>
+		    <SMapInfoItem iType="0" sName="Friendship2026"/>			
+			</AMapResAddList>			
+        <!-- 朋友节盲盒，播放表情时触发（）
+             iTargetRange: 队友范围，实际距离乘以100,2.1就填 210
+             iCasterCD:送礼物CD，单位毫秒
+             iReceiverCD : 接受礼物CD，单位毫秒
+             iAllowTargetInBattle: 战斗状态能否接受礼物，0或不配置不可以、 1可以
+              -->
+                <BlindBoxGiftActivityData iTargetRange="800" iCasterCD="0" iReceiverCD="10000" iAllowTargetInBattle="0">
+            <!-- 盲盒礼物配置
+                 iSkillId:技能ID,对选中的目标施放技能
+                 iWeight:随机权重，0为不触发
+                 iReceiverBattleLimit:接收方最多可以接受这个礼物多少次，0为不限制
+                 iCampBattleLimit:同阵营最多可以送这个礼物多少次，0为不限制
+                 iGlobalBattleLimit:整个对局可以触发这个礼物多少次，0为不限制
+                 iCondition:子条件满足类型：0 全部满足，1满足一个即可
+            -->
+               <BlindBoxGiftItem iSkillId="38310" iWeight="16" iReceiverBattleLimit="" iCampBattleLimit="" iGlobalBattleLimit="0" iCondition=""/>
+               <!-- 趣味彩蛋1，权重16，全部候选可用时16% -->
+               <BlindBoxGiftItem iSkillId="38320" iWeight="16" iReceiverBattleLimit="" iCampBattleLimit="" iGlobalBattleLimit="0" iCondition=""/>
+               <!-- 趣味彩蛋2，权重16，全部候选可用时16% -->
+               <BlindBoxGiftItem iSkillId="38330" iWeight="16" iReceiverBattleLimit="" iCampBattleLimit="" iGlobalBattleLimit="0" iCondition=""/>
+               <!-- 趣味彩蛋3，权重16，全部候选可用时16% -->
+               <BlindBoxGiftItem iSkillId="38350" iWeight="13" iReceiverBattleLimit="" iCampBattleLimit="" iGlobalBattleLimit="0" iCondition=""/>
+               <!-- 积极彩蛋1，权重13，全部候选可用时13% -->
+               <BlindBoxGiftItem iSkillId="38360" iWeight="13" iReceiverBattleLimit="" iCampBattleLimit="" iGlobalBattleLimit="0" iCondition=""/>
+               <!-- 积极彩蛋2，权重13，全部候选可用时13% -->
+               <BlindBoxGiftItem iSkillId="38380" iWeight="7" iReceiverBattleLimit="" iCampBattleLimit="1" iGlobalBattleLimit="2" iCondition=""/>
+               <!-- 金币彩蛋+10，权重7，全部候选可用时7%，每个队伍只触发一次，全局最多触发2次 -->
+
+            <!-- 可选项，仅在特定条件下触发，待扩展
+            iConditionType : 条件类型 1:目标队友死亡-击杀数
+            iCompareType : 比较类型 0：等于、1不等于、2大于、3大于等于、4小于、5小于等于
+            iCompareValue: 比较值，比如比较类型2，则 值 > 比较值 则该条件满足
+            -->			   
+               <BlindBoxGiftItem iSkillId="38390" iWeight="1000" iReceiverBattleLimit="1" iCampBattleLimit="0" iGlobalBattleLimit="0" iCondition="0">
+               <!-- 特殊彩蛋1，权重1000，全部候选可用时19%，死亡减去击杀大于7才能触发 -->
+			       <BlindBoxGiftCondition iConditionType="1" iCompareType="2" iCompareValue="7"/>
+					</BlindBoxGiftItem>   
+
+
+            </BlindBoxGiftActivityData>
+		</SeasonRotation>
+
+
+	</ASeasonRotationConfig>
+<SkillDamageConf iSkillId="1730;220;820;2020;2030;4210;7427;7417;8532;12160;930" fSkillDmgRate="57888.9" iSyncSkillBytes="1"></SkillDamageConf>
+</root>

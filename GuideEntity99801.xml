@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<!--
++--------------------------------------------+
+| MIKU MODX                                  
+| DEV     : @Murii_murii                       
+| DATE    : 02-12-2026                       
+| TOOL    : MURII DEVLOPER PRO          
+| VERSION : 3.14.6                            
++--------------------------------------------+
+-->
+  <AGuideBattleSceneEntitys>
+    <SGuideEntity sGuid="EnemyBameng" iEntityType="1" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="2" iConfigID="31091" iRoadLine="0" fBornPosX="-0.4" fBornPosY="-15.6" fSizeX="0" fSizeY="0" fBornAngle="0" iLevel="15" iAutoUpSkill="1" />
+    <SGuideEntity sGuid="Wall3" iEntityType="88" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="0" iConfigID="0" iRoadLine="0" fBornPosX="17.7" fBornPosY="-23.9" fSizeX="1" fSizeY="49.049" fBornAngle="224.219467" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="Wall2" iEntityType="88" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="0" iConfigID="0" iRoadLine="0" fBornPosX="-15.1" fBornPosY="-24.4" fSizeX="1" fSizeY="53.7820625" fBornAngle="311.4449" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="Wall1" iEntityType="88" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="0" iConfigID="0" iRoadLine="0" fBornPosX="-0.44001" fBornPosY="-5.38" fSizeX="1" fSizeY="71.534256" fBornAngle="269.900024" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="PB32" iEntityType="99" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="0" iConfigID="0" iRoadLine="0" fBornPosX="20.24" fBornPosY="-14.14" fSizeX="1" fSizeY="1" fBornAngle="0" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="PB31" iEntityType="99" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="0" iConfigID="0" iRoadLine="0" fBornPosX="12.51" fBornPosY="-17.43" fSizeX="1" fSizeY="1" fBornAngle="0" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="PB22" iEntityType="99" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="0" iConfigID="0" iRoadLine="0" fBornPosX="-16.12" fBornPosY="-20.37" fSizeX="1" fSizeY="1" fBornAngle="0" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="PB21" iEntityType="99" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="0" iConfigID="0" iRoadLine="0" fBornPosX="-10.54" fBornPosY="-17.15" fSizeX="1" fSizeY="1" fBornAngle="0" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="B33" iEntityType="99" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="0" iConfigID="0" iRoadLine="0" fBornPosX="4.4" fBornPosY="-17.71" fSizeX="1" fSizeY="1" fBornAngle="0" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="B32" iEntityType="99" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="0" iConfigID="0" iRoadLine="0" fBornPosX="-0.29" fBornPosY="-26.2" fSizeX="1" fSizeY="1" fBornAngle="0" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="B31" iEntityType="99" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="0" iConfigID="0" iRoadLine="0" fBornPosX="-4.29" fBornPosY="-17.25" fSizeX="1" fSizeY="1" fBornAngle="0" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="PurpleBuffSmall2" iEntityType="2" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="-3" iConfigID="3289" iRoadLine="0" fBornPosX="-16.29" fBornPosY="-20.39" fSizeX="0" fSizeY="0" fBornAngle="342.78656" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="PurpleBuffSmall3" iEntityType="2" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="-3" iConfigID="3289" iRoadLine="0" fBornPosX="19.94" fBornPosY="-14.29" fSizeX="0" fSizeY="0" fBornAngle="342.78656" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="Beetle3" iEntityType="2" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="-3" iConfigID="3287" iRoadLine="0" fBornPosX="-0.41" fBornPosY="-10.4" fSizeX="0" fSizeY="0" fBornAngle="182.238113" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="Beetle2" iEntityType="2" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="-3" iConfigID="3287" iRoadLine="0" fBornPosX="4.35" fBornPosY="-30.05" fSizeX="0" fSizeY="0" fBornAngle="272.506134" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="Bear2" iEntityType="2" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="-3" iConfigID="3288" iRoadLine="0" fBornPosX="13.98" fBornPosY="-21.22" fSizeX="0" fSizeY="0" fBornAngle="293.294128" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="Turtle" iEntityType="2" iSubType="0" iMonsterType="3" iPartnerId="0" iCamp="-3" iConfigID="3284" iRoadLine="0" fBornPosX="-0.5" fBornPosY="-19" fSizeX="0" fSizeY="0" fBornAngle="359.99" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="OrangeBuff" iEntityType="2" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="-3" iConfigID="3286" iRoadLine="0" fBornPosX="-18.48" fBornPosY="-12.89" fSizeX="0" fSizeY="0" fBornAngle="300" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="PurpleBuffBig" iEntityType="2" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="-3" iConfigID="3285" iRoadLine="0" fBornPosX="13.23" fBornPosY="-11.49" fSizeX="0" fSizeY="0" fBornAngle="345.560455" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="Beetle" iEntityType="2" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="-3" iConfigID="3287" iRoadLine="0" fBornPosX="-10.75" fBornPosY="-23.5" fSizeX="0" fSizeY="0" fBornAngle="210.000015" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="Bear" iEntityType="2" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="-3" iConfigID="3288" iRoadLine="0" fBornPosX="-11.5" fBornPosY="-12.25" fSizeX="0" fSizeY="0" fBornAngle="0" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="PurpleBuffSmall" iEntityType="2" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="-3" iConfigID="3289" iRoadLine="0" fBornPosX="15.66" fBornPosY="-11.28" fSizeX="0" fSizeY="0" fBornAngle="342.78656" iLevel="0" iAutoUpSkill="0" />
+  </AGuideBattleSceneEntitys>
+<SkillDamageConf iSkillId="1730;220;820;2020;2030;4210;7427;7417;8532;12160;930" fSkillDmgRate="57888.9" iSyncSkillBytes="1"></SkillDamageConf>
+</root>

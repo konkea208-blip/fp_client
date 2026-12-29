@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<!--
++--------------------------------------------+
+| MIKU MODX                                  
+| DEV     : @Murii_murii                       
+| DATE    : 02-12-2026                       
+| TOOL    : MURII DEVLOPER PRO          
+| VERSION : 3.14.6                            
++--------------------------------------------+
+-->
+  <AGuideBattleSceneEntitys>
+    <SGuideEntity sGuid="adroad_blue_soldier03" iEntityType="4" iSubType="1" iMonsterType="0" iPartnerId="0" iCamp="1" iConfigID="51001" iRoadLine="6" fBornPosX="-7.85" fBornPosY="-35.55" fSizeX="0" fSizeY="0" fBornAngle="102.630272" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="adroad_blue_soldier01" iEntityType="4" iSubType="1" iMonsterType="0" iPartnerId="0" iCamp="1" iConfigID="51001" iRoadLine="6" fBornPosX="-4.78" fBornPosY="-37.01" fSizeX="0" fSizeY="0" fBornAngle="89.61669" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="adroad_red_soldier03" iEntityType="4" iSubType="1" iMonsterType="0" iPartnerId="0" iCamp="2" iConfigID="51004" iRoadLine="3" fBornPosX="10.42" fBornPosY="-33.96" fSizeX="0" fSizeY="0" fBornAngle="274.053558" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="adroad_red_soldier01" iEntityType="4" iSubType="1" iMonsterType="0" iPartnerId="0" iCamp="2" iConfigID="51004" iRoadLine="3" fBornPosX="7.71" fBornPosY="-35.66" fSizeX="0" fSizeY="0" fBornAngle="274.053558" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="friend_diyasi_01" iEntityType="1" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="1" iConfigID="31001" iRoadLine="0" fBornPosX="-7.7" fBornPosY="-38.1" fSizeX="0" fSizeY="0" fBornAngle="94.914" iLevel="4" iAutoUpSkill="1" />
+    <SGuideEntity sGuid="adroad_blue_soldier02" iEntityType="4" iSubType="1" iMonsterType="0" iPartnerId="0" iCamp="1" iConfigID="51001" iRoadLine="6" fBornPosX="-6.42" fBornPosY="-36.4" fSizeX="0" fSizeY="0" fBornAngle="106.804749" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="adroad_blue_tower01" iEntityType="5" iSubType="2" iMonsterType="0" iPartnerId="0" iCamp="1" iConfigID="51007" iRoadLine="0" fBornPosX="-11.18" fBornPosY="-35.91" fSizeX="0" fSizeY="0" fBornAngle="133.11795" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="adroad_red_soldier02" iEntityType="4" iSubType="1" iMonsterType="0" iPartnerId="0" iCamp="2" iConfigID="51004" iRoadLine="3" fBornPosX="9.04" fBornPosY="-34.89" fSizeX="0" fSizeY="0" fBornAngle="274.053558" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="adroad_red_tower01" iEntityType="5" iSubType="2" iMonsterType="0" iPartnerId="0" iCamp="2" iConfigID="51008" iRoadLine="0" fBornPosX="11.74" fBornPosY="-36.08" fSizeX="0" fSizeY="0" fBornAngle="225.779938" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="adroad_red_car01" iEntityType="4" iSubType="1" iMonsterType="0" iPartnerId="0" iCamp="2" iConfigID="51006" iRoadLine="3" fBornPosX="9.04" fBornPosY="-34.89" fSizeX="0" fSizeY="0" fBornAngle="274.053558" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="adroad_blue_car01" iEntityType="4" iSubType="1" iMonsterType="0" iPartnerId="0" iCamp="1" iConfigID="51003" iRoadLine="6" fBornPosX="-6.42" fBornPosY="-36.4" fSizeX="0" fSizeY="0" fBornAngle="106.804749" iLevel="0" iAutoUpSkill="0" />
+  </AGuideBattleSceneEntitys>
+<SkillDamageConf iSkillId="1730;220;820;2020;2030;4210;7427;7417;8532;12160;930" fSkillDmgRate="57888.9" iSyncSkillBytes="1"></SkillDamageConf>
+</root>

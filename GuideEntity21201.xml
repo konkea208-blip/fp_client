@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<!--
++--------------------------------------------+
+| MIKU MODX                                  
+| DEV     : @Murii_murii                       
+| DATE    : 02-12-2026                       
+| TOOL    : MURII DEVLOPER PRO          
+| VERSION : 3.14.6                            
++--------------------------------------------+
+-->
+  <AGuideBattleSceneEntitys>
+    <SGuideEntity sGuid="BlueTower2" iEntityType="5" iSubType="1" iMonsterType="0" iPartnerId="0" iCamp="1" iConfigID="3005" iRoadLine="0" fBornPosX="-26.326" fBornPosY="-21.538" fBornAngle="134.999969" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="FriendSnow1" iEntityType="1" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="1" iConfigID="31064" iRoadLine="0" fBornPosX="-9.9" fBornPosY="-28" fBornAngle="180.000061" iLevel="2" iAutoUpSkill="1" />
+    <SGuideEntity sGuid="BlueTower1" iEntityType="5" iSubType="1" iMonsterType="0" iPartnerId="0" iCamp="1" iConfigID="3005" iRoadLine="0" fBornPosX="-21.11" fBornPosY="-35.99" fBornAngle="134.999969" iLevel="0" iAutoUpSkill="0" />
+    <SGuideEntity sGuid="EnemyBameng2" iEntityType="1" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="2" iConfigID="31061" iRoadLine="0" fBornPosX="1.76" fBornPosY="-37.95" fBornAngle="90" iLevel="1" iAutoUpSkill="1" />
+    <SGuideEntity sGuid="FriendLayla1" iEntityType="1" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="1" iConfigID="31063" iRoadLine="0" fBornPosX="-4.25" fBornPosY="-38" fBornAngle="90" iLevel="1" iAutoUpSkill="1" />
+    <SGuideEntity sGuid="EnemyBamengShow1" iEntityType="1" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="2" iConfigID="31062" iRoadLine="0" fBornPosX="-2.25" fBornPosY="-37" fBornAngle="90" iLevel="1" iAutoUpSkill="1" />
+    <SGuideEntity sGuid="EnemyBamengShow2" iEntityType="1" iSubType="0" iMonsterType="0" iPartnerId="0" iCamp="2" iConfigID="31065" iRoadLine="0" fBornPosX="-0.25" fBornPosY="-38" fBornAngle="90" iLevel="1" iAutoUpSkill="1" />
+  </AGuideBattleSceneEntitys>
+<SkillDamageConf iSkillId="1730;220;820;2020;2030;4210;7427;7417;8532;12160;930" fSkillDmgRate="57888.9" iSyncSkillBytes="1"></SkillDamageConf>
+</root>
+  

@@ -1,0 +1,1948 @@
+<root>
+<!--
++--------------------------------------------+
+| MIKU MODX                                  
+| DEV     : @Murii_murii                       
+| DATE    : 02-12-2026                       
+| TOOL    : MURII DEVLOPER PRO          
+| VERSION : 3.14.6                            
++--------------------------------------------+
+-->
+	<!--
+		<SBornPos iId="1" fPosX="-47.77" fPosZ="0" fRotY="90"/>
+		<SBornPos iId="2" fPosX="-48.7" fPosZ="1.3" fRotY="90"/>
+		<SBornPos iId="3" fPosX="-48.7" fPosZ="-1.3" fRotY="90"/>
+		<SBornPos iId="4" fPosX="-50.55" fPosZ="0.76" fRotY="90"/>
+		<SBornPos iId="5" fPosX="-50.55" fPosZ="-0.76" fRotY="90"/>
+		<SBornPos iId="6" fPosX="47.77" fPosZ="0" fRotY="90"/>
+		<SBornPos iId="7" fPosX="48.7" fPosZ="1.3" fRotY="90"/>
+		<SBornPos iId="8" fPosX="48.7" fPosZ="-1.3" fRotY="90"/>
+		<SBornPos iId="9" fPosX="50.55" fPosZ="0.76" fRotY="90"/>
+		<SBornPos iId="10" fPosX="50.55" fPosZ="-0.76" fRotY="90"/>
+		<SBornPos iId="1" fPosX="0" fPosZ="0.2" fRotY="90"/>
+		<SBornPos iId="2" fPosX="0" fPosZ="0.4" fRotY="90"/>
+		<SBornPos iId="3" fPosX="0.2" fPosZ="0" fRotY="90"/>
+		<SBornPos iId="4" fPosX="0.3" fPosZ="0.5" fRotY="90"/>
+		<SBornPos iId="5" fPosX="0" fPosZ="-0.2" fRotY="90"/>
+		<SBornPos iId="6" fPosX="0" fPosZ="-0.3" fRotY="90"/>
+		<SBornPos iId="7" fPosX="0" fPosZ="-1.3" fRotY="90"/>
+		<SBornPos iId="8" fPosX="-0.3" fPosZ="0" fRotY="90"/>
+		<SBornPos iId="9" fPosX="-0.4" fPosZ="0" fRotY="90"/>
+		<SBornPos iId="10" fPosX="-0.5" fPosZ="0" fRotY="90"/>
+		-->
+	<AMapInfo sMapName="PVP_049_low" sPathDataName="PVP_007"  sBgMusic="pvp03" sBgMusic02="" sBgMusicEvt="Play_bgm_battle01" sStartSound="Play_Voice_Battle_01" sStartSoundCN="" iGuide="0" fBoundWidth="120" fBoundHeight="120" iBoundType="1" iSpecialMapType="0" iEasterType="0"  iConfigCsvType="0" fRedHomeX="35" fRedHomeZ="0" fBlueHomeX="-35" fBlueHomeZ="0">
+		<SMapInfoItem iType="0" iLoadType="0" iLoadParam="0" sName=""/>
+		<!--SMapInfoItem iType="0" sName="bgm_interactivemusic"/>
+		<SMapInfoItem iType="0" sName="bgm_buff"/-->
+		<SMapInfoItem iType="0" sName="ui04_ingame"/>	
+        <!-- <SMapInfoItem iType="0" iMapid="10" sName="bgm_map_pvp049"/>	 -->
+        <!-- <SMapInfoItem iType="0" iMapid="10" sName="new_monster049_sfx"/>	 -->
+		<SMapInfoItem iType="3" sName="Atlas_TrainingCamp1_add"/>
+		<SMapInfoItem iType="3" sName="Atlas_BattleChat_Qiangsen_add" />	
+		<SMapInfoItem iType="3" sName="Atlas_BattleEffect_Hero105_add" />
+		<SMapInfoItem iType="3" sName="Atlas_BattleEffect_Hero112_add" />
+		<SMapInfoItem iType="3" sName="Atlas_BattleEffect_Hero114_add" />
+		<SMapInfoItem iType="1" sName="jiaocheng_dibiao_2"/>
+		<SMapInfoItem iType="1" sName="fallenrider_chusheng_new_add"/>
+		<SMapInfoItem iType="1" sName="newfallenrider_hit02"/>		
+		<!-- <SMapInfoItem iType="1" sName="buff_guwu_add"/> -->
+		<SMapInfoItem iType="1" sName="zhanchang_taotai_new"/>
+		<SMapInfoItem iType="1" sName="zhanchang_shihua_hit_add"/>
+		<SMapInfoItem iType="1" sName="buff_fengyin_add"/>
+		<SMapInfoItem iType="1" sName="buff_fengyin02_add"/>
+		<SMapInfoItem iType="1" sName="xuanzhong_02_add"/>
+		<SMapInfoItem iType="1" sName="buff_dongjie_add"/>
+		<SMapInfoItem iType="1" sName="tower6_01_change_add"/>
+		<SMapInfoItem iType="1" sName="ui_jiaocheng"/>
+		<SMapInfoItem iType="1" sName="fazhen_cooldown_add"/>
+		<SMapInfoItem iType="1" sName="renwu_shuibowen_1_add"/>		
+		<SMapInfoItem iType="1" sName="supermon_shenguiDefence_add"/>
+		<SMapInfoItem iType="1" sName="fire_jinzhan_01_new"/>
+		<SMapInfoItem iType="1" sName="dabing_dandao_blue"/>
+		<!--<SMapInfoItem iType="1" sName="LizardMan_Defence_add"/> -->
+		<SMapInfoItem iType="1" sName="PatrolHeal_add"/>
+		<SMapInfoItem iType="1" sName="PatrolHealHit_add"/>
+		<SMapInfoItem iType="1" sName="newfallenrider_skill03_fire_add"/>
+		<SMapInfoItem iType="1" sName="newfallenrider_shandian_pvp032_add"/>
+		<SMapInfoItem iType="1" sName="ui_effect_dianji_left_add"/>
+		<SMapInfoItem iType="1" sName="ui_effect_dianji_right_add"/>		
+		<SMapInfoItem iType="1" sName="chloe_ui"/>		
+		<SMapInfoItem iType="1" sName="assassin_atk1"/>				
+        <!-- 战场技能相关音效 -->	
+		<SMapInfoItem iType="0" sName="battleskill_tt"/>	
+		<SMapInfoItem iType="0" sName="battleskill_ls"/>	
+		<SMapInfoItem iType="0" sName="battleskill_20030_atk"/>	
+		<SMapInfoItem iType="0" sName="battleskill_cf"/>	
+		<SMapInfoItem iType="0" sName="ui_battle_sfx"/>	
+		<SMapInfoItem iType="0" sName="battleskill_20060_atk"/>	
+		<SMapInfoItem iType="0" sName="battleskill_20070_atk"/>	
+		<SMapInfoItem iType="0" sName="battleskill_xl"/>	
+		<SMapInfoItem iType="0" sName="battleskill_sy"/>	
+		<SMapInfoItem iType="0" sName="battleskill_jl"/>			
+		<SMapInfoItem iType="0" sName="battleskill_20191_atk"/>	
+		<SMapInfoItem iType="0" sName="map_obj_NEXT"/>	
+        <!-- 战场技能相关特效 -->	
+		<SMapInfoItem iType="1" sName="zhanchang_lieshaatked"/>	
+		<SMapInfoItem iType="1" sName="zhanchang_newliesha"/>	
+		<SMapInfoItem iType="1" sName="zhanchang_lieshanew01"/>	
+		<SMapInfoItem iType="1" sName="zhanchang_lieshanew02"/>	
+		<SMapInfoItem iType="1" sName="zhanchang_liesha_ice01"/>	
+		<SMapInfoItem iType="1" sName="zhanchang_liesha_ice02"/>	
+		<SMapInfoItem iType="1" sName="zhanchang_liesha_flame01"/>	
+		<SMapInfoItem iType="1" sName="zhanchang_liesha_flame02"/>	
+		<SMapInfoItem iType="1" sName="zhanchang_liesha_blood01"/>	
+		<SMapInfoItem iType="1" sName="zhanchang_liesha_blood02"/>	
+		<SMapInfoItem iType="1" sName="skill_kuangbao"/>	
+		<SMapInfoItem iType="1" sName="renwu_jiasu"/>	
+		<SMapInfoItem iType="1" sName="zhanchang_shengming_new"/>	
+		<SMapInfoItem iType="1" sName="zhanchang_jiandun"/>	
+		<SMapInfoItem iType="1" sName="zhanchang_shihua"/>	
+		<SMapInfoItem iType="1" sName="shihua"/>	
+		<SMapInfoItem iType="1" sName="skill_jinghua_chixu"/>	
+		<SMapInfoItem iType="1" sName="zhanchang_daodan_zidan"/>	
+		<SMapInfoItem iType="1" sName="zhanchang_daodan_fire"/>	
+		<SMapInfoItem iType="1" sName="zhanchang_daodan_hit"/>	
+		<SMapInfoItem iType="1" sName="zhanchang_sy"/>	
+		<SMapInfoItem iType="1" sName="zhanchang_sy_01"/>	
+		<SMapInfoItem iType="1" sName="zhangchang_sy_01"/>	
+		<SMapInfoItem iType="1" sName="zhanchang_jianglin"/>	
+		<SMapInfoItem iType="1" sName="zhanchang_jianglin02"/>	
+		<SMapInfoItem iType="1" sName="zhanchang_fanji"/>	
+		<SMapInfoItem iType="1" sName="zhanchang_fanji_hit_add"/>	
+		<SMapInfoItem iType="1" sName="zhanchang_fanji_hit02_add"/>	
+        <!-- 新徽记相关音效 -->	
+		<SMapInfoItem iType="0" sName="battleskill_zhendangchongji"/>	
+		<SMapInfoItem iType="0" sName="battleskill_shalushengyan"/>	
+		<SMapInfoItem iType="0" sName="battleskill_kuangchao"/>	
+        <!-- 新徽记相关特效 -->	
+		<SMapInfoItem iType="1" sName="gift_bujienuhuo_add"/>	
+		<SMapInfoItem iType="1" sName="gift_dianguangshihuo_add"/>	
+		<SMapInfoItem iType="1" sName="gift_new_ZDZJ_add"/>	
+		<SMapInfoItem iType="1" sName="gift_shalushengyan_add"/>	
+		<SMapInfoItem iType="1" sName="gift_new_KCXJ_add"/>	
+		<SMapInfoItem iType="1" sName="gift_wuweizhongji_add"/>	
+		<SMapInfoItem iType="1" sName="gift_jiaodianbiaoji_add"/>	
+		<SMapInfoItem iType="1" sName="gift_new_RDDX_add"/>	
+		<SMapInfoItem iType="1" sName="gift_tongji_add"/>	
+ 		<SMapInfoItem iType="1" sName="gift_tongji_hit_add"/>	
+		<!-- 帝国圣域分路相关特效 -->	
+		<SMapInfoItem iType="1" iMapid="9" iLoadType="1" iLoadParam="1" sName="fenlu_032_exp_up_add"/>        <!-- 仅  经验路  加载-->
+		<SMapInfoItem iType="1" iMapid="9" iLoadType="1" iLoadParam="1" sName="fenlu_032_exp_down_add"/>      <!-- 仅  经验路  加载-->
+		<SMapInfoItem iType="1" iMapid="9" iLoadType="1" iLoadParam="1" sName="FX_Guide_Exp_add"/>		      <!-- 仅  经验路  加载-->
+		<SMapInfoItem iType="1" iMapid="9" iLoadType="1" iLoadParam="1" sName="FX_fenlu_exp_add"/>		      <!-- 仅  经验路  加载-->		
+		<SMapInfoItem iType="1" iMapid="9" iLoadType="1" iLoadParam="5" sName="fenlu_032_gold_up_add"/>       <!-- 仅  金币路  加载-->
+		<SMapInfoItem iType="1" iMapid="9" iLoadType="1" iLoadParam="5" sName="fenlu_032_gold_down_add"/>     <!-- 仅  金币路  加载-->
+		<SMapInfoItem iType="1" iMapid="9" iLoadType="1" iLoadParam="5" sName="FX_Guide_Gold_add"/>           <!-- 仅  金币路  加载-->	
+		<SMapInfoItem iType="1" iMapid="9" iLoadType="1" iLoadParam="5" sName="FX_fenlu_gold_add"/>           <!-- 仅  金币路  加载-->	
+		<SMapInfoItem iType="1" iMapid="9" iLoadType="1" iLoadParam="3" sName="fenlu_032_walk_up_add"/>       <!-- 仅  游走路  加载-->	 
+		<SMapInfoItem iType="1" iMapid="9" iLoadType="1" iLoadParam="3" sName="fenlu_032_walk_down_add"/>     <!-- 仅  游走路  加载-->	 	
+		<SMapInfoItem iType="1" iMapid="9" iLoadType="1" iLoadParam="3" sName="FX_Guide_Walk_add"/>		      <!-- 仅  游走路  加载-->	
+		<SMapInfoItem iType="1" iMapid="2" iLoadType="1" iLoadParam="3" sName="FX_fenlu_walk_add"/>    		  <!-- 仅  游走路  加载-->			
+		<SMapInfoItem iType="1" iMapid="2" iLoadType="1" iLoadParam="1" sName="fenlu_043_exp_up_add"/>        <!-- 仅  经验路  加载-->
+		<SMapInfoItem iType="1" iMapid="2" iLoadType="1" iLoadParam="1" sName="fenlu_043_exp_down_add"/>      <!-- 仅  经验路  加载-->
+		<SMapInfoItem iType="1" iMapid="2" iLoadType="1" iLoadParam="5" sName="fenlu_043_gold_up_add"/>       <!-- 仅  金币路  加载-->
+		<SMapInfoItem iType="1" iMapid="2" iLoadType="1" iLoadParam="5" sName="fenlu_043_gold_down_add"/>     <!-- 仅  金币路  加载-->
+		<SMapInfoItem iType="1" iMapid="2" iLoadType="1" iLoadParam="3" sName="fenlu_043_walk_up_add"/>       <!-- 仅  游走路  加载-->	 
+		<SMapInfoItem iType="1" iMapid="2" iLoadType="1" iLoadParam="3" sName="fenlu_043_walk_down_add"/>     <!-- 仅  游走路  加载-->	 		
+		<SMapInfoItem iType="1" sName="ui_mini_road_exp_add"/>
+		<SMapInfoItem iType="1" sName="ui_mini_road_mid_add"/>
+		<SMapInfoItem iType="1" sName="ui_mini_road_gold_add"/>
+		<SMapInfoItem iType="1" sName="ui_mini_road_gank_add"/>
+		<SMapInfoItem iType="1" sName="ui_mini_exp_add"/>
+		<SMapInfoItem iType="1" sName="ui_mini_jungle_add"/>
+		<SMapInfoItem iType="1" sName="ui_mini_gold_add"/>
+		<SMapInfoItem iType="1" sName="ui_mini_gank_add"/>
+        <!-- 帝国圣域分路相关特效 -->		
+		<SMapInfoItem iType="1" sName="tower_goldborn_add"/>
+		<SMapInfoItem iType="1" sName="tower_goldhit_add"/>
+		<SMapInfoItem iType="1" sName="tower_golddisappear_add"/>
+		<SMapInfoItem iType="1" sName="luoye_zisexunhuan_add"/>
+		<SMapInfoItem iType="1" sName="luoye_chengsexunhuan_add"/>
+		<SMapInfoItem iType="1" sName="luoye_ziseyici_add"/>
+		<SMapInfoItem iType="1" sName="luoye_chengseyici_add"/>
+		<SMapInfoItem iType="1" sName="yinghuochong_xunhuan_add"/>
+		<SMapInfoItem iType="1" sName="yinghuochong_yici_add"/>	
+		<SMapInfoItem iType="1" sName="mon_hama_add"/>	
+		<SMapInfoItem iType="1" sName="qingwa_shuihua_add"/>	
+		<SMapInfoItem iType="1" sName="blue_goldBrakeSoldier_GoldDrop_add"/>			
+		<SMapInfoItem iType="1" sName="blue_goldBrakeSoldier_exp_GoldDrop_add"/>	
+		<SMapInfoItem iType="1" sName="ui_attack_add"/>
+		<SMapInfoItem iType="1" sName="mon_orangeBuffFloor_Bullet_add"/>
+		<SMapInfoItem iType="1" sName="Battle_message01"/>	
+		<SMapInfoItem iType="1" sName="Battle_message02"/>	
+		<SMapInfoItem iType="1" sName="Battle_message03"/>
+		<SMapInfoItem iType="1" sName="ui_effect_kuanghuanjie_add"/>
+		<SMapInfoItem iType="1" sName="xinshouyindao_siwang"/>
+		<SMapInfoItem iType="1" sName="ui_effect_herosignal_add"/>
+		<SMapInfoItem iType="1" sName="mon_PatrolTurtle_new_bj02_add"/>
+		<SMapInfoItem iType="1" sName="mon_PatrolTurtle_new_bj_add"/>
+		<SMapInfoItem iType="1" sName="mon_PatrolTurtle_new_qs_add"/>
+		<SMapInfoItem iType="1" sName="mon_PatrolTurtle_new_si_add"/>
+		<SMapInfoItem iType="1" sName="mon_PatrolTurtle_new_yc_add"/>
+		<SMapInfoItem iType="1" sName="mon_PatrolTurtle_new_yj_add"/>
+		<SMapInfoItem iType="1" sName="mon_PatrolTurtle_new_zd_add"/>
+		<SMapInfoItem iType="1" sName="mon_PatrolTurtle_new_yc02_add"/>
+		<SMapInfoItem iType="1" sName="mon_PatrolTurtle_new_yc03_add"/>
+		<SMapInfoItem iType="1" sName="ui_chongneng"/>
+		<SMapInfoItem iType="1" sName="AniEmoji_eff_40200_add"/>
+		<SMapInfoItem iType="1" sName="AniEmoji_eff_40201_add"/>
+		<SMapInfoItem iType="1" sName="AniEmoji_eff_40203_add"/>
+		<SMapInfoItem iType="1" sName="ui_EquipAdd_Fly_02"/>
+		<SMapInfoItem iType="1" sName="ui_EquipAdd_Hit_02"/>
+		<SMapInfoItem iType="0" sName="tower_60013_impact"/>
+		<SMapInfoItem iType="1" sName="tower_goldcontinued"/>
+		<SMapInfoItem iType="1" sName="FX_M_UI_BattleMessage_bossborneff_add"/>
+		<SMapInfoItem iType="1" sName="mon_purplebuff_hit"/>	
+		<SMapInfoItem iType="1" sName="mon_xiyiren_hit"/>
+		<SMapInfoItem iType="1" sName="mon_shixianggui_hit"/>	
+		<SMapInfoItem iType="1" sName="mon_orangebuff_hit_add"/>
+		<SMapInfoItem iType="1" sName="tortoise_baodian_add"/>	
+	    <SMapInfoItem iType="1" sName="mon_xiaoxie_hit_add"/>
+		<SMapInfoItem iType="1" sName="mon_jiachong_hit_add"/>		
+		<SMapInfoItem iType="1" sName="mon_purplebuff_hit_add"/>				
+        <!-- 圣殿岛地图预加载 -->
+		        <!-- 野怪 -->		
+		<SMapInfoItem iType="1" sName="mon_shixianggui_hit"/>	
+		<SMapInfoItem iType="1" iMapid="10" sName="PVP049_BlueBuff_add"/>
+		<SMapInfoItem iType="1" iMapid="10" sName="PVP049_RedBuff_add"/>
+		<SMapInfoItem iType="1" iMapid="10" sName=""/>
+		<SMapInfoItem iType="1" iMapid="10" sName=""/>	
+		<SMapInfoItem iType="1" iMapid="10" sName="orangebuff_attack01_pvp049_add"/>
+		<SMapInfoItem iType="1" iMapid="10" sName="orangebuff_attack02_pvp049_add"/>		
+		<!-- <SMapInfoItem iType="1" iMapid="10" sName="orangebuff_getbuff_049_add"/>-->
+		<!--<SMapInfoItem iType="1" iMapid="10" sName="purplebuff_getbuff_049_add"/>-->
+		<SMapInfoItem iType="1" iMapid="10" sName="PVP049_hexie_chusheng_add"/>	
+		<SMapInfoItem iType="1" iMapid="10" sName="bluehomeTowernew_fight_049_add"/>	
+		<SMapInfoItem iType="1" iMapid="10" sName="bluetower_fight_049_add"/>	
+		<SMapInfoItem iType="1" iMapid="10" sName="redhomeTowernew_fight_049_add"/>	
+		<SMapInfoItem iType="1" iMapid="10" sName="redtower_fight_049_add"/>		
+		<SMapInfoItem iType="1" iMapid="10" sName="mon_newtortoise_attack_01_049_add"/>	
+		<SMapInfoItem iType="1" iMapid="10" sName="mon_newtortoise_attack_02_049_add"/>	
+		<SMapInfoItem iType="1" iMapid="10" sName="newfallenrider_skill1_fire_pvp049_add"/>	
+		<SMapInfoItem iType="1" iMapid="10" sName="newfallenrider_qianghuabuff_pvp049_add"/>
+		<SMapInfoItem iType="1" iMapid="10" sName="mon_newtortoise_049_dead_add"/>	
+		<SMapInfoItem iType="1" iMapid="10" sName="newfallenrider_skill1_yujing_pvp049_add"/>	
+		<SMapInfoItem iType="1" iMapid="10" sName="jiachong_born_049_add"/>
+		<SMapInfoItem iType="1" iMapid=""   sName="bluetower_Cleanup_049_add"/>	
+		<SMapInfoItem iType="1" iMapid=""   sName="bluebuff_born_032_add"/>	
+		<!-- <SMapInfoItem iType="1" iMapid=""   sName="FX_UI_yequqianghua_add"/> -->
+		<SMapInfoItem iType="1" iMapid="2"   sName="mon_shitou01_pvp49_add"/>
+		<SMapInfoItem iType="1" iMapid="1" iLoadType="14" iLoadParam="84"  sName="mon_yezi01_pvp49_add"/>
+	            <!-- 领主 -->
+		<SMapInfoItem iType="1" iMapid="10" sName="newfallenrider_born_pvp049_add"/>	
+		<SMapInfoItem iType="1" iMapid="10" sName="newfallenrider_fazheng01_pvp049_add"/>
+		<SMapInfoItem iType="1" iMapid="10" sName="newfallenrider_jieduan2daiji_pvp049_add"/>
+		<SMapInfoItem iType="1" iMapid="10" sName="newfallenrider_jieduan2daiji_02_pvp049_add"/>	
+		<SMapInfoItem iType="1" iMapid="10" sName="newfallenrider_dead_pvp049_add"/>	
+		<SMapInfoItem iType="1" iMapid="10" sName="mon_newfallenrider_049_tuowei10_add"/>	
+		<SMapInfoItem iType="1" iMapid="10" sName="mon_newfallenrider_049_ci10_add"/>	
+		<SMapInfoItem iType="1" iMapid="10" sName="mon_newfallenrider_049_xuli10_add"/>	
+		<SMapInfoItem iType="1" iMapid="10" sName="mon_newfallenrider_049_hit10_add"/>	
+		<SMapInfoItem iType="1" iMapid="10" sName="mon_newfallenrider_049_qishou10_add"/>							
+                <!-- 分路和场景相关 -->	<!--iCampId="1" 蓝-->	<!--iCampId="2" 红-->
+		<SMapInfoItem iType="1" iMapid="10" iCampid=""  sName="scene_icon_jinbi01_049_add"/>
+		<SMapInfoItem iType="1" iMapid="10" iCampid=""  sName="scene_icon_zhonglu01_049_add"/>  
+		<SMapInfoItem iType="1" iMapid="10" iCampid=""  sName="scene_icon_jingyan01_049_add"/>  
+		<SMapInfoItem iType="1" iMapid="10" iCampid=""  sName="scene_entry_049blue01_add"/>
+		<SMapInfoItem iType="1" iMapid="10" iCampid=""  sName="scene_entry_049red01_add"/>		
+		<SMapInfoItem iType="1" iMapid="10" iCampid=""  sName="scene_entryfire_049blue_add"/>	
+		<SMapInfoItem iType="1" iMapid="10" iCampid=""  sName="scene_entryfire_049red_add"/>	
+		<SMapInfoItem iType="1" iMapid="10" iCampid=""  sName="scene_guangxian_049blue_add"/>
+                <!-- 基地激光 -->	<!--iCampId="1" 蓝-->	<!--iCampId="2" 红-->
+		 <SMapInfoItem iType="1" iMapid="1"   sName="PVP049_quanshuijiguang_blue_hit_add"/>		 
+		 <SMapInfoItem iType="1" iMapid="1"   sName="PVP049_quanshuijiguang_blue_link_add"/>	 
+		 <SMapInfoItem iType="1" iMapid="1"   sName="PVP049_quanshuijiguang_red_link_add"/>	
+		 <SMapInfoItem iType="1" iMapid="1"   sName="PVP049_quanshuijiguang_red_hit_add"/> 
+		 <SMapInfoItem iType="1" iMapid="1"   sName="PVP049_quanshuijiguang_blue_fire_add"/>	
+		 <SMapInfoItem iType="1" iMapid="1"   sName="PVP049_quanshuijiguang_red_fire_add"/>
+               <!-- 2023圣殿岛12月神龟水流功能特效 -->			 
+		 <SMapInfoItem iType="1"  sName="PVP049_hedao_jiasu_add"/>      
+               <!-- 2023圣殿岛12月经验金币特效 -->	
+		 <SMapInfoItem iType="1"  sName="buff_crab_jinbi_bullet_add"/> 	
+		 <SMapInfoItem iType="1"  sName="buff_crab_exp_bullet_add"/> 			 
+		 <SMapInfoItem iType="1"  sName="buff_crab_jinbi_get_add"/>    
+		 <SMapInfoItem iType="1"  sName="buff_crab_exp_get_add"/>  		
+			 <!-- 2023圣殿岛9月场景特效 -->			 
+		 <SMapInfoItem iType="1" iMapid="1"   sName="ML_049_S4_crystal_04_add"/>			
+		 <SMapInfoItem iType="1" iMapid="1"   sName="ML_049_S4_crystal_04_01_add"/>		 
+		 <SMapInfoItem iType="1" iMapid="1" iCampid="1"  sName="kongmoxing18"/>		 
+		 <SMapInfoItem iType="1" iMapid="1" iCampid="1"  sName="kongmoxing19"/>		 		 
+		 <SMapInfoItem iType="1" iMapid="1" iCampid="2"  sName="kongmoxing20"/>	
+		 <SMapInfoItem iType="1" iMapid="1" iCampid="2"  sName="kongmoxing21"/>	
+		
+		<SMapInfoItem iType="1" iMapid="" iCampid=""  sName="mon_newfallenrider_049_battle_add"/>  
+		<SMapInfoItem iType="1" iMapid="" iCampid=""  sName="mon_newfallenrider_049_shuaxin_add"/>
+		<SMapInfoItem iType="1" iMapid="" iCampid=""  sName="mon_newtortoise_049_shuaxin_add"/>	
+		
+		<SMapInfoItem iType="1" iMapid="10" iCampid=""  sName="VictoryDefeat_pvp049_effect_01_add"/>
+		<SMapInfoItem iType="1" iMapid="10" iCampid=""  sName="VictoryDefeat_pvp049_effect_02_add"/>			
+        
+
+		<!-- 2026 AS地图 -->	
+		 <SMapInfoItem iType="1" iMapid="14" sName="mon_newfallenrider_2026AS_chusheng_add"/>
+		 <SMapInfoItem iType="1" iMapid="14" sName="mon_newfallenrider_2026AS_AOE01_add"/>
+		 <SMapInfoItem iType="1" iMapid="14" sName="mon_newfallenrider_2026AS_AOE02_add"/>
+		 <SMapInfoItem iType="1" iMapid="14" sName="mon_newfallenrider_2026AS_zhuangta_hit_add"/>
+		 <SMapInfoItem iType="1" iMapid="14" sName="mon_newfallenrider_2026AS_zhuangta_fire_add"/>
+		 <SMapInfoItem iType="1" iMapid="14" sName="mon_newfallenrider_2026AS_attack01_hit_add"/>
+		 <SMapInfoItem iType="1" iMapid="14" sName="mon_newfallenrider_2026AS_jifei_hit_add"/>
+		 <SMapInfoItem iType="1" iMapid="14" sName="scene_entry_2026AS_red01_add"/>
+		 <SMapInfoItem iType="1" iMapid="14" sName="scene_entry_2026AS_blue01_add"/>
+		 <SMapInfoItem iType="1" iMapid="14" sName="mon_newfallenrider_2026AS_AOE0_hit_add"/>
+		 <SMapInfoItem iType="1" iMapid="14" sName="2026AS_bluehomeTower_effect_add"/>
+		 <SMapInfoItem iType="1" iMapid="14" sName="2026AS_bluehomeTower_effect02_add"/>
+		 <SMapInfoItem iType="1" iMapid="14" sName="2026AS_redhomeTower_effect_add"/>
+		 <SMapInfoItem iType="1" iMapid="14" sName="VictoryDefeat_2026AS_effect_01"/>
+		 <SMapInfoItem iType="1" iMapid="14" sName="VictoryDefeat_2026AS_effect_02"/>
+		 <SMapInfoItem iType="2" iMapid="14" sName="Atlas_Map2026AS_BandEffect_add"/>
+		 <SMapInfoItem iType="1" iMapid="14" sName="mon_newfallenrider_2026AS_wuqi_add"/>
+		 <SMapInfoItem iType="1" iMapid="14" sName="mon_newfallenrider_2026AS_tou_add"/>
+		 <SMapInfoItem iType="1" iMapid="14" sName="FX_UI_BattleMessage_AS_cj"/>
+		 <SMapInfoItem iType="1" iMapid="14" sName="FX_UI_BattleMessage_AS_clh"/>
+		 <SMapInfoItem iType="1" iMapid="14" sName="FX_UI_BattleMessage_AS_clq"/>
+		 <SMapInfoItem iType="1" iMapid="14" sName="FX_UI_BattleMessage_AS_sc"/>
+		 <SMapInfoItem iType="1" iMapid="14" sName="FX_UI_BattleMessage_AS_jx"/>
+		 <SMapInfoItem iType="1" iMapid="14" sName="FX_ani_UI_BattleMessage_AS"/>
+		 <SMapInfoItem iType="1" iMapid="14" sName="Tower_attackforbid_2026AS_add"/>
+		 <SMapInfoItem iType="0" iMapid="14" sName="InteractiveMusic_AS_2026"/>
+		 <SMapInfoItem iType="0" iMapid="14" sName="InteractiveMusic_Stinger_AS_2026"/>
+		 <SMapInfoItem iType="0" iMapid="14" sName="InteractiveMusic_AS_2026_low"/>
+		 <SMapInfoItem iType="0" iMapid="14" sName="new_monster2026AS_sfx"/>
+
+           <!-- 2026 十周年圣殿岛翻新 -->
+		 <SMapInfoItem iType="1" iMapid="1" sName="Scenes_effect_pvp049_bluebuff_add"/>
+		 <SMapInfoItem iType="1" iMapid="1" sName="Scenes_effect_pvp049_bluebuff_end_add"/>
+		 <SMapInfoItem iType="1"  sName="Scenes_effect_pvp049_liuguang_blue01_add"/>
+		 <SMapInfoItem iType="1"  sName="Scenes_effect_pvp049_liuguang_red01_add"/>
+		 <SMapInfoItem iType="1"  sName="Scenes_effect_pvp049_guangshu_add"/>
+		 <SMapInfoItem iType="1"  sName="PVP051_VictoryDefeat_effect_01_add"/>
+		 <SMapInfoItem iType="1"  sName="PVP051_VictoryDefeat_effect_02_add"/>
+		 <SMapInfoItem iType="1" iMapid="1" iLoadType="13" iLoadParam="1" sName="PVP049_bluehomeTowernew_liuguang_add"/>
+		 <SMapInfoItem iType="1" iMapid="1" iLoadType="13" iLoadParam="1" sName="PVP049_bluehomeTowernew_liuguang02_add"/>
+		 <SMapInfoItem iType="1" iMapid="1" iLoadType="13" iLoadParam="1" sName="PVP049_bluehomeTowernew_liuguang03_add"/>
+		 <SMapInfoItem iType="1" iMapid="1" iLoadType="13" iLoadParam="2" sName="PVP049_bluehomeTowernew_liuguang_red_add"/>
+		 <SMapInfoItem iType="1" iMapid="1" iLoadType="13" iLoadParam="2" sName="PVP049_bluehomeTowernew_liuguang02_red_add"/>
+		 <SMapInfoItem iType="1" iMapid="1" iLoadType="13" iLoadParam="2" sName="PVP049_bluehomeTowernew_liuguang03_red_add"/>
+		 <SMapInfoItem iType="1" iMapid="1" iLoadType="13" iLoadParam="1" sName="PVP049_bluehomeTowernew_idle01_blue_add"/>
+		 <SMapInfoItem iType="1" iMapid="1" iLoadType="13" iLoadParam="2" sName="PVP049_bluehomeTowernew_idle01_red_add"/>
+		 <SMapInfoItem iType="1" iMapid="1" iLoadType="13" iLoadParam="1" sName="PVP049_bluehomeTowernew_idle02_blue_add"/>
+		 <SMapInfoItem iType="1" iMapid="1" iLoadType="13" iLoadParam="2" sName="PVP049_bluehomeTowernew_idle02_red_add"/>
+		 <SMapInfoItem iType="1" iMapid="1" iLoadType="13" iLoadParam="1" sName="PVP049_bluehomeTowernew_idle03_blue_add"/>
+		 <SMapInfoItem iType="1" iMapid="1" iLoadType="13" iLoadParam="2" sName="PVP049_bluehomeTowernew_idle03_red_add"/>
+		 <SMapInfoItem iType="1" iMapid="1" iLoadType="13" iLoadParam="1" sName="PVP049_bluehomeTowernew_boom_blue_add"/>
+		 <SMapInfoItem iType="1" iMapid="1" iLoadType="13" iLoadParam="2" sName="PVP049_bluehomeTowernew_boom_red_add"/>
+		 <SMapInfoItem iType="1" iMapid="1" iLoadType="13" iLoadParam="1" sName="PVP049_bluehomeTowernew_boom02_blue_add"/>
+		 <SMapInfoItem iType="1" iMapid="1" iLoadType="13" iLoadParam="2" sName="PVP049_bluehomeTowernew_boom02_red_add"/>
+		 <SMapInfoItem iType="1" iMapid="1" iLoadType="13" iLoadParam="1" sName="PVP049_bluehomeTowernew_boom03_blue_add"/>
+		 <SMapInfoItem iType="1" iMapid="1" iLoadType="13" iLoadParam="2" sName="PVP049_bluehomeTowernew_boom03_red_add"/>
+		 <SMapInfoItem iType="1"  sName="FX_UI_PVP049_DL_Xuetiao_add"/>
+		 <SMapInfoItem iType="1" iMapid="1" sName="PVP049_VictoryDefeat_redhome_add"/>
+		 <SMapInfoItem iType="1" iMapid="1" sName="PVP049_VictoryDefeat_bluehome_add"/>
+		 <SMapInfoItem iType="1" iMapid="1" iLoadType="13" iLoadParam="1" sName="PVP049_bluehomeTowernew_idle_blue_add"/>
+		 <SMapInfoItem iType="1" iMapid="1" iLoadType="13" iLoadParam="2" sName="PVP049_bluehomeTowernew_idle_red_add"/>
+		 <SMapInfoItem iType="1" iMapid="1" iLoadType="13" iLoadParam="1" sName="PVP049_bluehomeTowernew_born_blue_add"/>
+		 <SMapInfoItem iType="1" iMapid="1" iLoadType="13" iLoadParam="2" sName="PVP049_bluehomeTowernew_born_red_add"/>
+		 <SMapInfoItem iType="1"  sName="newfallenrider_PVP049_attack01_add"/>
+		 <SMapInfoItem iType="1"  sName="newfallenrider_PVP049_attack02_add"/>
+		 <SMapInfoItem iType="1"  sName="newfallenrider_PVP049_hit_add"/>
+		 <SMapInfoItem iType="1"  sName="newfallenrider_PVP049_hit02_add"/>
+		 <SMapInfoItem iType="1"  sName="newfallenrider_PVP049_born_add"/>
+		 <SMapInfoItem iType="1"  sName="newfallenrider_PVP049_dead_add"/>
+		 <SMapInfoItem iType="1"  sName="newfallenrider_daiji_02_pvp049_add"/>
+		 <SMapInfoItem iType="1"  sName="newfallenrider_daiji_05_pvp049_add"/>
+		 <SMapInfoItem iType="1"  sName="newfallenrider_PVP049_skill01_add"/>
+		 <SMapInfoItem iType="1"  sName="newfallenrider_PVP049_skill01_shou_add"/>
+		 <SMapInfoItem iType="1"  sName="newfallenrider_PVP049_skill02_jifei_add"/>
+		 <SMapInfoItem iType="1"  sName="newfallenrider_PVP049_skill02_yujing_add"/>
+		 <SMapInfoItem iType="1"  sName="newfallenrider_PVP049_skill02_zadi_add"/>
+		 <SMapInfoItem iType="1"  sName="newfallenrider_PVP049_skill03_xuli_add"/>
+		 <SMapInfoItem iType="1"  sName="newfallenrider_PVP049_skill03_ci_add"/>
+		 <SMapInfoItem iType="1"  sName="newfallenrider_PVP049_skill03_hit_add"/>
+		 <SMapInfoItem iType="1"  sName="newfallenrider_PVP049_skill03_tuowei_add"/>
+		 <SMapInfoItem iType="1"  sName="newfallenrider_PVP049_skill03_wuqi_add"/>
+		 <SMapInfoItem iType="1"  sName="baoxiangguai_PVP049_born_add"/>
+		 <SMapInfoItem iType="1"  sName="jiachong_PVP049_born_add"/>
+		 <SMapInfoItem iType="0"  sName="Play_dragonhole_waterball"/>
+
+		 
+
+		<!-- 圣殿岛地图预加载 -->		
+           <!-- 视野怪 -->	<!--iCampId="1" 蓝-->	<!--iCampId="2" 红-->
+			<SMapInfoItem iType="0" sName="map_crystal"/>
+		 <SMapInfoItem iType="1"  sName="PVP049_shiye_guanbi_add"/>
+		 <SMapInfoItem iType="1"  sName="PVP032_shiye_daiji_add"/>			 
+		 <SMapInfoItem iType="1"  sName="PVP032_shiye_jihuo_add"/>		 
+		 <SMapInfoItem iType="1"  sName="PVP049_shiye_bullet_add"/>
+		 <SMapInfoItem iType="1"  sName="PVP049_shiye_hit_add"/>
+		 <SMapInfoItem iType="1"  sName="PVP049_shiye_jishi_add"/>	
+		 <SMapInfoItem iType="1"  sName="PVP032_shiye_shuijing_add"/>	
+		 <SMapInfoItem iType="1"  sName="PVP049_shiye_jihuo02_add"/>	
+		 <SMapInfoItem iType="1"  sName="PVP049_shiye_jihuo_xiaosan_add"/>	
+		 <SMapInfoItem iType="1"  sName="PVP032_shiye_shuijing_fd_add"/>
+		 <SMapInfoItem iType="1"  sName="PVP049_shiye_guanbi_red_add"/>
+		 <SMapInfoItem iType="1"  sName="PVP032_shiye_daiji_red_add"/>			 
+		 <SMapInfoItem iType="1"  sName="PVP032_shiye_jihuo_red_add"/>
+		 <SMapInfoItem iType="1"  sName="PVP049_shiye_daiji_red_add"/>
+		 <SMapInfoItem iType="1"  sName="PVP049_shiye_jihuo_red_add"/>			 
+		 <SMapInfoItem iType="1"  sName="PVP049_shiye_bullet_red_add"/>
+		 <SMapInfoItem iType="1"  sName="PVP049_shiye_hit_red_add"/>
+		 <SMapInfoItem iType="1"  sName="PVP049_shiye_jishi_red_add"/>	
+		 <SMapInfoItem iType="1"  sName="PVP032_shiye_shuijing_red_add"/>	
+		 <SMapInfoItem iType="1"  sName="PVP049_shiye_jihuo02_red_add"/>	
+		 <SMapInfoItem iType="1"  sName="PVP049_shiye_jihuo_xiaosan_red_add"/>	
+		 <SMapInfoItem iType="1"  sName="PVP032_shiye_shuijing_fd_red_add"/>		 
+		 <SMapInfoItem iType="1"  sName="FX_UI_tanzhaodeng_add"/>		 
+		 <SMapInfoItem iType="1"  sName="kongmoxing24"/>
+		 <SMapInfoItem iType="1"  sName="nextbadninja_uibuff"/>
+		       <!-- spd火影联动特效 -->	
+		 <SMapInfoItem iType="0" iMapid="10" sName="map_crystal067_sfx"/>		
+		 <SMapInfoItem iType="0" iMapid="10" sName="new_monster067_sfx"/>	
+		 <SMapInfoItem iType="0" iMapid="10" sName="amb_3D_SPD"/>			 				   
+		 <SMapInfoItem iType="1" iMapid="10" sName="scene_entry_067blue01_add"/>  
+		 <SMapInfoItem iType="1" iMapid="10" sName="scene_entry_067red01_add"/>  
+		 <SMapInfoItem iType="1" iMapid="10" sName="PVP067_yeguai_hama_add"/>   
+		 <SMapInfoItem iType="1" iMapid="10" sName="PVP067_caidan_duijue_add"/>  
+		 <SMapInfoItem iType="1" iMapid="10" sName="PVP067_lingzhu_fenwei_add"/>  
+		 <SMapInfoItem iType="1" iMapid="10" sName="PVP067_lingzhu_attack01_add"/>  
+		 <SMapInfoItem iType="1" iMapid="10" sName="PVP067_lingzhu_attack02_add"/>  
+		 <SMapInfoItem iType="1" iMapid="10" sName="PVP067_lingzhu_skill01_add"/>  
+		 <SMapInfoItem iType="1" iMapid="10" sName="PVP067_lingzhu_skill02_add"/>  
+		 <SMapInfoItem iType="1" iMapid="10" sName="PVP067_lingzhu_jifei_add"/>  
+		 <SMapInfoItem iType="1" iMapid="10" sName="PVP067_lingzhu_hit_add"/>  
+		 <SMapInfoItem iType="1" iMapid="10" sName="PVP067_yeguai_siwang_add"/>  
+		 <SMapInfoItem iType="1" iMapid="10" sName="PVP067_yeguai_chusheng_add"/>  
+		 <SMapInfoItem iType="1" iMapid="10" sName="PVP067_shiye_daiji_blue01_add"/>  
+		 <SMapInfoItem iType="1" iMapid="10" sName="PVP067_shiye_daiji_red01_add"/>  
+		 <SMapInfoItem iType="1" iMapid="10" sName="PVP067_shiye_jihuo_add"/>  
+		 <SMapInfoItem iType="1" iMapid="10" sName="PVP067_shiye_jihuo_red_add"/>  	
+		 <SMapInfoItem iType="1" iMapid="10" sName="PVP067_shiye_shuijing_fd_add"/>  
+		 <SMapInfoItem iType="1" iMapid="10" sName="PVP067_shiye_shuijing_fd_red_add"/>  
+		 <SMapInfoItem iType="1" iMapid="10" sName="VictoryDefeat_pvp067_effect_01_add"/>  
+		 <SMapInfoItem iType="1" iMapid="10" sName="VictoryDefeat_pvp067_effect_02_add"/>  
+		 <SMapInfoItem iType="1" iMapid="10" sName="PVP067_quanshuijiguang_blue_link_add"/>  
+		 <SMapInfoItem iType="1" iMapid="10" sName="PVP067_quanshuijiguang_blue_hit_add"/>  
+		 <SMapInfoItem iType="1" iMapid="10" sName="PVP067_quanshuijiguang_blue_fire_add"/>  
+		 <SMapInfoItem iType="1" iMapid="10" sName="PVP067_yeguai_tongling_add"/>  
+		 <SMapInfoItem iType="1" iMapid="10" sName="PVP067_scene_hama_add"/>  
+		 <SMapInfoItem iType="1" iMapid="10" sName="PVP067_caidan_lamian_add"/>  
+		 <SMapInfoItem iType="1" iMapid="10" sName="PVP067_quanshuijiguang_bing_blue_add"/>  	 
+		       <!-- 国风地图专用特效 -->	
+		 <SMapInfoItem iType="1" iMapid="9" sName="newfallenrider_skill02_kong_add"/>  		 
+        <!-- 通用击杀血条+领主二次强化+基地爆炸屏幕特效 -->
+		 <SMapInfoItem iType="1"  sName="FX_UI_LordLifebar2_add"/>  
+		 <SMapInfoItem iType="1"  sName="FX_UI_kill_effect_add"/>  	
+ 		 <SMapInfoItem iType="1"  sName="FX_UI_kill_effect_boss_add"/>  					 		
+		<!--死亡回放相关预加载-->
+		<SMapInfoItem iType="4" iLoadType="108" sName="UI_Guide_ViewDeathReplay_add"/>
+		<SMapInfoItem iType="3" iLoadType="108" sName="Atlas_Guide_ViewDeathReplay_add"/>
+		<SMapInfoItem iType="4" iloadType="107" sName="UI_Guide_BattleInfo_add"/>
+
+
+	</AMapInfo>
+        <!-- 英雄AI -->	
+		<ARobotList arrayiPreloadTreeItemID="1;2;3;5;8;16;24;25;26;27;28"/>
+	<AMaterialShadow sSoldierShadow="0.29,0.34,0.05,1">
+	</AMaterialShadow>
+	<AEnterAnimaConfig>
+		<SEnterAnima iType="1" iTime="0" sPtCampA="-52;0" sPtCampB="52;0" fDistance="5">
+			<SEnterAnimaObj iId="1" sName="EnterCamera" sAnima="EnterCamera"/>
+			<SEnterAnimaObj iId="2" sName="EnterCamera" sAnima="EnterCamera"/>
+			<SEnterAnimaObj iId="3" sName="BornA" sAnima="plane_A"/>
+			<SEnterAnimaObj iId="4" sName="BornB" sAnima="plane_B"/>
+		</SEnterAnima>    
+	</AEnterAnimaConfig>
+	
+	<ABornPosList iDeley="396" sEffect="yingxiong_chusheng" sSound="Play_ui_reborn"> 
+		<SBornPos iId="1" fPosX="-49.77" fPosZ="0" fRotY="90"/>
+		<SBornPos iId="2" fPosX="-50.7" fPosZ="1.3" fRotY="90"/>
+		<SBornPos iId="3" fPosX="-50.7" fPosZ="-1.3" fRotY="90"/>
+		<SBornPos iId="4" fPosX="-52.55" fPosZ="0.76" fRotY="90"/>
+		<SBornPos iId="5" fPosX="-52.55" fPosZ="-0.76" fRotY="90"/>
+		<SBornPos iId="6" fPosX="49.77" fPosZ="0" fRotY="-90"/>
+		<SBornPos iId="7" fPosX="50.7" fPosZ="1.3" fRotY="-90"/>
+		<SBornPos iId="8" fPosX="50.7" fPosZ="-1.3" fRotY="-90"/>
+		<SBornPos iId="9" fPosX="52.55" fPosZ="0.76" fRotY="-90"/>
+		<SBornPos iId="10" fPosX="52.55" fPosZ="-0.76" fRotY="-90"/>
+	</ABornPosList>
+	
+	<AMapEffect><!-- 路标特效 3 上路 , 2中路 1 下路 -->
+		<SEffect iId="2" sName="jiaocheng_dibiao" fPosX="-45.1" fPosY="0.05" fPosZ="0" fRotX="0" fRotY="90" fRotZ="0" fScale="1" iDestoryTower="0" iDefaultHide="0"/>
+		<SEffect iId="1" sName="jiaocheng_dibiao" fPosX="-44.1" fPosY="0.05" fPosZ="1.67" fRotX="0" fRotY="45" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="3" sName="jiaocheng_dibiao" fPosX="-44.6" fPosY="0.05" fPosZ="-1.71" fRotX="0" fRotY="135" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="2" sName="jiaocheng_dibiao" fPosX="-27.6" fPosY="0.05" fPosZ="0" fRotX="0" fRotY="90" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="2" sName="jiaocheng_dibiao" fPosX="-18.2" fPosY="0.05" fPosZ="0" fRotX="0" fRotY="90" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="2" sName="jiaocheng_dibiao" fPosX="-7.13" fPosY="0.05" fPosZ="0" fRotX="0" fRotY="90" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="2" sName="jiaocheng_dibiao" fPosX="12.07" fPosY="0.05" fPosZ="0" fRotX="0" fRotY="90" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="2" sName="jiaocheng_dibiao" fPosX="22.57" fPosY="0.05" fPosZ="0" fRotX="0" fRotY="90" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="1" sName="jiaocheng_dibiao" fPosX="-31.93" fPosY="0.05" fPosZ="12.4" fRotX="0" fRotY="45" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="1" sName="jiaocheng_dibiao" fPosX="-21.76" fPosY="0.05" fPosZ="22.03" fRotX="0" fRotY="45" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="1" sName="jiaocheng_dibiao" fPosX="-14.43" fPosY="0.05" fPosZ="29.36" fRotX="0" fRotY="45" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="1" sName="jiaocheng_dibiao" fPosX="-7.61" fPosY="0.05" fPosZ="36.18" fRotX="0" fRotY="80" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="1" sName="jiaocheng_dibiao" fPosX="11.63" fPosY="0.05" fPosZ="32.43" fRotX="0" fRotY="135" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<!--<SEffect iId="1" sName="jiaocheng_dibiao" fPosX="27.33" fPosY="0.05" fPosZ="18.03" fRotX="0" fRotY="135" fRotZ="0" fScale="1" iDestoryTower="0"/>-->
+		<SEffect iId="1" sName="jiaocheng_dibiao" fPosX="26.43" fPosY="0.05" fPosZ="17.85" fRotX="0" fRotY="135" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="3" sName="jiaocheng_dibiao" fPosX="-32.06" fPosY="0.05" fPosZ="-12.28" fRotX="0" fRotY="135" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="3" sName="jiaocheng_dibiao" fPosX="-22.88" fPosY="0.05" fPosZ="-20.86" fRotX="0" fRotY="135" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="3" sName="jiaocheng_dibiao" fPosX="-15.03" fPosY="0.05" fPosZ="-28.71" fRotX="0" fRotY="135" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="3" sName="jiaocheng_dibiao" fPosX="-8.22" fPosY="0.05" fPosZ="-35.13" fRotX="0" fRotY="100" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="3" sName="jiaocheng_dibiao" fPosX="10.76" fPosY="0.05" fPosZ="-32.98" fRotX="0" fRotY="45" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="3" sName="jiaocheng_dibiao" fPosX="17.76" fPosY="0.05" fPosZ="-26.01" fRotX="0" fRotY="45" fRotZ="0" fScale="1" iDestoryTower="0"/>
+		<SEffect iId="3" sName="jiaocheng_dibiao" fPosX="25.35" fPosY="0.05" fPosZ="-18.69" fRotX="0" fRotY="45" fRotZ="0" fScale="1" iDestoryTower="0"/>
+	</AMapEffect>
+
+	<ATowerConfig>
+		<STower iId="1" iCamp="2" iMonsterId="1010" fPosX="41.22" fPosZ="0" fRotY="0" iGuardTower="0" iSubType="4" iSeniorPosID="-1" fBornAnimStartTime="1"/>
+		<STower iId="2" iCamp="2" iMonsterId="1016" fPosX="35.53" fPosZ="11" fRotY="-45" iGuardTower="1" iSubType="3" iSeniorPosID="1" fBornAnimStartTime="1"/>
+		<STower iId="3" iCamp="2" iMonsterId="1016" fPosX="31.2" fPosZ="0" fRotY="-90" iGuardTower="1" iSubType="3" iSeniorPosID="2" fBornAnimStartTime="1"/>
+		<STower iId="4" iCamp="2" iMonsterId="1016" fPosX="35.53" fPosZ="-11" fRotY="-135" iGuardTower="1" iSubType="3" iSeniorPosID="3" fBornAnimStartTime="1"/>
+		<STower iId="5" iCamp="2" iMonsterId="1014" fPosX="26.45" fPosZ="21.46" fRotY="-45" iGuardTower="2" iSubType="2" iSeniorPosID="1" fBornAnimStartTime="1"/>
+		<STower iId="6" iCamp="2" iMonsterId="1014" fPosX="21.2" fPosZ="-1.38" fRotY="-90" iGuardTower="3" iSubType="2" iSeniorPosID="2" fBornAnimStartTime="1"/>
+		<STower iId="7" iCamp="2" iMonsterId="1014" fPosX="22.1" fPosZ="-25.2" fRotY="-135" iGuardTower="4" iSubType="2" iSeniorPosID="3" fBornAnimStartTime="1"/>
+		<STower iId="8" iCamp="2" iMonsterId="1008" fPosX="11.21" fPosZ="35.9" fRotY="-45" iGuardTower="5" iSubType="1" iSeniorPosID="1" fBornAnimStartTime="1"/>
+		<STower iId="9" iCamp="2" iMonsterId="1008" fPosX="10.18" fPosZ="-1.48" fRotY="-90" iGuardTower="6" iSubType="1" iSeniorPosID="2" fBornAnimStartTime="1"/>
+		<STower iId="10" iCamp="2" iMonsterId="1008" fPosX="11.77" fPosZ="-36.04" fRotY="-135" iGuardTower="7" iSubType="1" iSeniorPosID="3" fBornAnimStartTime="1"/>
+
+		<STower iId="11" iCamp="1" iMonsterId="1009" fPosX="-41.22" fPosZ="0" fRotY="0" iGuardTower="0" iSubType="4" iSeniorPosID="-1" fBornAnimStartTime="1"/>
+		<STower iId="12" iCamp="1" iMonsterId="1015" fPosX="-35.53" fPosZ="-11" fRotY="135" iGuardTower="11" iSubType="3" iSeniorPosID="6" fBornAnimStartTime="1"/>
+		<STower iId="13" iCamp="1" iMonsterId="1015" fPosX="-31.2" fPosZ="0" fRotY="90" iGuardTower="11" iSubType="3" iSeniorPosID="5" fBornAnimStartTime="1"/>
+		<STower iId="14" iCamp="1" iMonsterId="1015" fPosX="-35.53" fPosZ="11" fRotY="45" iGuardTower="11" iSubType="3" iSeniorPosID="4" fBornAnimStartTime="1"/>
+		<STower iId="15" iCamp="1" iMonsterId="1013" fPosX="-26.45" fPosZ="-21.46" fRotY="135" iGuardTower="12" iSubType="2" iSeniorPosID="6" fBornAnimStartTime="1"/>
+		<STower iId="16" iCamp="1" iMonsterId="1013" fPosX="-21.2" fPosZ="1.38" fRotY="90" iGuardTower="13" iSubType="2" iSeniorPosID="5" fBornAnimStartTime="1"/>
+		<STower iId="17" iCamp="1" iMonsterId="1013" fPosX="-22.1" fPosZ="25" fRotY="45" iGuardTower="14" iSubType="2" iSeniorPosID="4" fBornAnimStartTime="1"/>
+		<STower iId="18" iCamp="1" iMonsterId="1007" fPosX="-11.21" fPosZ="-35.9" fRotY="135" iGuardTower="15" iSubType="1" iSeniorPosID="6" fBornAnimStartTime="1"/>
+		<STower iId="19" iCamp="1" iMonsterId="1007" fPosX="-10.18" fPosZ="1.48" fRotY="90" iGuardTower="16" iSubType="1" iSeniorPosID="5" fBornAnimStartTime="1"/>
+		<STower iId="20" iCamp="1" iMonsterId="1007" fPosX="-11.77" fPosZ="36.04" fRotY="45" iGuardTower="17" iSubType="1" iSeniorPosID="4" fBornAnimStartTime="1"/>
+		<STower iId="21" iCamp="2" iMonsterId="1011" fPosX="52" fPosZ="0" fRotY="90" iGuardTower="0" iSubType="0" iSeniorPosID="-1" fBornAnimStartTime="1"/>
+		<STower iId="22" iCamp="1" iMonsterId="1012" fPosX="-52" fPosZ="0" fRotY="45" iGuardTower="0" iSubType="0" iSeniorPosID="-1" fBornAnimStartTime="1"/>
+	</ATowerConfig>
+	<ATowerIconOffset>
+		<SIconOffset iId="5" fPosX="0" fPosY="0"/>
+		<SIconOffset iId="6" fPosX="0" fPosY="0"/>
+	</ATowerIconOffset>
+	<APathConfig>
+
+		<SPosTarget iId="2" iCamp="2" fPosX="36.4" fPosZ="0" fRosY="-72" iStartTime="10000" ><!--中路-->
+			<STarget iId="1" fPosX="31.54" fPosZ="1.5"/>
+			<STarget iId="2" fPosX="24.77" fPosZ="0.82"/>
+			<STarget iId="3" fPosX="9.69" fPosZ="0.13"/>
+			<STarget iId="4" fPosX="0.01" fPosZ="-0.01"/>
+			<STarget iId="5" fPosX="-9.69" fPosZ="-0.13"/>
+			<STarget iId="6" fPosX="-24.77" fPosZ="-0.82"/>
+			<STarget iId="7" fPosX="-31.54" fPosZ="-1.5"/>
+			<STarget iId="8" fPosX="-38.4" fPosZ="0"/> 
+		</SPosTarget>
+
+		<SPosTarget iId="5" iCamp="1" fPosX="-36.4" fPosZ="0" fRosY="106" iStartTime="10000"><!--中路-->
+			<STarget iId="1" fPosX="-31.54" fPosZ="-1.5"/>
+			<STarget iId="2" fPosX="-24.77" fPosZ="-0.82"/>
+			<STarget iId="3" fPosX="-9.69" fPosZ="-0.13"/>
+			<STarget iId="4" fPosX="-0.01" fPosZ="0.01"/>
+			<STarget iId="5" fPosX="9.69" fPosZ="0.13"/>
+			<STarget iId="6" fPosX="24.77" fPosZ="0.82"/>
+			<STarget iId="7" fPosX="31.54" fPosZ="1.5"/>
+			<STarget iId="8" fPosX="38.4" fPosZ="0"/> 
+		</SPosTarget>
+
+	</APathConfig>
+	
+	<!--AI优化所用的路点 iCamp:1表示蓝色方，2表示红色方-->
+	<AIOptimizationPath>
+
+		<SPosTargetAI iId="1" iCamp="2" fPosX="37.4" fPosZ="2.6" fRosY="-18" iStartTime="10066" > <!--下路-->
+			<STargetAI iId="1" fPosX="47.92" fPosZ="0"/>
+			<STargetAI iId="2" fPosX="5.33" fPosZ="39.84"/>
+			<STargetAI iId="3" fPosX="-5.33" fPosZ="39.84"/>
+			<STargetAI iId="4" fPosX="-47.92" fPosZ="0"/>	
+		</SPosTargetAI>
+		<SPosTargetAI iId="2" iCamp="2" fPosX="36.4" fPosZ="0" fRosY="-72" iStartTime="10000" ><!--中路-->
+			<STargetAI iId="1" fPosX="47.92" fPosZ="0"/>
+			<STargetAI iId="2" fPosX="-47.92" fPosZ="0"/>
+		</SPosTargetAI>
+		<SPosTargetAI iId="3" iCamp="2" fPosX="37.4" fPosZ="-2.6" fRosY="-161" iStartTime="10132" ><!--上路-->
+			<STargetAI iId="1" fPosX="47.92" fPosZ="0"/>
+			<STargetAI iId="2" fPosX="5.33" fPosZ="-39.84"/>
+			<STargetAI iId="3" fPosX="-5.33" fPosZ="-39.84"/>
+			<STargetAI iId="4" fPosX="-47.92" fPosZ="0"/>	
+		</SPosTargetAI>
+		<SPosTargetAI iId="4" iCamp="1" fPosX="-37.4" fPosZ="2.6" fRosY="18" iStartTime="10066"><!--上路-->
+			<STargetAI iId="1" fPosX="-47.92" fPosZ="0"/>
+			<STargetAI iId="2" fPosX="-5.33" fPosZ="39.84"/>
+			<STargetAI iId="3" fPosX="5.33" fPosZ="39.84"/>
+			<STargetAI iId="4" fPosX="47.92" fPosZ="0"/>	
+		</SPosTargetAI>
+		<SPosTargetAI iId="5" iCamp="1" fPosX="-36.4" fPosZ="0" fRosY="106" iStartTime="10000"><!--中路-->
+			<STargetAI iId="1" fPosX="-47.92" fPosZ="0"/>
+			<STargetAI iId="2" fPosX="47.92" fPosZ="0"/>
+		</SPosTargetAI>
+		<SPosTargetAI iId="6" iCamp="1" fPosX="-37.4" fPosZ="-2.6" fRosY="161" iStartTime="10132"><!--下路-->
+			<STargetAI iId="1" fPosX="-47.92" fPosZ="0"/>
+			<STargetAI iId="2" fPosX="-5.33" fPosZ="-39.84"/>
+			<STargetAI iId="3" fPosX="5.33" fPosZ="-39.84"/>
+			<STargetAI iId="4" fPosX="47.92" fPosZ="0"/>
+		</SPosTargetAI>
+
+	</AIOptimizationPath>
+  <ABhTree>
+	</ABhTree>
+		<AIPartolPath>
+		<SPosTargetAI iId="2" iCamp="2" fPosX="37.4" fPosZ="2.6" fRosY="-18" iStartTime="10066" > <!--上路-->
+		  <STargetAI iId="1" fPosX="3.5" fPosZ="13.5"/>  
+		  <STargetAI iId="2" fPosX="2.5" fPosZ="16"/>  
+		  <STargetAI iId="3" fPosX="-1" fPosZ="16"/>  
+		  <STargetAI iId="4" fPosX="-2.5" fPosZ="13.5"/>
+		  <STargetAI iId="5" fPosX="-1" fPosZ="11"/>
+	      <STargetAI iId="6" fPosX="2" fPosZ="11"/>
+		</SPosTargetAI>
+		<SPosTargetAI iId="1" iCamp="2" fPosX="37.4" fPosZ="2.6" fRosY="-18" iStartTime="10066" > <!--下路-->
+		  <STargetAI iId="1" fPosX="-3.5" fPosZ="-13.5"/>
+          <STargetAI iId="2" fPosX="-2.5" fPosZ="-16"/>  	
+          <STargetAI iId="3" fPosX="1" fPosZ="-16"/> 	
+		  <STargetAI iId="4" fPosX="2.5" fPosZ="-13.5"/>	
+		  <STargetAI iId="5" fPosX="1" fPosZ="-11"/>
+		  <STargetAI iId="6" fPosX="-2" fPosZ="-11"/>
+		</SPosTargetAI>
+	</AIPartolPath>
+	<ASoldierConfig iSoldierDelayTime="1000"  iWaveDelayTime="30000">
+	
+		<!--每iWaveMuti波出一次，-->
+			<!--高地塔死亡后,无大龙buff出iSeniorId，有大龙buff出iSpecialSeniorId-->
+			<!--高地塔死亡前,当前波数大于等于iWaveStart，无大龙buff，出iWaveId， 有大龙buff，出iSpecialWaveId-->
+			<!--高地塔死亡前,当前波数小于iWaveStart，无大龙buff，出iBaseId， 有大龙buff，出iSpecialBaseId-->
+			<!--iSubBaseType->iBaseId/iSpecialBaseId/的小兵类型，iSubWaveType->iWaveId/iSpecialWaveId的小兵类型，iSubSeniorIdType->iSeniorId/iSpecialSeniorId的小兵类型 -->
+		<SCamp iId="1" >
+			<SSoldier iStartBornWave="1" iBaseId="1001" iWaveId="1001" iSeniorId="1019" iSpecialBaseId="1023" iSpecialWaveId="1023" iSpecialSeniorId="1031" iWaveMuti="1" iWaveStart="8" iSubBaseType="1" iSubWaveType="1" iSubSeniorIdType="4"/>
+			<SSoldier iStartBornWave="1" iBaseId="1001" iWaveId="1002" iSeniorId="1020" iSpecialBaseId="1023" iSpecialWaveId="1024" iSpecialSeniorId="1032" iWaveMuti="1" iWaveStart="8" iSubBaseType="1" iSubWaveType="2" iSubSeniorIdType="1"/>  		
+			<SSoldier iStartBornWave="1" iBaseId="1002" iWaveId="1003" iSeniorId="1017" iSpecialBaseId="1024" iSpecialWaveId="1025" iSpecialSeniorId="1029" iWaveMuti="1" iWaveStart="8" iSubBaseType="2" iSubWaveType="3" iSubSeniorIdType="3"/>
+		</SCamp>
+		<SCamp iId="2" >
+			<SSoldier iStartBornWave="1" iBaseId="1004" iWaveId="1004" iSeniorId="1021" iSpecialBaseId="1026" iSpecialWaveId="1026" iSpecialSeniorId="1033" iWaveMuti="1" iWaveStart="8" iSubBaseType="1" iSubWaveType="1" iSubSeniorIdType="4"/>
+			<SSoldier iStartBornWave="1" iBaseId="1004" iWaveId="1005" iSeniorId="1022" iSpecialBaseId="1026" iSpecialWaveId="1027" iSpecialSeniorId="1034" iWaveMuti="1" iWaveStart="8" iSubBaseType="1" iSubWaveType="2" iSubSeniorIdType="1"/>  		
+			<SSoldier iStartBornWave="1" iBaseId="1005" iWaveId="1006" iSeniorId="1018" iSpecialBaseId="1027" iSpecialWaveId="1028" iSpecialSeniorId="1030" iWaveMuti="1" iWaveStart="8" iSubBaseType="2" iSubWaveType="3" iSubSeniorIdType="3"/>
+		</SCamp>
+	</ASoldierConfig>
+	
+	
+	<ABossRewardConfig iSoldierDelayTime="1000" >
+		<SCCamp iId="1" >
+			<SSSoldier iBaseId="2010" />			
+		</SCCamp>
+		<SCCamp iId="2" >
+			<SSSoldier iBaseId="2010" />
+		</SCCamp>
+	</ABossRewardConfig>
+	
+	<AMonsterCache>
+		<SMonsterCache iId="1001" iCacheNum="24" iEffId="0" iMainTowerCamp="0" iIsSpecialBossSoldier="0"/>
+		<SMonsterCache iId="1002" iCacheNum="12"/>
+		<SMonsterCache iId="1003" iCacheNum="6"/>
+		<SMonsterCache iId="1004" iCacheNum="24"/>
+		<SMonsterCache iId="1005" iCacheNum="12"/>
+		<SMonsterCache iId="1006" iCacheNum="6"/>
+		<SMonsterCache iId="1009" iCacheNum="1" iMainTowerCamp="1"/>
+		<SMonsterCache iId="1007" iCacheNum="3"/>
+		<SMonsterCache iId="1010" iCacheNum="1" iMainTowerCamp="2"/>
+		<SMonsterCache iId="1008" iCacheNum="3"/>
+		<SMonsterCache iId="2002" iCacheNum="1"/>
+		<SMonsterCache iId="2003" iCacheNum="1"/>
+		<SMonsterCache iId="2004" iCacheNum="2"/>
+		<SMonsterCache iId="2005" iCacheNum="2"/>
+		<SMonsterCache iId="2006" iCacheNum="2"/>
+		<SMonsterCache iId="2007" iCacheNum="2"/>
+		<SMonsterCache iId="2008" iCacheNum="2"/>
+		<SMonsterCache iId="2009" iCacheNum="2"/>
+		<SMonsterCache iId="2010" iCacheNum="1" iIsSpecialBossSoldier="1"/>
+		<SMonsterCache iId="1013" iCacheNum="3"/>
+		<SMonsterCache iId="1014" iCacheNum="3"/>
+		<SMonsterCache iId="1015" iCacheNum="3"/>
+		<SMonsterCache iId="1016" iCacheNum="3"/>
+		<SMonsterCache iId="1017" iCacheNum="6"/>
+		<SMonsterCache iId="1018" iCacheNum="6"/>
+		<SMonsterCache iId="1019" iCacheNum="6"/>
+		<SMonsterCache iId="1020" iCacheNum="6"/>
+		<SMonsterCache iId="1021" iCacheNum="6"/>
+		<SMonsterCache iId="1022" iCacheNum="6"/>
+		<SMonsterCache iId="2011" iCacheNum="2"/>
+		<SMonsterCache iId="2012" iCacheNum="2"/>
+		<SMonsterCache iId="2050" iCacheNum="1"/>
+		<SMonsterCache iId="2051" iCacheNum="1"/>
+		<SMonsterCache iId="2052" iCacheNum="1"/>
+		<SMonsterCache iId="2053" iCacheNum="1"/>
+		<SMonsterCache iId="2056" iCacheNum="2"/>
+		<SMonsterCache iId="2057" iCacheNum="2"/>
+		<SMonsterCache iId="2058" iCacheNum="2"/>
+		<SMonsterCache iId="2059" iCacheNum="2"/>
+		<!-- next2025资源 -->
+		<SMonsterCache iId="2161" iCacheNum="1"/>	    <!-- 滑翔伞	-->
+		<SMonsterCache iId="2162" iCacheNum="1"/>	    <!-- 滑翔伞	-->
+		<SMonsterCache iId="2163" iCacheNum="1"/>	    <!-- 滑翔伞	-->
+		<SMonsterCache iId="2164" iCacheNum="1"/>	    <!-- 滑翔伞	-->
+		<SMonsterCache iId="2165" iCacheNum="1"/>	    <!-- 滑翔伞	-->
+		<SMonsterCache iId="2166" iCacheNum="1"/>	    <!-- 滑翔伞	-->
+		<SMonsterCache iId="2167" iCacheNum="1"/>	    <!-- 滑翔伞	-->
+		<SMonsterCache iId="2169" iCacheNum="1"/>	    <!-- 玩法4河道水流	-->
+		<!-- next2025资源魔方资源 -->
+		<SMonsterCache iId="2171" iCacheNum="1"/>	   <!-- 魔方玩法1	-->	   
+		<SMonsterCache iId="2172" iCacheNum="1"/>	   <!-- 魔方玩法2	-->
+		<SMonsterCache iId="2173" iCacheNum="1"/>	   <!-- 魔方玩法3	-->
+		<SMonsterCache iId="2174" iCacheNum="1"/>	   <!-- 魔方玩法4	-->
+		<SMonsterCache iId="2175" iCacheNum="1"/>	   <!-- 魔方玩法1中路	-->
+		<SMonsterCache iId="2176" iCacheNum="1"/>	   <!-- 魔方玩法2中路	-->
+		<SMonsterCache iId="2177" iCacheNum="1"/>	   <!-- 魔方玩法3中路	-->
+		<SMonsterCache iId="2178" iCacheNum="1"/>	   <!-- 魔方玩法4中路	-->
+		<!-- 圣殿岛buff场景特效 -->
+		<SMonsterCache iId="2080" iCacheNum="1"/>	    <!-- 蓝buff特效		-->
+		<SMonsterCache iId="2085" iCacheNum="1"/>	    <!-- 蓝buff特效		-->		
+		<SMonsterCache iId="2081" iCacheNum="2"/>	    <!-- 蓝buff特效		-->
+		<SMonsterCache iId="2082" iCacheNum="2"/>	  <!-- 蓝buff特效2 -->	
+		<SMonsterCache iId="2083" iCacheNum="2"/>	    <!-- 红buff特效 -->			
+	</AMonsterCache>
+	<!-- iSubType 
+		OTHER = 0, //其他野怪
+        sishen = 1, //死神
+        zhumo = 2,//蛛魔
+        lingzhu = 3,//神龟
+        shengui = 4,//领主
+         -->
+	<AMonsterConfig iOmnipotenceMonsterId="2079">
+		<SMonster iId="3" iMonsterId="2006" fPosX="-14.1" fPosZ="21.2" fRotY="120" iStartTime="1" iRefreshTime="70" iSubType="0" iUIShow="0" iPartner="0" iSkill="0" iIconID="1"/> <!-- 蜥蜴人2 -->
+		<SMonster iId="4" iMonsterId="2005" fPosX="-14.3" fPosZ="12.4" fRotY="-170" iStartTime="1" iRefreshTime="120" iSubType="2" iPartner="2" iIconID="2" iEvent1="1"/> <!-- 紫Buff2 -->
+		<SMonster iId="5" iMonsterId="2012" fPosX="-16" fPosZ="10.9" fRotY="180" iStartTime="1" iRefreshTime="120" iSubType="0" iPartner="2" iIconID="2"/> <!-- 紫Buff小2 -->
+		<SMonster iId="6" iMonsterId="2009" fPosX="-11.8" fPosZ="-12.5" fRotY="30" iStartTime="1" iRefreshTime="70" iSubType="0" iIconID="3"/> <!-- 独眼兽/熊2 -->
+		<SMonster iId="7" iMonsterId="2004" fPosX="-17.6" fPosZ="-13.3" fRotY="-72.7" iStartTime="2" iRefreshTime="120" iSubType="2" iIconID="4" iEvent1="2"/> <!-- 橙Buff2 -->
+		<SMonster iId="8" iMonsterId="2008" fPosX="-10.8" fPosZ="-23.6" fRotY="-140" iStartTime="2" iRefreshTime="70" iSubType="0" iEndTime="0"  iAddEndTime="5" iMonsterNodeDeadId="1" iMonsterNodeReliveId="0"  iMonsterNodeWaitTime="0" iPartner="4" iIconID="5"/> <!-- 甲虫2 -->
+		<SMonster iId="9" iMonsterId="2006" fPosX="14.1" fPosZ="-21.2" fRotY="-60" iStartTime="1" iRefreshTime="70" iSubType="0" iIconID="6"/> <!-- 蜥蜴人1 -->
+		<SMonster iId="10" iMonsterId="2005" fPosX="14.3" fPosZ="-12.4" fRotY="10" iStartTime="1" iRefreshTime="120" iSubType="2" iPartner="3" iIconID="7" iEvent1="3"/> <!-- 紫Buff1 -->
+		<SMonster iId="11" iMonsterId="2012" fPosX="16" fPosZ="-10.9" fRotY="0" iStartTime="1" iRefreshTime="120" iSubType="0" iPartner="3" iIconID="7"/> <!-- 紫Buff小1 -->
+		<SMonster iId="12" iMonsterId="2009" fPosX="11.8" fPosZ="12.5" fRotY="-150" iStartTime="1" iRefreshTime="70" iSubType="0" iIconID="8"/> <!-- 独眼兽/熊1 -->
+		<SMonster iId="13" iMonsterId="2004" fPosX="17.6" fPosZ="13.3" fRotY="107.3" iStartTime="2" iRefreshTime="120" iSubType="2" iIconID="9" iEvent1="4"/> <!-- 橙Buff1 -->
+		<SMonster iId="14" iMonsterId="2008" fPosX="10.8" fPosZ="23.6" fRotY="40" iStartTime="2" iRefreshTime="70" iSubType="0" iEndTime="0"  iAddEndTime="5" iMonsterNodeDeadId="2" iMonsterNodeReliveId="0"  iMonsterNodeWaitTime="0" iPartner="5" iIconID="10"/> <!-- 甲虫1 -->
+		<SMonster iId="15" iMonsterId="2013" fPosX="3.76" fPosZ="-29.9" fRotY="-90" iStartTime="5" iRefreshTime="15" iSubType="9" iEndTime="85"  iAddEndTime="5" iMonsterNodeDeadId="0" iMonsterNodeReliveId="3"  iMonsterNodeWaitTime="0" iIconID="11"/> <!-- 小金币蟹1 -->
+		<SMonster iId="16" iMonsterId="2013" fPosX="-3.82" fPosZ="29.78" fRotY="90" iStartTime="5" iRefreshTime="15" iSubType="9" iEndTime="85"  iAddEndTime="5" iMonsterNodeDeadId="0" iMonsterNodeReliveId="4"  iMonsterNodeWaitTime="0" iIconID="12"/> <!-- 小金币蟹2 -->
+		<SMonster iId="17" iMonsterId="2003" fPosX="-0.51" fPosZ="-20.76" fRotY="0" iStartTime="1" iRefreshTime="60" iSubType="3"/> <!-- 神龟 右下 -->
+		<SMonster iId="18" iMonsterId="2002" fPosX="0.32" fPosZ="20.42" fRotY="180" iStartTime="1" iRefreshTime="60" iSubType="4"/> <!-- 领主 左上 -->
+		<SMonster iId="19" iMonsterId="2050" fPosX="-12.1" fPosZ="17.4" fRotY="77.6" iStartTime="4" iRefreshTime="45" iSubType="6" iUIShow="10" iIconID="13"/> <!-- 风暴之眼 右上 -->
+		<SMonster iId="20" iMonsterId="2051" fPosX="-12.8" fPosZ="-18.2" fRotY="119.3" iStartTime="4" iRefreshTime="45" iSubType="6" iUIShow="10" iIconID="14"/> <!-- 风暴之眼 左上 -->
+		<SMonster iId="21" iMonsterId="2052" fPosX="12.1" fPosZ="-17.4" fRotY="138" iStartTime="4" iRefreshTime="45" iSubType="6" iUIShow="10" iIconID="15"/> <!-- 风暴之眼 左下 -->
+		<SMonster iId="22" iMonsterId="2053" fPosX="12.8" fPosZ="18.2" fRotY="59.8" iStartTime="4" iRefreshTime="45" iSubType="6" iUIShow="10" iIconID="16"/> <!-- 风暴之眼 右下 -->
+	</AMonsterConfig>
+		<!-- 小地图的野怪 怪物组   sMonsterIds SMonster的iId  fPosX fPosZ 小地图显示的坐标（场景坐标） iIcon 参考怪物配置的 iSubType : 新功能更新将其废弃 -->
+	<!-- <AMonsterGroupConfig> -->
+	<!--	<SMonsterGroup  iGroupId="2" fPosX="-13.4" fPosZ="12.6" iIcon="2"/> -->
+	<!--	<SMonsterGroup  iGroupId="3" fPosX="13.4" fPosZ="-12.6" iIcon="2"/> -->
+	<!-- </AMonsterGroupConfig> -->
+	     
+	<!-- 配置小地图上图标的显示：iIconID；iType 类型（0默认大小，1改变大小：iSizeX="18" iSizeY="18"） -->
+    <AMonsterUIMiniMapShowConfig>
+		<SMonsterUIMiniMapShow  iId="1" iType="0" fPosX="-13.8" fPosZ="20.7" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffRecover"/> <!-- 蜥蜴人2 -->
+		<SMonsterUIMiniMapShow  iId="2" iType="0" fPosX="-13.7" fPosZ="11.6" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffAtk"/> <!-- 紫Buff2 -->
+		<SMonsterUIMiniMapShow  iId="3" iType="0" fPosX="-11.8" fPosZ="-12.5" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffRecover"/> <!-- 独眼兽/熊2 -->
+		<SMonsterUIMiniMapShow  iId="4" iType="0" fPosX="-16.3" fPosZ="-12.7" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffAtk"/> <!-- 橙Buff2 -->
+		<SMonsterUIMiniMapShow  iId="5" iType="0" fPosX="-9.9" fPosZ="-22.5" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffRecover"/> <!-- 甲虫2 -->
+		<SMonsterUIMiniMapShow  iId="6" iType="0" fPosX="14.1" fPosZ="-21.2" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffRecover"/> <!-- 蜥蜴人1 -->
+		<SMonsterUIMiniMapShow  iId="7" iType="0" fPosX="14.4" fPosZ="-12.2" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffAtk"/> <!-- 紫Buff1 -->
+		<SMonsterUIMiniMapShow  iId="8" iType="0" fPosX="11.8" fPosZ="12.5" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffRecover"/> <!-- 独眼兽/熊1 -->
+		<SMonsterUIMiniMapShow  iId="9" iType="0" fPosX="16.2" fPosZ="12.9" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffAtk"/> <!-- 橙Buff1 -->
+		<SMonsterUIMiniMapShow  iId="10" iType="0" fPosX="10.7" fPosZ="22.5" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffRecover"/> <!-- 甲虫1 -->
+		<SMonsterUIMiniMapShow  iId="11" iType="0" fPosX="4" fPosZ="-28.2" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffGold"/> <!-- 小金币蟹1 -->
+		<SMonsterUIMiniMapShow  iId="12" iType="0" fPosX="-4" fPosZ="28.2" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffGold"/> <!-- 小金币蟹2 -->
+		<SMonsterUIMiniMapShow  iId="13" iType="0" fPosX="-12.1" fPosZ="17.4" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffWind"/> <!-- 风暴之眼 右上 -->
+		<SMonsterUIMiniMapShow  iId="14" iType="0" fPosX="-12.8" fPosZ="-18.2" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffWind"/> <!-- 风暴之眼 左上 -->
+		<SMonsterUIMiniMapShow  iId="15" iType="0" fPosX="12.1" fPosZ="-17.4" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffWind"/> <!-- 风暴之眼 左下 -->
+		<SMonsterUIMiniMapShow  iId="16" iType="0" fPosX="12.8" fPosZ="18.2" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffWind"/> <!-- 风暴之眼 右下 -->
+		<SMonsterUIMiniMapShow  iId="17" iType="0" fPosX="-0.51" fPosZ="-20.76" sIcon1="Atlas_BattleGround" sIcon2="Map_Turtle01"/> <!-- 领主 左上 -->
+		<SMonsterUIMiniMapShow  iId="18" iType="0" fPosX="1" fPosZ="20.42" sIcon1="Atlas_BattleGround" sIcon2="Map_Lord03"/> <!-- 神龟 右下 -->
+		<SMonsterUIMiniMapShow  iId="23" iType="0" fPosX="0" fPosZ="11" sIcon1="Atlas_BattleGround" sIcon2="Map_Monster03"/> <!-- 石岬灵龟 右下 -->
+		<SMonsterUIMiniMapShow  iId="24" iType="0" fPosX="0" fPosZ="-11" sIcon1="Atlas_BattleGround" sIcon2="Map_Monster03"/> <!-- 石岬灵龟 左上 -->
+	</AMonsterUIMiniMapShowConfig>
+	
+	<!-- 配置小地图上图标的显示的事件（图标更替）iEvent；配置在野怪对应要用iEvent1。Time每秒值单位为1。其中：
+		 iType=1领主专用；
+		 iType=2神龟专用；
+		 iType=3表示从对局开始计算时间（图标在指定时间、闪烁光圈、播放音效（sSoundName="ok"  sEffect="ok"  iTipMsgID="12"仅能走ShowMsg），并在屏幕正中央提示“风暴之眼已刷新”。此类型不能同一个怪物叠加使用）；
+		 iType=4表示在刷新前特定时间显示图标 -->
+	<AMonsterEventConfig>
+		<SMonsterEvent iId="1" iType="4" iEventTime="15" sIcon="Atlas_BattleGround/Map_BuffAtk;Atlas_BattleGround/Map_Monster04"/> <!-- 紫Buff2 刷新时；刷新前 -->
+		<SMonsterEvent iId="2" iType="4" iEventTime="15" sIcon="Atlas_BattleGround/Map_BuffAtk;Atlas_BattleGround/Map_Monster04"/> <!-- 橙Buff2 刷新时；刷新前 -->
+		<SMonsterEvent iId="3" iType="4" iEventTime="15" sIcon="Atlas_BattleGround/Map_BuffAtk;Atlas_BattleGround/Map_Monster04"/> <!-- 橙Buff1 刷新时；刷新前 -->
+		<SMonsterEvent iId="4" iType="4" iEventTime="15" sIcon="Atlas_BattleGround/Map_BuffAtk;Atlas_BattleGround/Map_Monster04"/> <!-- 橙Buff1 刷新时；刷新前 -->
+		<SMonsterEvent iId="5" iType="4" iEventTime="15" sIcon="Atlas_BattleGround/Map_Monster03;Atlas_BattleGround/Map_Monster04"/> <!-- 石岬灵龟 右下 刷新时；刷新前 -->
+		<SMonsterEvent iId="6" iType="4" iEventTime="15" sIcon="Atlas_BattleGround/Map_Monster03;Atlas_BattleGround/Map_Monster04"/> <!-- 石岬灵龟 左上 刷新时；刷新前 -->
+		<SMonsterEvent iId="7" iType="5" iEventTime="720" sSoundName="Play_lord_small_born" sEffect="ui_xinhaoquan_huang" iTipMsgID="17633" sIcon="Atlas_BattleGround/Map_Lord03"/> <!-- 720s领主强化 -->
+	</AMonsterEventConfig>
+		
+	<!-- 甲虫和寄居蟹的配置 -->
+	<AMonsterNodeConfig>
+    <SMonsterNode  iId="1" iMonsterId="2059" fPosX="-10.8" fPosZ="-23.6" fRotY="-140" iEndTime="15"  iAddEndTime="5" iReplaceWaitTime="0"  iSubType="8"/>
+    <SMonsterNode  iId="2" iMonsterId="2059" fPosX="10.8" fPosZ="23.6" fRotY="40" iEndTime="15"  iAddEndTime="5" iReplaceWaitTime="0"  iSubType="8"/> 
+	<SMonsterNode  iId="3" iMonsterId="2011" fPosX="5.1" fPosZ="-29.8" fRotY="-90" iRefreshTime="120" iAddEndTime="5" iReplaceWaitTime="0" iSubType="0"  iIconID="11" />
+    <SMonsterNode  iId="4" iMonsterId="2011" fPosX="-5.1" fPosZ="29.8" fRotY="90" iRefreshTime="120" iAddEndTime="5" iReplaceWaitTime="0" iSubType="0"  iIconID="12"/>
+    </AMonsterNodeConfig>
+	
+	<!-- 河道巡逻加血怪：石岬灵龟  -->
+	<AMoneyBoxConfig iStartTime="10000" iRefreshTime="10" iRandomMonster="1">
+		<!--iPreTime提前的时间  iPreSkill提前释放的技能 fPrePosX/fPrePosY  提前释放的技能的坐标-->
+		<SSMonster iId="21" iMonsterID="2056" fPosX="-6.5" fPosZ="15" iUIShow="100" iEvent1="5" iIconID="23" iPreTime="1800" iPreSkill="33099" fPrePosX="-6.5" fPrePosY="15"> <!-- 石岬灵龟 右下 -->
+			<SSTarget iId="1" fPosX="-1" fPosZ="15"/>
+			<SSTarget iId="2" fPosX="-1.5" fPosZ="12"/>
+			<SSTarget iId="3" fPosX="-1.5" fPosZ="9.5"/>
+			<SSTarget iId="4" fPosX="-1" fPosZ="8.5"/>
+			<SSTarget iId="5" fPosX="0" fPosZ="8.5"/>
+			<SSTarget iId="6" fPosX="1" fPosZ="9.5"/>
+			<SSTarget iId="7" fPosX="2" fPosZ="12"/>
+			<SSTarget iId="8" fPosX="2.5" fPosZ="15"/>
+		</SSMonster>			
+		<SSMonster iId="22" iMonsterID="2057" fPosX="6.5" fPosZ="-15" iUIShow="100" iEvent1="6" iIconID="24" iPreTime="1800" iPreSkill="33099" fPrePosX="6.5" fPrePosY="-15"> <!-- 石岬灵龟 左上 -->
+			<SSTarget iId="1" fPosX="1" fPosZ="-15"/>
+			<SSTarget iId="2" fPosX="1.5" fPosZ="-12"/>
+			<SSTarget iId="3" fPosX="1.5" fPosZ="-9.5"/>
+			<SSTarget iId="4" fPosX="1" fPosZ="-8.5"/>
+			<SSTarget iId="5" fPosX="0" fPosZ="-8.5"/>
+			<SSTarget iId="6" fPosX="-1" fPosZ="-9.5"/>
+			<SSTarget iId="7" fPosX="-2" fPosZ="-12"/>
+			<SSTarget iId="8" fPosX="-2.5" fPosZ="-15"/>		
+		</SSMonster>
+	</AMoneyBoxConfig>
+
+  <ARandomMonsterConfig >
+  </ARandomMonsterConfig>
+ 
+ 	<AMoneyBoxConfig >
+	</AMoneyBoxConfig>
+	
+<!--  新野怪配置
+		WildBasicContainer 配置 :		
+		iBasicId 唯一id,对应 WildNormalBornConf、WildDeathBornConf 里的iBasicId
+		iSubType 怪物类型,和之前配置一样
+		iUIShow 和以前配置一样
+		iIconId 野怪icon和坐标的修正配置 对应 WildIconConf 里的iIconId
+		iPartnerId 怪物组id
+		iReliveCount 复活次数,填0表示无限
+		iSkill 为1的时候会以 iMonsterId 作为技能id来释放这个技能,应该是之前生存用的
+		iAutoDeathTime 自动死亡的战场时间
+		iStandbyTime 自动死亡时检测的free状态的时间
+		sRandPosIds 随机出生点,填对应 WildRandPos 里的iId,分号隔开
+		sRandWayIds 随机出生点和行走路径,对应 WildWalkWay 的iWayId,分号隔开
+		iPreShowId 小地图提前显示配置,可提前显示 自定义图标+复活倒计时,对应 WildPreShow 的 iPreShowId
+		iPreSkillConfId 提前释放技能的配置id,对应 WildPreSkill 里的 iPreSkillConfId
+		iAutoDeathType 自动死亡的类型, 1,//战场时间到了死亡, 2,//持续一定时间死亡
+	-->
+
+	<!--野怪基础信息配置-->
+	<WildBasicContainer>
+
+		<!--紫色BUFF-->
+		<WildBasicConf iBasicId="1" iMonsterId="2005" fPosX="-13.83" fPosZ="11.1" fRotY="-200" fRotX="0" fRotZ="" iSubType="2" iUIShow="0" iIconId="1" iPartnerId="1" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPreShowId="3" arrayiPreSkillConfIds="3;6;7;25;26" iCamp="1"/><!-- 紫Buff1 -->
+		<WildBasicConf iBasicId="2" iMonsterId="2012" fPosX="-15.68" fPosZ="10.58" fRotY="160" iSubType="0" iUIShow="0" iIconId="1" iPartnerId="1" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iCamp="1"/><!-- 小紫Buff1 -->
+		<WildBasicConf iBasicId="3" iMonsterId="2005" fPosX="13.83" fPosZ="-11.1" fRotY="-30" iSubType="2" iUIShow="0" iIconId="3" iPartnerId="2" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPreShowId="3" arrayiPreSkillConfIds="5;8;9;27;28" iCamp="2"/><!-- 紫Buff2 -->
+		<WildBasicConf iBasicId="4" iMonsterId="2012" fPosX="15.85" fPosZ="-10.83" fRotY="-30" iSubType="0" iUIShow="0" iIconId="3" iPartnerId="2" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iCamp="2"/><!-- 小紫Buff2 -->
+		
+		<!--橙buff-->
+		<WildBasicConf iBasicId="9" iMonsterId="2004" fPosX="-18.1" fPosZ="-13.9" fRotY="-72.7" iSubType="1" iUIShow="0" iIconId="9" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPreShowId="3" arrayiPreSkillConfIds="10;11" iCamp="1"/><!-- 橙Buff1 -->
+		<WildBasicConf iBasicId="10" iMonsterId="2004" fPosX="18.1" fPosZ="13.9" fRotY="107.3" iSubType="1" iUIShow="0" iIconId="10" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPreShowId="3" arrayiPreSkillConfIds="12;13" iCamp="2"/><!-- 橙Buff2 -->
+		
+		<!--普通野怪-->
+		<WildBasicConf iBasicId="5" iMonsterId="2006" fPosX="-14.1" fPosZ="21.2" fRotY="120"  iSubType="0" iUIShow="0" iIconId="5" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iCamp="1"/><!-- 蜥蜴人1 -->
+		<WildBasicConf iBasicId="6" iMonsterId="2006" fPosX="14.1" fPosZ="-21.2" fRotY="-60"  iSubType="0" iUIShow="0" iIconId="6" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iCamp="2"/><!-- 蜥蜴人2 -->
+		<WildBasicConf iBasicId="7" iMonsterId="2009" fPosX="-10.9" fPosZ="-12" fRotY="20" iSubType="0" iUIShow="0" iIconId="7" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iCamp="1"/><!-- 熊怪1 -->
+		<WildBasicConf iBasicId="8" iMonsterId="2009" fPosX="10.9" fPosZ="12" fRotY="-150" iSubType="0" iUIShow="0" iIconId="8" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iCamp="2"/><!-- 熊怪2 -->
+		
+		<!--风暴之眼-->
+		<WildBasicConf iBasicId="11" iMonsterId="2050" fPosX="-12.1" fPosZ="17.4" fRotY="77.6"  iSubType="6" iUIShow="10" iIconId="11" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime=""/> <!-- 风暴之眼 右上 -->
+		<WildBasicConf iBasicId="12" iMonsterId="2051" fPosX="-12.8" fPosZ="-18.2" fRotY="119.3" iSubType="6" iUIShow="10" iIconId="12" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime=""/> <!-- 风暴之眼 左上 -->
+		<WildBasicConf iBasicId="13" iMonsterId="2052" fPosX="12.1" fPosZ="-17.4" fRotY="138" iSubType="6" iUIShow="10" iIconId="13" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime=""/> <!-- 风暴之眼 左下 -->
+		<WildBasicConf iBasicId="14" iMonsterId="2053" fPosX="12.8" fPosZ="18.2" fRotY="59.8" iSubType="6" iUIShow="10" iIconId="14" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime=""/> <!-- 风暴之眼 右下 -->
+		
+		<!--甲虫-->
+		<WildBasicConf iBasicId="15" iMonsterId="2008" fPosX="-10.8" fPosZ="-23.6" fRotY="-140" iSubType="0" iUIShow="0" iIconId="15" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iCamp="1"/>
+		<WildBasicConf iBasicId="16" iMonsterId="2008" fPosX="11.06" fPosZ="23.5" fRotY="50" iSubType="0" iUIShow="0" iIconId="16" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iCamp="1"/>
+		<WildBasicConf iBasicId="22" iMonsterId="2059" fPosX="-10.8" fPosZ="-23.6" fRotY="-140" iSubType="0" iUIShow="0" iIconId="15" iPartnerId="0" iReliveCount="" iSkill="" iAutoDeathType="2"  iAutoDeathTime="15000" iStandbyTime="5000" iCamp="2"/>
+		<WildBasicConf iBasicId="23" iMonsterId="2059" fPosX="11.06" fPosZ="23.5" fRotY="50" iSubType="0" iUIShow="0" iIconId="16" iPartnerId="0" iReliveCount="" iSkill="" iAutoDeathType="2"  iAutoDeathTime="15000" iStandbyTime="5000" iCamp="2"/>
+		
+         <!--金币蟹-->
+		<WildBasicConf iBasicId="24" iMonsterId="2011" fPosX="5.03" fPosZ="-30.14" fRotY="-90" iSubType="9" iUIShow="0" iIconId="17" iRoadType="1" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime=""/>
+		<WildBasicConf iBasicId="25" iMonsterId="2011" fPosX="-5.2" fPosZ="30" fRotY="90" iSubType="9" iUIShow="0" iIconId="18" iRoadType="3" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime=""/>
+
+		<!--河道中路小怪-->
+		<WildBasicConf iBasicId="19" iMonsterId="2056" fPosX="-5.5" fPosZ="15.5" fRotY="180" iSubType="5" iUIShow="100" iIconId="19" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPreShowId="4" sRandPosIds="1" sRandWayIds="1" arrayiPreSkillConfIds="1;14;15"/>
+		<WildBasicConf iBasicId="26" iMonsterId="2056" fPosX="5.5" fPosZ="-15.5" fRotY="180" iSubType="5" iUIShow="100" iIconId="26" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPreShowId="4" sRandPosIds="2" sRandWayIds="2" arrayiPreSkillConfIds="2;16;17"/>
+
+		<!--神龟/领主-->
+		<WildBasicConf iBasicId="20" iMonsterId="2003" fPosX="-0.51" fPosZ="-20.76" fRotY="0" iSubType="3" iUIShow="0" iIconId="" iPartnerId="0" iReliveCount="" iSkill="" iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" sRandPosIds="" iPreShowId="1"/><!-- 神龟 -->
+		<WildBasicConf iBasicId="21" iMonsterId="2002" fPosX="0.4" fPosZ="20" fRotY="180" iSubType="4" iUIShow="0" iIconId="" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" sRandPosIds="" iPreShowId="2"/><!-- 领主 -->
+		
+		<!--场景小动物-->
+		<!-- iPerformanceLv 配置显示等级，大于等于iPerformanceLv的会显示。否则不显示。（如：2，表示只在中配以上显示，低配不显示）0:Minimal; 1:low; 2:Middle; 3:high; 4:veryhigh;-->
+	    <WildBasicConf iBasicId="57" iMonsterId="2080" fPosX="-14.79" fPosY="0" fPosZ="12.8" fRotY="0" iSubType="6" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="0"/> <!-- 紫buff阻挡--> 
+	    <WildBasicConf iBasicId="58" iMonsterId="2085" fPosX="13" fPosY="0" fPosZ="-16" fRotY="0" iSubType="6" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="0"/> <!-- 紫buff阻挡--> 		
+      <!--圣殿岛地图buff点特效-->		
+       <WildBasicConf iBasicId="60" iMonsterId="2081" fPosX="-13.83" fPosZ="11.1" fRotY="0"  iSubType="6" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="3"/> <!-- 蓝buff场景特效-->
+       <WildBasicConf iBasicId="61" iMonsterId="2081" fPosX="13.83" fPosZ="-11.1" fRotY="180"  iSubType="6" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="3"/> <!-- 蓝buff场景特效2-->
+       <WildBasicConf iBasicId="62" iMonsterId="2083" fPosX="-18.1" fPosZ="-13.3" fRotY="0"  iSubType="6" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="3"/> <!-- 红buff场景特效-->	
+       <WildBasicConf iBasicId="63" iMonsterId="2083" fPosX="18.1" fPosZ="13.3" fRotY="180"  iSubType="6" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="3"/> <!-- 红buff场景特效-->	  
+
+
+       <!--圣殿岛地图走路草表现-->		
+       <WildBasicConf iBasicId="64" iMonsterId="2086" fPosX="-6.8" fPosZ="15.2" fRotY="0"  iSubType="6" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="3"/> 
+       <WildBasicConf iBasicId="65" iMonsterId="2086" fPosX="6.794"  fPosZ="-15.189" fRotX="0.483" fRotZ="1.68448" fRotY="178.77"  iSubType="6" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="3"/> 
+
+       <!--蓝buff点青雀表现专用特效-->		
+       <WildBasicConf iBasicId="66" iMonsterId="2084" fPosX="-15" fPosZ="12.37" fRotY="0"  iSubType="6" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/> 
+       <WildBasicConf iBasicId="67" iMonsterId="2084" fPosX="14.87" fPosZ="-12.6" fRotY="180"  iSubType="6" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/> 	 
+
+      <!--神龟和领主刷新前地表特效表现-->		
+       <WildBasicConf iBasicId="68" iMonsterId="2087" fPosX="0.35"  fPosY="0" fPosZ="20.64" fRotX="0" fRotY="180"  iSubType="6" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/> <!-- 上路坑-->
+       <WildBasicConf iBasicId="69" iMonsterId="2088" fPosX="-0.4"  fPosY="0" fPosZ="-20.64" fRotX="0" fRotY="0"  iSubType="6" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/> 	<!-- 下路坑-->	   
+
+	</WildBasicContainer>
+
+	<!--默认出生机制野怪配置-->
+	<WildNormalBornContainer>
+
+		<!--紫色BUFF-->
+	    <WildNormalBornConf iBasicId="1" iStartTime="2000" iRefreshTime="90000"/>
+		<WildNormalBornConf iBasicId="2" iStartTime="2000" iRefreshTime="90000"/>
+	    <WildNormalBornConf iBasicId="3" iStartTime="2000" iRefreshTime="90000"/>
+		<WildNormalBornConf iBasicId="4" iStartTime="2000" iRefreshTime="90000"/>
+	    <!--普通野怪-->
+	    <WildNormalBornConf iBasicId="5" iStartTime="4000" iRefreshTime="70000"/>
+		<WildNormalBornConf iBasicId="6" iStartTime="4000" iRefreshTime="70000"/>
+		<WildNormalBornConf iBasicId="7" iStartTime="3000" iRefreshTime="70000"/>
+		<WildNormalBornConf iBasicId="8" iStartTime="3000" iRefreshTime="70000"/>
+		<WildNormalBornConf iBasicId="9" iStartTime="2000" iRefreshTime="90000"/>
+		<WildNormalBornConf iBasicId="10" iStartTime="2000" iRefreshTime="90000"/>
+		<WildNormalBornConf iBasicId="11" iStartTime="4000" iRefreshTime="45000"/>
+		<WildNormalBornConf iBasicId="12" iStartTime="4000" iRefreshTime="45000"/>
+		<WildNormalBornConf iBasicId="13" iStartTime="4000" iRefreshTime="45000"/>
+		<WildNormalBornConf iBasicId="14" iStartTime="4000" iRefreshTime="45000"/>			
+		<!--神龟-->
+		<WildNormalBornConf iBasicId="20" iStartTime="4000" iRefreshTime="60000"/>
+		<!--领主-->
+		<WildNormalBornConf iBasicId="21" iStartTime="4000" iRefreshTime="60000"/>
+		<!--场景小动物-->
+		<!-- 紫buff阻挡--> 	
+	    <WildNormalBornConf iBasicId="57" iStartTime="1000" iRefreshTime="89000"/>
+	    <WildNormalBornConf iBasicId="58" iStartTime="1000" iRefreshTime="89000"/>	
+		<!-- 紫buff阻挡--> 		
+		<!-- 圣殿岛场景buff点野怪特效 -->
+		<WildNormalBornConf iBasicId="60" iStartTime="1000" iRefreshTime="7200000"/>		
+		<WildNormalBornConf iBasicId="61" iStartTime="1000" iRefreshTime="7200000"/>	
+		<WildNormalBornConf iBasicId="62" iStartTime="1000" iRefreshTime="7200000"/>	
+		<WildNormalBornConf iBasicId="63" iStartTime="1000" iRefreshTime="7200000"/>	
+		<!-- 圣殿岛场景走路草特效 -->
+		<WildNormalBornConf iBasicId="64" iStartTime="1000" iRefreshTime="7200000"/>		
+		<WildNormalBornConf iBasicId="65" iStartTime="1000" iRefreshTime="7200000"/>
+		<!-- 蓝buff点青雀表现专用特效 -->
+		<WildNormalBornConf iBasicId="66" iStartTime="1000" iRefreshTime="7200000"/>		
+		<WildNormalBornConf iBasicId="67" iStartTime="1000" iRefreshTime="7200000"/>	
+		<!-- 神龟和领主刷新前地表特效表现 -->
+		<WildNormalBornConf iBasicId="68" iStartTime="66" iRefreshTime="7200000"/>		
+		<WildNormalBornConf iBasicId="69" iStartTime="66" iRefreshTime="7200000"/>	
+	</WildNormalBornContainer>
+	
+	<!--
+		WildDeathBornConf 配置 :
+		iConfId 唯一id
+		iBasicId 对应 WildBasicConf 的 iBasicId
+		iStartTime 出生时间
+		iRefreshTime 复活时间
+		iBornType ：
+					1, 死亡后会不会复活,会让另外一只怪出生,另外一只怪的 iConfId 配置在sBornPara里
+					2, 和 iBornType = 1 配合使用,死亡后会让自己出生前死掉的那只怪复活,之前死掉的怪的 iConfId 配置在 sBornPara 里,（是为了能获取那只怪的复活时间）
+
+					10, 如果自己死的时候下次的复活时间小于指定的战斗时间,会正常复活; 制定的战斗时间配置在 sBornPara 的第1位里;
+						如果自己死的时候下次的复活时间大于等于指定的战斗时间,则会让另外一只怪出生,另外一只怪的 iConfId 配置在 sBornPara 的第2位里,
+					11, 和 iBornType = 10 配合使用,自己死亡后会正常的复活
+
+					12, 如果自己死的时候下次的复活时间小于指定的战斗时间,会正常复活; 制定的战斗时间配置在 sBornPara 里;
+						如果自己死的时候下次的复活时间大于等于指定的战斗时间,则不会再复活
+						
+					13, 出生时会从 sBornPara 里填的 iConfId 里随机一个出生,该类型怪没有复活,每次都是出生
+	-->
+
+	<!--死亡后有特殊复活机制的野怪配置-->
+	<WildDeathBornContainer>
+		<!--甲虫-->
+		<WildDeathBornConf iConfId="1" iBasicId="15" iStartBorn="1" iStartTime="3000" iRefreshTime="70000" iBornType="1" sBornPara="2"/>
+		<WildDeathBornConf iConfId="2" iBasicId="22" iStartBorn="0" iStartTime="0" iRefreshTime="1000" iBornType="2" sBornPara="1"/>
+		<WildDeathBornConf iConfId="3" iBasicId="16" iStartBorn="1" iStartTime="3000" iRefreshTime="70000" iBornType="1" sBornPara="4"/>
+		<WildDeathBornConf iConfId="4" iBasicId="23" iStartBorn="0" iStartTime="0" iRefreshTime="1000" iBornType="2" sBornPara="3"/>
+
+		<!--金币蟹-->
+		<WildDeathBornConf iConfId="5" iBasicId="24" iStartBorn="1" iStartTime="42000" iRefreshTime="60000" iBornType="10" sBornPara="480000"/>
+		<WildDeathBornConf iConfId="6" iBasicId="25" iStartBorn="1" iStartTime="42000" iRefreshTime="60000" iBornType="10" sBornPara="480000"/>	
+
+		<!--河道中路小怪-->
+		<WildDeathBornConf iConfId="9" iBasicId="19" iStartBorn="1" iStartTime="3000" iRefreshTime="120000" iBornType="13" sBornPara="9;10"/>
+		<WildDeathBornConf iConfId="10" iBasicId="26" iStartBorn="0" iStartTime="3000" iRefreshTime="120000" iBornType="13" sBornPara="9;10"/>
+	</WildDeathBornContainer>
+
+	<!--随机出生点-->
+	<WildRandPosContainer>
+		<WildRandPos iId="1" fPosX="-5" fPosZ="15" fRotY="" iPathId=""/>
+		<WildRandPos iId="2" fPosX="5" fPosZ="-15" fRotY=""/>
+		<WildRandPos iId="5" fPosX="0.4" fPosZ="20.5" fRotY="180" iPathId="4"/>
+		<WildRandPos iId="6" fPosX="-0.8" fPosZ="-20.5" fRotY="0" iPathId="6"/>
+	</WildRandPosContainer>
+
+	<!--随机寻路点和出生点-->
+	<WildWalkWayContainer>
+		<WildWalkWay iWayId="1" fPosX="-5" fPosZ="15" iPathId="">
+			<SSTarget iId="1" fPosX="-1" fPosZ="15"/>
+			<SSTarget iId="2" fPosX="-1.5" fPosZ="12"/>
+			<SSTarget iId="3" fPosX="-1.5" fPosZ="9.5"/>
+			<SSTarget iId="4" fPosX="-1" fPosZ="8.5"/>
+			<SSTarget iId="5" fPosX="0" fPosZ="8.5"/>
+			<SSTarget iId="6" fPosX="1" fPosZ="9.5"/>
+			<SSTarget iId="7" fPosX="2" fPosZ="12"/>
+			<SSTarget iId="8" fPosX="2.5" fPosZ="15"/>
+		</WildWalkWay>
+		<WildWalkWay iWayId="2" fPosX="5" fPosZ="-15"  fRotY="-90">
+			<SSTarget iId="1" fPosX="1" fPosZ="-15"/>
+			<SSTarget iId="2" fPosX="1.5" fPosZ="-12"/>
+			<SSTarget iId="3" fPosX="1.5" fPosZ="-9.5"/>
+			<SSTarget iId="4" fPosX="1" fPosZ="-8.5"/>
+			<SSTarget iId="5" fPosX="0" fPosZ="-8.5"/>
+			<SSTarget iId="6" fPosX="-1" fPosZ="-9.5"/>
+			<SSTarget iId="7" fPosX="-2" fPosZ="-12"/>
+			<SSTarget iId="4" fPosX="-2.5" fPosZ="-15"/>			
+		</WildWalkWay>
+	</WildWalkWayContainer>
+
+	<!--额外的根据monsterId 自定义icon，目前只支持icon，不支持坐标-->
+	<!--因为循环比较多,小兵基数也比较多,所以目前只支持大龙兵-->
+	<ExtraIconContainer>
+		<ExtraIconConf iMonId="2010" iIconId="28"/>
+	</ExtraIconContainer>
+
+	<!--野怪小地图icon和坐标的修正配置-->
+	<WildIconContainer>
+		<WildIconConf  iIconId="1"  fPosX="-13.7" fPosZ="11.6" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffAtk"/> <!-- 紫Buff1 -->
+		<WildIconConf  iIconId="3"  fPosX="14.4" fPosZ="-12.2" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffAtk"/> <!-- 紫Buff2 -->
+		<WildIconConf  iIconId="5"  fPosX="-13.8" fPosZ="20.7" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffRecover"/> <!-- 蜥蜴人1 -->
+		<WildIconConf  iIconId="6"  fPosX="14.1" fPosZ="-21.2" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffRecover"/> <!-- 蜥蜴人2 -->
+		<WildIconConf  iIconId="7"  fPosX="-11.8" fPosZ="-12.5" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffRecover"/> <!-- 独眼兽/熊2 -->
+		<WildIconConf  iIconId="8"  fPosX="11.8" fPosZ="12.5" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffRecover"/> <!-- 独眼兽/熊1 -->
+		<WildIconConf  iIconId="9"  fPosX="-16.3" fPosZ="-12.7" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffAtk"/> <!-- 橙Buff1 -->
+		<WildIconConf  iIconId="10"  fPosX="16.2" fPosZ="12.9" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffAtk"/> <!-- 橙Buff2 -->
+		<WildIconConf  iIconId="11"  fPosX="-12.1" fPosZ="17.4" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffWind"/> <!-- 风暴之眼 右上 -->
+		<WildIconConf  iIconId="12"  fPosX="-12.8" fPosZ="-18.2" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffWind"/> <!-- 风暴之眼 左上 -->
+		<WildIconConf  iIconId="13"  fPosX="12.1" fPosZ="-17.4" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffWind"/> <!-- 风暴之眼 左下 -->
+		<WildIconConf  iIconId="14"  fPosX="12.8" fPosZ="18.2" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffWind"/> <!-- 风暴之眼 右下 -->
+		<WildIconConf  iIconId="15"  fPosX="-9.9" fPosZ="-22.5" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffRecover"/> <!-- 甲虫1 -->
+		<WildIconConf  iIconId="16"  fPosX="10.7" fPosZ="22.5" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffRecover"/> <!-- 甲虫2 -->
+		<WildIconConf  iIconId="17"  fPosX="4" fPosZ="-28.2" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffGold"/> <!-- 小金币蟹1 -->
+		<WildIconConf  iIconId="18"  fPosX="-4" fPosZ="28.2" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffGold"/> <!-- 小金币蟹2 -->
+		<WildIconConf  iIconId="19"  fPosX="0" fPosZ="11" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_Monster03"/> <!-- 石岬灵龟 右下 -->
+		<WildIconConf  iIconId="26"  fPosX="0" fPosZ="-11" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_Monster03"/> <!-- 石岬灵龟 左上 -->
+		  <WildIconConf  iIconId="27" fPosX="0" fPosZ="0" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_Lord03"/> <!-- 堕落领主强化（效果调用） -->
+		<WildIconConf  iIconId="28" fPosX="0" fPosZ="0" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_Lord03"/> <!-- 光明领主图标用 -->
+		  <WildIconConf  iIconId="29" fPosX="0" fPosZ="0" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_Lord03"/> <!-- 光明领主强化（效果调用） -->
+		<WildIconConf  iIconId="30" fPosX="0" fPosZ="0" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_Lord03"/> <!-- 默认领主 -->
+		  <WildIconConf  iIconId="31" fPosX="0" fPosZ="0" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_Lord04"/> <!-- 堕落领主二次强化（效果调用） -->
+		<WildIconConf  iIconId="32" fPosX="0" fPosZ="0" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_Lord04"/> <!-- 光明领主二次强化（效果调用） -->
+		<!-- next玩法3用 -->
+		<WildIconConf  iIconId="34" iType="1" fPosX="-45.66" fPosZ="-2.65" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffWind_yellow"/> <!-- next玩法3滑翔伞1蓝色方基地下方 -->
+		<WildIconConf  iIconId="35" iType="1" fPosX="45.66" fPosZ="2.65" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffWind_yellow"/> <!-- next玩法3滑翔伞2红色方基地上方 -->
+		<WildIconConf  iIconId="36" iType="1" fPosX="-45.66" fPosZ="2.88" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffWind_yellow"/> <!-- next玩法3滑翔伞3蓝色方基地上方 -->
+		<WildIconConf  iIconId="37" iType="1" fPosX="45.66" fPosZ="-2.88" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_BuffWind_yellow"/> <!-- next玩法3滑翔伞4红色方基地下方 -->
+	</WildIconContainer>
+	<!--
+		WildPreShow 配置 :
+		iPreShowId 唯一id
+		iWidth 提前显示的Icon的尺寸
+		iHeight 提前显示的Icon的尺寸
+		sIconAtlas 提前显示的Icon的图集
+		sIconSprite 提前显示的Icon的图片
+		iShowType 显示类型 :
+							1, 只显示提前的图片用,可以设置提前时间
+							    sShowPara 第1位, 0,检查野怪视野; 1,不检查野怪视野
+							    sShowPara 第2位, 提前多少时间显示图片,填0表示立刻显示图片
+							2, 按指定时间提前显示时间,按时间提前显示icon
+								sShowPara 第1位, 0,检查野怪视野; 1,不检查野怪视野
+							    sShowPara 第2位, 提前多少时间显示图片,填0表示立刻显示图片
+								sShowPara 第3位, 提前多少时间显示倒计时,填0表示立刻显示倒计时
+								sShowPara 第4位, 提前显示倒计时的字体大小
+								sShowPara 第5、6、7、8位, 倒计时Label的颜色值, R,G,B,A;
+								
+		iIconPosType 坐标类型 :
+							0, 使用怪物本次出生或复活时的位置
+							1, 使用 WildBasicConf 的 iIconID 配置的坐标
+	-->	
+
+	<!--野怪小地图icon提前显示的相关表现-->
+	<WildPreShowContainer>
+		<!--神龟-->
+		<WildPreShow iPreShowId="1" iWidth="20" iHeight="20" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_Turtle02" iShowType="2" sShowPara="1;120000;120000;18;0;137;251;255"/>
+		<!--领主-->
+		<WildPreShow iPreShowId="2" iWidth="20" iHeight="20" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_Lord02" iShowType="2" sShowPara="1;240000;120000;18;255;90;255;255"/>
+		<!--紫色BUFF-->
+		<WildPreShow iPreShowId="3" iWidth="16" iHeight="16" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_Monster04" iShowType="2" sShowPara="0;15000;15000;14;171;171;171;255"/>
+		<!--石岬岩兽-->
+		<WildPreShow iPreShowId="4" iIconPosType="1" iWidth="10" iHeight="10" sIconAtlas="Atlas_BattleGround" sIconSprite="Map_Monster04" iShowType="2" sShowPara="1;30000;15000;14;171;171;171;255"/>
+		
+		<!--提前释放技能配置-->
+		<!--
+			iPreSkillConfId 唯一id
+			iPreTime 提前时间
+		-->
+		<WildPreSkill iPreSkillConfId="1" iPreTime="1800" fPosX="-6.59" fPosZ="15.1" iSkillId="33099"/>
+		<WildPreSkill iPreSkillConfId="2" iPreTime="1800" fPosX="6.59" fPosZ="-15.1" iSkillId="33097"/>
+		<!--蓝buff树叶-->		
+		<WildPreSkill iPreSkillConfId="3" iPreTime="0" fPosX="0" fPosZ="0" iSkillId="30822" arrayiParams="1;57"/>
+		<WildPreSkill iPreSkillConfId="5" iPreTime="0" fPosX="0" fPosZ="0" iSkillId="30827" arrayiParams="1;58"/>
+		<!--蓝buff点场景特效-->
+		<WildPreSkill iPreSkillConfId="6" iPreTime="2500" fPosX="0" fPosZ="0" iSkillId="31411" arrayiParams="0;60"/>
+		<WildPreSkill iPreSkillConfId="7" iPreTime="500" fPosX="0" fPosZ="0" iSkillId="31412" arrayiParams="1;60"/>	
+		<WildPreSkill iPreSkillConfId="8" iPreTime="2500" fPosX="0" fPosZ="0" iSkillId="31411" arrayiParams="0;61"/>
+		<WildPreSkill iPreSkillConfId="9" iPreTime="500" fPosX="0" fPosZ="0" iSkillId="31412" arrayiParams="1;61"/>
+		<!--红buff点场景特效-->
+		<WildPreSkill iPreSkillConfId="10" iPreTime="2300" fPosX="0" fPosZ="0" iSkillId="31421" arrayiParams="0;62"/>
+		<WildPreSkill iPreSkillConfId="11" iPreTime="500" fPosX="0" fPosZ="0" iSkillId="31422" arrayiParams="1;62"/>
+		<WildPreSkill iPreSkillConfId="12" iPreTime="2300" fPosX="0" fPosZ="0" iSkillId="31421" arrayiParams="0;63"/>
+		<WildPreSkill iPreSkillConfId="13" iPreTime="500" fPosX="0" fPosZ="0" iSkillId="31422" arrayiParams="1;63"/>
+		<!--圣殿岛地图走路草表现-->		
+		<WildPreSkill iPreSkillConfId="14" iPreTime="1400" fPosX="0" fPosZ="0" iSkillId="31431" arrayiParams="0;64"/>
+		<WildPreSkill iPreSkillConfId="15" iPreTime="1000" fPosX="0" fPosZ="0" iSkillId="31433" arrayiParams="1;64"/>
+		<WildPreSkill iPreSkillConfId="16" iPreTime="1400" fPosX="0" fPosZ="0" iSkillId="31431" arrayiParams="0;65"/>
+		<WildPreSkill iPreSkillConfId="17" iPreTime="1000" fPosX="0" fPosZ="0" iSkillId="31433" arrayiParams="1;65"/>	
+		<!--圣殿岛地图神龟出生前表现-->		
+		<WildPreSkill iPreSkillConfId="18" iPreTime="119000" fPosX="0" fPosZ="0" iSkillId="31434" arrayiParams="2;0"/><!--提前2分钟显示龟特效-->
+		<WildPreSkill iPreSkillConfId="19" iPreTime="119000" fPosX="0" fPosZ="0" iSkillId="31440" arrayiParams="2;0"/><!--提前2分钟显示龙特效-->	
+		<WildPreSkill iPreSkillConfId="20" iPreTime="2000" fPosX="0" fPosZ="0" iSkillId="31437" arrayiParams="2;0"/><!--提前2秒打断龟特效-->	
+		<!--地图蓝buff青雀特殊表现-->		
+		<WildPreSkill iPreSkillConfId="25" iPreTime="0" fPosX="0" fPosZ="0" iSkillId="31460" arrayiParams="0;66"/>
+		<WildPreSkill iPreSkillConfId="26" iPreTime="0" fPosX="0" fPosZ="0" iSkillId="31461" arrayiParams="1;66"/>	
+		<WildPreSkill iPreSkillConfId="27" iPreTime="0" fPosX="0" fPosZ="0" iSkillId="31460" arrayiParams="0;67"/>
+		<WildPreSkill iPreSkillConfId="28" iPreTime="0" fPosX="0" fPosZ="0" iSkillId="31461" arrayiParams="1;67"/>			
+	</WildPreShowContainer>	
+	
+	<VBaseMoneyConfig iInitMoney="300" iFristHeadValue="0" iWageNum="2" iWageInterval="1" iWageStartTime="30" iStopContinueKillMoney="" iStopContinueKillExtra="" iStopContinueKillMax=""/>
+	<VRoleExp iBase="140" iLevelUp="140" fLvUpExpRate="0" iLevelMax="15" iInitLevel="1"/>
+	<VHeadExp iBase="50" iLevelExp="15" fLvUpExpRate="0" fContinueDeadPara="0.1" iMinExp="30"/>
+	<VHeadMoney iBase="200" iContinueDeadSub="20" iContinueKillNum="1" iContinueKillAdd="40" iMaxKillAdd="400" iContinueDeadBack="0" iMinMoney="50"/><!--iContinueDeadBack每次击杀或助攻后连死状态回复的次数 填0为默认 1次就回到1杀状态-->
+	<VWageExp iWageBaseNum="2" iWageStartTime="45" fTimepara="0.7"/>
+	<!-- 士兵奖励范围；士兵奖励分享时金钱额外比例；经验额外比例；野怪分享范围；野怪奖励分享时金钱额外比例；经验额外比例；助攻奖励额外比例(金钱+经验?)；补刀额外金钱收益；补刀额外经验收益；野怪尾刀额外金钱；野怪尾刀额外经验；防御塔护盾金钱分享范围；野怪金钱分享值；野怪金钱分享比例；后续3个，前3分钟，塔额外分享金钱用；uOnlyHuntTime己方野区一定时间内金钱经验优先给猎杀携带者 -->
+	<VRewordPara iSoldierShareRange="7" fSoldierMoneyShareExtra="0.3" fSoldierExpShareExtra="0.3" iWildShareRange="5" fWildMoneyShareExtra="0.15" fWildExpShareExtra="0.1" fAssistShare="0.6" fKillSoldierMoneyExtra="0.28" fKillSoldierExpExtra="0" fKillWildMoneyExtra="1.35" fKillWildExpExtra="0.2" fAgo3TownMoneyShareRange="7" fAgo3TownMoneyShareBase="0" fAgo3TownMoneySharePer="0.0800001" iSummonBuffReward="0" uOnlyHuntTime="120000" />
+	<VDeathTime iBase="10000" iLevelUp="0" iTimeUp="0"/>
+	<VWarmGuideDeathTime iBase="4000" iLevelUp="500" iTimeUp="500"/>  <!-- 温暖关死亡时间数据-->
+	<VNewPlayerDeathTime iBase="6000" iLevelUp="1000" iTimeUp="500"/> <!-- 新手匹配池关死亡时间数据-->
+	
+	<VBattleSkill iFirst="20000" iSecond="20010" iExtraLearn1="" iExtraLearn2="" iExtraLearn3="" iEquipSkill="25790" iFourthSkill=""/><!--iExtraLearn英雄额外学会的技能-->
+	<VGameAword iBaseExp="40" iWinnerExtra="30" iTimeExtra="2"/>
+	<!-- 发信号CD-->
+	<VBattleMapSignCD iCd="5000" iCdClickValue="2" iCdClickTime="3000"/>
+	<VBattleHeroVoice iCancelSpan="8" iPlayMin="10" iPlayMax="14"/>
+	<!--<VTowerInfo fTowerFreeAttackTime="10" fMainTowerWarningTime="10"/>-->
+
+	<!-- 伤害暴击缩放系数 iID 格式必须 CritHp 暴击 200 伤害值 HP 非暴击 200 伤害值 伤害值需要降序排列-->
+	<AFlyHurtLocalScaleConfig>
+		<SHurtLocalScale sId="HP2000" fLocalScale="1"/>
+		<SHurtLocalScale sId="HP1000" fLocalScale="0.95"/>
+		<SHurtLocalScale sId="HP500" fLocalScale="0.9"/>
+		<SHurtLocalScale sId="HP200" fLocalScale="0.85"/>
+		<SHurtLocalScale sId="HP100" fLocalScale="0.8"/>
+		<SHurtLocalScale sId="HP50" fLocalScale="0.75"/>
+		<SHurtLocalScale sId="HP0" fLocalScale="0.7"/>
+		<SHurtLocalScale sId="CritHP2000" fLocalScale="1.4"/>
+		<SHurtLocalScale sId="CritHP1000" fLocalScale="1.3"/>
+		<SHurtLocalScale sId="CritHP500" fLocalScale="1.2"/>
+		<SHurtLocalScale sId="CritHP200" fLocalScale="1.15"/>
+		<SHurtLocalScale sId="CritHP0" fLocalScale="1.1"/>
+		<SHurtLocalScale sId="StealHP400" fLocalScale="1"/>
+        <SHurtLocalScale sId="StealHP200" fLocalScale="0.9"/>
+        <SHurtLocalScale sId="StealHP100" fLocalScale="0.8"/>
+        <SHurtLocalScale sId="StealHP50" fLocalScale="0.75"/>
+        <SHurtLocalScale sId="StealHP0" fLocalScale="0"/>
+	</AFlyHurtLocalScaleConfig>
+	<!-- 野怪刷新时间配置 iOffsetTime 偏移时间(毫秒) 比如1分钟后多少秒刷 错开刷兵时间 iIntervalTime 间隔时间(毫秒) 1分钟后刷 20分钟后不再成长-->
+	<VMonsterUpgradeConfig iOffsetTime="20000" iIntervalTime="60000" iLimitTime="960000" iMoveSpeedGrowStartTime ="10000" />
+	<AReplaceHeroBornSkill>
+		<SReplaceSkill iHeroId="" sReplaceData=""/>
+	</AReplaceHeroBornSkill>
+	<ATestMoveCamera fEndPosX="-40" fEndPosZ="0" fMoveTime="5"/>
+	<VHeadPoolSize iMonsterSize="21" iMonsterMaxSize="300" iHeroSize="13" iHeroMaxSize="25" iCommonTowerSize="3" iCommonTowerMaxSize="12" iBaseTowerSize="1" iBaseTowerMaxSize="2" iBossSize="1" iBossMaxSize="5" iBuffCreepSize="2" iBuffCreepMaxSize="5" iCommonCreepSize="3" iCommonCreepMaxSize="10" iDpsRobotSize="0" iDpsRobotMaxSize="100" iSurvivalDyingSize="0" iSurvivalDyingMaxSize="0" iHeroDeadSize="0" iHeroDeadMaxSize="0" />
+
+     <!-- 彩蛋配置 -->
+    <ASkinEasterEggData>
+	<SSkinEasterEgg iSkinID ="103310" iEasterEgg="10331001"/>
+	<SSkinEasterEgg iSkinID ="103310" iEasterEgg="10331002"/>
+	<SSkinEasterEgg iSkinID ="2044" iEasterEgg="204401"/>
+	<SSkinEasterEgg iSkinID ="2044" iEasterEgg="204402"/>
+    <SSkinEasterEgg iSkinID ="1036" iEasterEgg="103601" />
+	<SSkinEasterEgg iSkinID ="1036" iEasterEgg="103602" />
+	<SSkinEasterEgg iSkinID ="1036" iEasterEgg="103603" />
+	<SSkinEasterEgg iSkinID ="1036" iEasterEgg="103604" />
+	<SSkinEasterEgg iSkinID ="1036" iEasterEgg="103605" />
+	<SSkinEasterEgg iSkinID ="1036" iEasterEgg="103606" />
+	<SSkinEasterEgg iSkinID ="1036" iEasterEgg="103607" />
+	<SSkinEasterEgg iSkinID ="1145" iEasterEgg="114501" />
+	<SSkinEasterEgg iSkinID ="1145" iEasterEgg="114502" />
+	<SSkinEasterEgg iSkinID ="1145" iEasterEgg="114503" />
+	<SSkinEasterEgg iSkinID ="1145" iEasterEgg="114504" />
+	<SSkinEasterEgg iSkinID ="1145" iEasterEgg="114505" />
+	<SSkinEasterEgg iSkinID ="1145" iEasterEgg="114506" />
+	<SSkinEasterEgg iSkinID ="1145" iEasterEgg="114507" />
+	<SSkinEasterEgg iSkinID ="1187" iEasterEgg="118701" />
+	<SSkinEasterEgg iSkinID ="1187" iEasterEgg="118702" />
+	<SSkinEasterEgg iSkinID ="1187" iEasterEgg="118703" />
+	<SSkinEasterEgg iSkinID ="1187" iEasterEgg="118704" />
+	<SSkinEasterEgg iSkinID ="1187" iEasterEgg="118705" />
+	<SSkinEasterEgg iSkinID ="1187" iEasterEgg="118706" />
+	<SSkinEasterEgg iSkinID ="1187" iEasterEgg="118707" />
+	<SSkinEasterEgg iSkinID ="1323" iEasterEgg="132301" />
+	<SSkinEasterEgg iSkinID ="1323" iEasterEgg="132302" />
+	<SSkinEasterEgg iSkinID ="1323" iEasterEgg="132303" />
+	<SSkinEasterEgg iSkinID ="1323" iEasterEgg="132304" />
+	<SSkinEasterEgg iSkinID ="1323" iEasterEgg="132305" />
+	<SSkinEasterEgg iSkinID ="1323" iEasterEgg="132306" />
+	<SSkinEasterEgg iSkinID ="1323" iEasterEgg="132307" />
+	<SSkinEasterEgg iSkinID ="1334" iEasterEgg="133401" />
+	<SSkinEasterEgg iSkinID ="1334" iEasterEgg="133402" />
+	<SSkinEasterEgg iSkinID ="1334" iEasterEgg="133403" />
+	<SSkinEasterEgg iSkinID ="1334" iEasterEgg="133404" />
+	<SSkinEasterEgg iSkinID ="1334" iEasterEgg="133405" />
+	<SSkinEasterEgg iSkinID ="1334" iEasterEgg="133406" />
+	<SSkinEasterEgg iSkinID ="1334" iEasterEgg="133407" />
+	<SSkinEasterEgg iSkinID ="1229" iEasterEgg="122901" />
+	<SSkinEasterEgg iSkinID ="1229" iEasterEgg="122902" />
+	<SSkinEasterEgg iSkinID ="1229" iEasterEgg="122903" />
+	<SSkinEasterEgg iSkinID ="1229" iEasterEgg="122904" />
+	<SSkinEasterEgg iSkinID ="1229" iEasterEgg="122905" />
+	<SSkinEasterEgg iSkinID ="1229" iEasterEgg="122906" />
+	<SSkinEasterEgg iSkinID ="1568" iEasterEgg="156801" />
+	<SSkinEasterEgg iSkinID ="1568" iEasterEgg="156802" />
+	<SSkinEasterEgg iSkinID ="1568" iEasterEgg="156803" />
+	<SSkinEasterEgg iSkinID ="1568" iEasterEgg="156804" />
+	<SSkinEasterEgg iSkinID ="1797" iEasterEgg="179701" />
+	<SSkinEasterEgg iSkinID ="1797" iEasterEgg="179702" />
+	<SSkinEasterEgg iSkinID ="1797" iEasterEgg="179703" />
+	<SSkinEasterEgg iSkinID ="1269" iEasterEgg="126901" />	
+	<SSkinEasterEgg iSkinID ="1269" iEasterEgg="126902" />
+	<SSkinEasterEgg iSkinID ="1269" iEasterEgg="126903" />
+	<SSkinEasterEgg iSkinID ="1269" iEasterEgg="126904" />
+	<SSkinEasterEgg iSkinID ="1269" iEasterEgg="126905" />
+	<SSkinEasterEgg iSkinID ="1638" iEasterEgg="163801" />	
+	<SSkinEasterEgg iSkinID ="1638" iEasterEgg="163802" />
+	<SSkinEasterEgg iSkinID ="1638" iEasterEgg="163803" />
+	<SSkinEasterEgg iSkinID ="1638" iEasterEgg="163804" />
+	<SSkinEasterEgg iSkinID ="1638" iEasterEgg="163805" />
+	<SSkinEasterEgg iSkinID ="1817" iEasterEgg="181701" />
+	<SSkinEasterEgg iSkinID ="1817" iEasterEgg="181702" />
+	<SSkinEasterEgg iSkinID ="1817" iEasterEgg="181703" />
+	<SSkinEasterEgg iSkinID ="1817" iEasterEgg="181704" />
+	<SSkinEasterEgg iSkinID ="1817" iEasterEgg="181705" />
+	<SSkinEasterEgg iSkinID ="1817" iEasterEgg="181706" />
+	<SSkinEasterEgg iSkinID ="1817" iEasterEgg="181707" />
+	<SSkinEasterEgg iSkinID ="1817" iEasterEgg="181708" />
+	<SSkinEasterEgg iSkinID ="1817" iEasterEgg="181709" />
+	<SSkinEasterEgg iSkinID ="2003" iEasterEgg="200301" />	
+	<SSkinEasterEgg iSkinID ="2003" iEasterEgg="200302" />
+	<SSkinEasterEgg iSkinID ="2003" iEasterEgg="200303" />
+	<SSkinEasterEgg iSkinID ="2003" iEasterEgg="200304" />
+	<SSkinEasterEgg iSkinID ="2003" iEasterEgg="200305" />
+	<SSkinEasterEgg iSkinID ="1327" iEasterEgg="132701" />
+	<SSkinEasterEgg iSkinID ="1327" iEasterEgg="132702" />
+	<SSkinEasterEgg iSkinID ="1327" iEasterEgg="132703" />
+	<SSkinEasterEgg iSkinID ="1798" iEasterEgg="179801" />
+	<SSkinEasterEgg iSkinID ="1798" iEasterEgg="179802" />
+	<SSkinEasterEgg iSkinID ="1836" iEasterEgg="183601" />
+	<SSkinEasterEgg iSkinID ="1836" iEasterEgg="183602" />
+    <SSkinEasterEgg iSkinID ="1189" iEasterEgg="118901" />
+	<SSkinEasterEgg iSkinID ="1189" iEasterEgg="118902" />
+	<SSkinEasterEgg iSkinID ="1189" iEasterEgg="118903" />
+	<SSkinEasterEgg iSkinID ="101710" iEasterEgg="10171001" />
+	<SSkinEasterEgg iSkinID ="101710" iEasterEgg="10171002" />
+	<SSkinEasterEgg iSkinID ="101710" iEasterEgg="10171003" />	
+	<SSkinEasterEgg iSkinID ="1558" iEasterEgg="155801" />
+	<SSkinEasterEgg iSkinID ="1558" iEasterEgg="155802" />
+	<SSkinEasterEgg iSkinID ="1618" iEasterEgg="161801" />
+	<SSkinEasterEgg iSkinID ="1618" iEasterEgg="161802" />
+	<SSkinEasterEgg iSkinID ="1659" iEasterEgg="165901" />
+	<SSkinEasterEgg iSkinID ="1659" iEasterEgg="165902" />
+	<SSkinEasterEgg iSkinID ="2123" iEasterEgg="212301" />
+	<SSkinEasterEgg iSkinID ="2123" iEasterEgg="212302" />
+    <SSkinEasterEgg iSkinID ="1856" iEasterEgg="185601" />
+	<SSkinEasterEgg iSkinID ="1856" iEasterEgg="185602" />
+	<SSkinEasterEgg iSkinID ="1856" iEasterEgg="185603" />
+	<SSkinEasterEgg iSkinID ="1856" iEasterEgg="185604" />
+	<SSkinEasterEgg iSkinID ="1856" iEasterEgg="185605" />
+	<SSkinEasterEgg iSkinID ="1856" iEasterEgg="185606" />
+	<SSkinEasterEgg iSkinID ="1856" iEasterEgg="185607" />
+	<SSkinEasterEgg iSkinID ="1856" iEasterEgg="185608" />
+	<SSkinEasterEgg iSkinID ="1847" iEasterEgg="184701" />
+	<SSkinEasterEgg iSkinID ="1847" iEasterEgg="184702" />
+	<SSkinEasterEgg iSkinID ="1847" iEasterEgg="184703" />
+	<SSkinEasterEgg iSkinID ="1847" iEasterEgg="184704" />
+	<SSkinEasterEgg iSkinID ="1847" iEasterEgg="184705" />
+	<SSkinEasterEgg iSkinID ="1847" iEasterEgg="184706" />
+	<SSkinEasterEgg iSkinID ="1847" iEasterEgg="184707" />
+	<SSkinEasterEgg iSkinID ="1897" iEasterEgg="189701" />
+	<SSkinEasterEgg iSkinID ="1897" iEasterEgg="189702" />
+	<SSkinEasterEgg iSkinID ="1897" iEasterEgg="189703" />
+	<SSkinEasterEgg iSkinID ="1897" iEasterEgg="189704" />
+	<SSkinEasterEgg iSkinID ="2133" iEasterEgg="213301" />
+	<SSkinEasterEgg iSkinID ="2133" iEasterEgg="213302" />
+	<SSkinEasterEgg iSkinID ="2133" iEasterEgg="213303" />
+	<SSkinEasterEgg iSkinID ="2133" iEasterEgg="213304" />
+	<SSkinEasterEgg iSkinID ="2133" iEasterEgg="213305" />
+	<SSkinEasterEgg iSkinID ="2133" iEasterEgg="213306" />
+	<SSkinEasterEgg iSkinID ="2133" iEasterEgg="213307" />
+	<SSkinEasterEgg iSkinID ="2133" iEasterEgg="213308" />
+	<SSkinEasterEgg iSkinID ="2133" iEasterEgg="213309" />
+	<SSkinEasterEgg iSkinID ="1663" iEasterEgg="166301" />
+	<SSkinEasterEgg iSkinID ="1663" iEasterEgg="166302" />
+	<SSkinEasterEgg iSkinID ="1663" iEasterEgg="166303" />
+	<SSkinEasterEgg iSkinID ="1663" iEasterEgg="166304" />
+	<SSkinEasterEgg iSkinID ="1663" iEasterEgg="166305" />
+	<SSkinEasterEgg iSkinID ="1663" iEasterEgg="166306" />
+	<SSkinEasterEgg iSkinID ="1663" iEasterEgg="166307" />
+	<SSkinEasterEgg iSkinID ="1663" iEasterEgg="166308" />
+	<SSkinEasterEgg iSkinID ="1663" iEasterEgg="166309" />	
+	<SSkinEasterEgg iSkinID ="1319" iEasterEgg="131901" />	
+	<SSkinEasterEgg iSkinID ="1319" iEasterEgg="131902" />
+    <SSkinEasterEgg iSkinID ="1648" iEasterEgg="164801" />
+	<SSkinEasterEgg iSkinID ="1945" iEasterEgg="194501" />	
+	<SSkinEasterEgg iSkinID ="1098" iEasterEgg="109801" />
+	<SSkinEasterEgg iSkinID ="1098" iEasterEgg="109802" />
+	<SSkinEasterEgg iSkinID ="1098" iEasterEgg="109803" />	
+	<SSkinEasterEgg iSkinID ="1098" iEasterEgg="109804" />
+	<SSkinEasterEgg iSkinID ="1725" iEasterEgg="172501" />
+	<SSkinEasterEgg iSkinID ="1848" iEasterEgg="184801" />
+    <SSkinEasterEgg iSkinID ="102610" iEasterEgg="10261001" />
+	<SSkinEasterEgg iSkinID ="102610" iEasterEgg="10261002" />
+	<SSkinEasterEgg iSkinID ="102610" iEasterEgg="10261003" />
+	<SSkinEasterEgg iSkinID ="102611" iEasterEgg="10261101" />
+	<SSkinEasterEgg iSkinID ="102611" iEasterEgg="10261102" />
+	<SSkinEasterEgg iSkinID ="102611" iEasterEgg="10261103" />
+	<SSkinEasterEgg iSkinID ="1578" iEasterEgg="157801" />
+	<SSkinEasterEgg iSkinID ="1578" iEasterEgg="157802" />
+	<SSkinEasterEgg iSkinID ="1578" iEasterEgg="157803" />
+	<SSkinEasterEgg iSkinID ="1579" iEasterEgg="157901" />
+	<SSkinEasterEgg iSkinID ="1579" iEasterEgg="157902" />
+	<SSkinEasterEgg iSkinID ="1579" iEasterEgg="157903" />
+	<SSkinEasterEgg iSkinID ="1777" iEasterEgg="177701" />
+	<SSkinEasterEgg iSkinID ="1777" iEasterEgg="177702" />
+	<SSkinEasterEgg iSkinID ="1777" iEasterEgg="177703" />
+	<SSkinEasterEgg iSkinID ="1778" iEasterEgg="177801" />
+	<SSkinEasterEgg iSkinID ="1778" iEasterEgg="177802" />
+	<SSkinEasterEgg iSkinID ="1778" iEasterEgg="177803" />
+	<SSkinEasterEgg iSkinID ="1258" iEasterEgg="125801" />
+	<SSkinEasterEgg iSkinID ="1258" iEasterEgg="125802" />
+	<SSkinEasterEgg iSkinID ="1955" iEasterEgg="195501" />
+	<SSkinEasterEgg iSkinID ="1955" iEasterEgg="195502" />
+    <SSkinEasterEgg iSkinID ="1298" iEasterEgg="129801" />
+    <SSkinEasterEgg iSkinID ="1298" iEasterEgg="129802" />
+    <SSkinEasterEgg iSkinID ="1559" iEasterEgg="155901" />
+    <SSkinEasterEgg iSkinID ="1559" iEasterEgg="155902" />	
+    <SSkinEasterEgg iSkinID ="1559" iEasterEgg="155903" />
+	<SSkinEasterEgg iSkinID ="1109" iEasterEgg="110901" />
+	<SSkinEasterEgg iSkinID ="1109" iEasterEgg="110902" />
+	<SSkinEasterEgg iSkinID ="1109" iEasterEgg="110903" />
+	<SSkinEasterEgg iSkinID ="1677" iEasterEgg="167701" />
+	<SSkinEasterEgg iSkinID ="1677" iEasterEgg="167702" />
+	<SSkinEasterEgg iSkinID ="1857" iEasterEgg="185701" />
+	<SSkinEasterEgg iSkinID ="1857" iEasterEgg="185702" />
+	<SSkinEasterEgg iSkinID ="1857" iEasterEgg="185703" />
+	<SSkinEasterEgg iSkinID ="2134" iEasterEgg="213401" />
+	<SSkinEasterEgg iSkinID ="2134" iEasterEgg="213402" />
+	<SSkinEasterEgg iSkinID ="2134" iEasterEgg="213403" />
+	<SSkinEasterEgg iSkinID ="2134" iEasterEgg="213404" />
+	<SSkinEasterEgg iSkinID ="2134" iEasterEgg="213405" />
+	<SSkinEasterEgg iSkinID ="2143" iEasterEgg="214301" />
+	<SSkinEasterEgg iSkinID ="2153" iEasterEgg="215301" />
+	<SSkinEasterEgg iSkinID ="2153" iEasterEgg="215302" />	
+	<SSkinEasterEgg iSkinID ="2153" iEasterEgg="215303" />
+	<SSkinEasterEgg iSkinID ="2153" iEasterEgg="215304" />
+	<SSkinEasterEgg iSkinID ="2163" iEasterEgg="216301" />
+	<SSkinEasterEgg iSkinID ="2163" iEasterEgg="216302" />
+	<SSkinEasterEgg iSkinID ="2163" iEasterEgg="215303" />
+	<SSkinEasterEgg iSkinID ="100112" iEasterEgg="10011201" />
+	<SSkinEasterEgg iSkinID ="100112" iEasterEgg="10011202" />
+	<SSkinEasterEgg iSkinID ="100112" iEasterEgg="10011203" />
+	<SSkinEasterEgg iSkinID ="100112" iEasterEgg="10011204" />
+	<SSkinEasterEgg iSkinID ="1158" iEasterEgg="115801" />
+	<SSkinEasterEgg iSkinID ="1158" iEasterEgg="115802" />
+	<SSkinEasterEgg iSkinID ="1158" iEasterEgg="115803" />
+	<SSkinEasterEgg iSkinID ="1158" iEasterEgg="115804" />
+	<SSkinEasterEgg iSkinID ="1088" iEasterEgg="108801" />
+	<SSkinEasterEgg iSkinID ="1088" iEasterEgg="108802" />
+	<SSkinEasterEgg iSkinID ="1088" iEasterEgg="108803" />
+	<SSkinEasterEgg iSkinID ="1634" iEasterEgg="163401" />
+	<SSkinEasterEgg iSkinID ="1634" iEasterEgg="163402" />
+	<SSkinEasterEgg iSkinID ="1634" iEasterEgg="163403" />
+	<SSkinEasterEgg iSkinID ="102110" iEasterEgg="10211001" />
+	<SSkinEasterEgg iSkinID ="102110" iEasterEgg="10211002" />	
+	<SSkinEasterEgg iSkinID ="107910" iEasterEgg="10791001" />
+	<SSkinEasterEgg iSkinID ="107910" iEasterEgg="10791002" />
+	<SSkinEasterEgg iSkinID ="1689" iEasterEgg="168901" />
+	<SSkinEasterEgg iSkinID ="1689" iEasterEgg="168902" />
+	<SSkinEasterEgg iSkinID ="1259" iEasterEgg="125901" />
+	<SSkinEasterEgg iSkinID ="1259" iEasterEgg="125902" />
+	<SSkinEasterEgg iSkinID ="2115" iEasterEgg="211501" />
+	<SSkinEasterEgg iSkinID ="2115" iEasterEgg="211502" />
+	<SSkinEasterEgg iSkinID ="2155" iEasterEgg="215501" />
+	<SSkinEasterEgg iSkinID ="2155" iEasterEgg="215502" />
+	<SSkinEasterEgg iSkinID ="1866" iEasterEgg="186601" />
+	<SSkinEasterEgg iSkinID ="1866" iEasterEgg="186602" />
+	<SSkinEasterEgg iSkinID ="2174" iEasterEgg="217401" />
+	<SSkinEasterEgg iSkinID ="2174" iEasterEgg="217402" />	
+	<SSkinEasterEgg iSkinID ="1976" iEasterEgg="197601" />
+	<SSkinEasterEgg iSkinID ="1976" iEasterEgg="197602" />
+	<SSkinEasterEgg iSkinID ="1437" iEasterEgg="143701" />
+	<SSkinEasterEgg iSkinID ="1437" iEasterEgg="143702" />
+	<SSkinEasterEgg iSkinID ="1957" iEasterEgg="195701" />
+	<SSkinEasterEgg iSkinID ="1957" iEasterEgg="195702" />
+	<SSkinEasterEgg iSkinID ="1958" iEasterEgg="195801" />
+	<SSkinEasterEgg iSkinID ="1958" iEasterEgg="195802" />	
+	<SSkinEasterEgg iSkinID ="100510" iEasterEgg="10051001" />
+	<SSkinEasterEgg iSkinID ="100510" iEasterEgg="10051002" />
+	<SSkinEasterEgg iSkinID ="100512" iEasterEgg="10051201" />
+	<SSkinEasterEgg iSkinID ="100512" iEasterEgg="10051202" />
+	<SSkinEasterEgg iSkinID ="101813" iEasterEgg="10181301" />
+	<SSkinEasterEgg iSkinID ="101813" iEasterEgg="10181302" />
+	<SSkinEasterEgg iSkinID ="1649" iEasterEgg="164901" />
+	<SSkinEasterEgg iSkinID ="1649" iEasterEgg="164902" />
+	<SSkinEasterEgg iSkinID ="105311" iEasterEgg="10531101" />	
+	<SSkinEasterEgg iSkinID ="105311" iEasterEgg="10531102" />
+	<SSkinEasterEgg iSkinID ="106110" iEasterEgg="10611001" />
+	<SSkinEasterEgg iSkinID ="106110" iEasterEgg="10611002" />
+	<SSkinEasterEgg iSkinID ="2136" iEasterEgg="213601" />	
+	<SSkinEasterEgg iSkinID ="2136" iEasterEgg="213602" />	
+	<SSkinEasterEgg iSkinID ="1587" iEasterEgg="158701" />	
+	<SSkinEasterEgg iSkinID ="1587" iEasterEgg="158702" />	
+	<SSkinEasterEgg iSkinID ="101712" iEasterEgg="10171201" />
+	<SSkinEasterEgg iSkinID ="101712" iEasterEgg="10171202" />
+	<SSkinEasterEgg iSkinID ="1349" iEasterEgg="134901" />
+	<SSkinEasterEgg iSkinID ="1349" iEasterEgg="134902" />
+	<SSkinEasterEgg iSkinID ="1349" iEasterEgg="134903" />	
+	<SSkinEasterEgg iSkinID ="2145" iEasterEgg="214501" />
+	<SSkinEasterEgg iSkinID ="2145" iEasterEgg="214502" />
+	<SSkinEasterEgg iSkinID ="621451" iEasterEgg="214503" />
+	<SSkinEasterEgg iSkinID ="621451" iEasterEgg="214504" />	
+	<SSkinEasterEgg iSkinID ="2175" iEasterEgg="217501" />
+	<SSkinEasterEgg iSkinID ="2175" iEasterEgg="217502" />
+	<SSkinEasterEgg iSkinID ="2175" iEasterEgg="217503" />	
+	<SSkinEasterEgg iSkinID ="104011" iEasterEgg="400001" />
+	<SSkinEasterEgg iSkinID ="104011" iEasterEgg="400002" />
+	<SSkinEasterEgg iSkinID ="104011" iEasterEgg="400003" />
+	<SSkinEasterEgg iSkinID ="104011" iEasterEgg="400004" />
+	<SSkinEasterEgg iSkinID ="104712" iEasterEgg="470001" />
+	<SSkinEasterEgg iSkinID ="104712" iEasterEgg="470002" />	
+	<SSkinEasterEgg iSkinID ="104712" iEasterEgg="470003" />	
+	<SSkinEasterEgg iSkinID ="104712" iEasterEgg="470004" />	
+	<SSkinEasterEgg iSkinID ="105511" iEasterEgg="550001" />	
+	<SSkinEasterEgg iSkinID ="105511" iEasterEgg="550002" />	
+	<SSkinEasterEgg iSkinID ="105511" iEasterEgg="550003" />	
+	<SSkinEasterEgg iSkinID ="105511" iEasterEgg="550004" />	
+	<SSkinEasterEgg iSkinID ="1678" iEasterEgg="167801" />	
+	<SSkinEasterEgg iSkinID ="1678" iEasterEgg="167802" />		
+	<SSkinEasterEgg iSkinID ="2224" iEasterEgg="222401" />	
+	<SSkinEasterEgg iSkinID ="2224" iEasterEgg="222402" />				
+	<SSkinEasterEgg iSkinID ="106511" iEasterEgg="10651101" />			
+	<SSkinEasterEgg iSkinID ="106511" iEasterEgg="10651102" />
+	<SSkinEasterEgg iSkinID ="61065111" iEasterEgg="10651101" />			
+	<SSkinEasterEgg iSkinID ="61065111" iEasterEgg="10651102" />	
+	<SSkinEasterEgg iSkinID ="106512" iEasterEgg="10651201" />
+	<SSkinEasterEgg iSkinID ="106512" iEasterEgg="10651202" />	
+	<SSkinEasterEgg iSkinID ="1917" iEasterEgg="191701" />
+	<SSkinEasterEgg iSkinID ="1917" iEasterEgg="191702" />
+	<SSkinEasterEgg iSkinID ="1917" iEasterEgg="191703" />
+	<SSkinEasterEgg iSkinID ="1858" iEasterEgg="185801" />
+	<SSkinEasterEgg iSkinID ="1858" iEasterEgg="185802" />
+	<SSkinEasterEgg iSkinID ="1739" iEasterEgg="173901" />
+	<SSkinEasterEgg iSkinID ="2167" iEasterEgg="216701" />
+	<SSkinEasterEgg iSkinID ="2167" iEasterEgg="216702" />
+	<SSkinEasterEgg iSkinID ="1107" iEasterEgg="110701" />	
+	<SSkinEasterEgg iSkinID ="1816" iEasterEgg="181601" />		
+	<SSkinEasterEgg iSkinID ="1646" iEasterEgg="164601" />		
+	<SSkinEasterEgg iSkinID ="1658" iEasterEgg="165801" />		
+	<SSkinEasterEgg iSkinID ="1188" iEasterEgg="118801" />			
+	<SSkinEasterEgg iSkinID ="105312" iEasterEgg="10531201" />			
+	<SSkinEasterEgg iSkinID ="105312" iEasterEgg="10531202" />		
+	<SSkinEasterEgg iSkinID ="109010" iEasterEgg="10901001" />		
+	<SSkinEasterEgg iSkinID ="109010" iEasterEgg="10901002" />		
+	<SSkinEasterEgg iSkinID ="2166" iEasterEgg="216601" />		
+	<SSkinEasterEgg iSkinID ="2166" iEasterEgg="216602" />		
+	<SSkinEasterEgg iSkinID ="105211" iEasterEgg="10521101" />
+	<SSkinEasterEgg iSkinID ="105211" iEasterEgg="10521102" />
+	<SSkinEasterEgg iSkinID ="2008" iEasterEgg="200801" />
+	<SSkinEasterEgg iSkinID ="2008" iEasterEgg="200802" />
+	<SSkinEasterEgg iSkinID ="108410" iEasterEgg="10841001" />
+	<SSkinEasterEgg iSkinID ="108410" iEasterEgg="10841002" />
+	<SSkinEasterEgg iSkinID ="1978" iEasterEgg="197801" />
+	<SSkinEasterEgg iSkinID ="1978" iEasterEgg="197802" />
+	<SSkinEasterEgg iSkinID ="105313" iEasterEgg="10531301" />
+	<SSkinEasterEgg iSkinID ="105313" iEasterEgg="10531302" />	
+	<SSkinEasterEgg iSkinID ="102111" iEasterEgg="10211101"/>
+	<SSkinEasterEgg iSkinID ="102111" iEasterEgg="10211102"/>
+	<SSkinEasterEgg iSkinID ="102111" iEasterEgg="10211103"/>
+	<SSkinEasterEgg iSkinID ="105614" iEasterEgg="10561401"/>
+	<SSkinEasterEgg iSkinID ="1669" iEasterEgg="166901"/>
+	<SSkinEasterEgg iSkinID ="1669" iEasterEgg="166902"/>
+	<SSkinEasterEgg iSkinID ="1669" iEasterEgg="166903"/>
+	<SSkinEasterEgg iSkinID ="2263" iEasterEgg="226301"/>
+	<SSkinEasterEgg iSkinID ="2263" iEasterEgg="226302"/>
+	<SSkinEasterEgg iSkinID ="2263" iEasterEgg="226303"/>
+	<SSkinEasterEgg iSkinID ="2263" iEasterEgg="226304"/>
+	<SSkinEasterEgg iSkinID ="2263" iEasterEgg="226305"/>
+	<SSkinEasterEgg iSkinID ="2263" iEasterEgg="226306"/>
+	<SSkinEasterEgg iSkinID ="2263" iEasterEgg="226307"/>
+	<SSkinEasterEgg iSkinID ="2263" iEasterEgg="226308"/>
+	<SSkinEasterEgg iSkinID ="2263" iEasterEgg="226309"/>
+	<SSkinEasterEgg iSkinID ="2263" iEasterEgg="226310"/>
+	<SSkinEasterEgg iSkinID ="2273" iEasterEgg="227301"/>
+	<SSkinEasterEgg iSkinID ="2273" iEasterEgg="227302"/>
+	<SSkinEasterEgg iSkinID ="2273" iEasterEgg="227303"/>
+	<SSkinEasterEgg iSkinID ="2273" iEasterEgg="227304"/>
+	<SSkinEasterEgg iSkinID ="2273" iEasterEgg="227305"/>
+	<SSkinEasterEgg iSkinID ="2273" iEasterEgg="227306"/>
+	<SSkinEasterEgg iSkinID ="2273" iEasterEgg="227307"/>
+	<SSkinEasterEgg iSkinID ="2273" iEasterEgg="227308"/>
+	<SSkinEasterEgg iSkinID ="2273" iEasterEgg="227309"/>
+	<SSkinEasterEgg iSkinID ="2273" iEasterEgg="227310"/>
+	<SSkinEasterEgg iSkinID ="2273" iEasterEgg="227311"/>
+	<SSkinEasterEgg iSkinID ="2273" iEasterEgg="227312"/>
+	<SSkinEasterEgg iSkinID ="2283" iEasterEgg="228301"/>
+	<SSkinEasterEgg iSkinID ="2283" iEasterEgg="228302"/>
+	<SSkinEasterEgg iSkinID ="2283" iEasterEgg="228303"/>
+	<SSkinEasterEgg iSkinID ="2283" iEasterEgg="228304"/>	
+	<SSkinEasterEgg iSkinID ="1388" iEasterEgg="138801" />	
+	<SSkinEasterEgg iSkinID ="1388" iEasterEgg="138802" />	
+	<SSkinEasterEgg iSkinID ="108012" iEasterEgg="10801201" />	
+	<SSkinEasterEgg iSkinID ="108012" iEasterEgg="10801202" />	
+	<SSkinEasterEgg iSkinID ="103910" iEasterEgg="10391001"/>
+	<SSkinEasterEgg iSkinID ="103910" iEasterEgg="10391002"/>
+	<SSkinEasterEgg iSkinID ="1838" iEasterEgg="183801"/>
+	<SSkinEasterEgg iSkinID ="1838" iEasterEgg="183802"/>
+	<SSkinEasterEgg iSkinID ="2214" iEasterEgg="221401"/>
+	<SSkinEasterEgg iSkinID ="2214" iEasterEgg="221402"/>	
+	<SSkinEasterEgg iSkinID ="1041" iEasterEgg="104101"/>
+	<SSkinEasterEgg iSkinID ="1041" iEasterEgg="104102"/>
+	<SSkinEasterEgg iSkinID ="1851" iEasterEgg="185102"/>
+	<SSkinEasterEgg iSkinID ="1851" iEasterEgg="185103"/>
+	<SSkinEasterEgg iSkinID ="1721" iEasterEgg="172101"/>
+	<SSkinEasterEgg iSkinID ="101714" iEasterEgg="10171401" />	
+	<SSkinEasterEgg iSkinID ="101714" iEasterEgg="10171402" />	
+	<SSkinEasterEgg iSkinID ="2234" iEasterEgg="223401" />	
+	<SSkinEasterEgg iSkinID ="2234" iEasterEgg="223402" />	
+	<SSkinEasterEgg iSkinID ="2255" iEasterEgg="225501" />	
+	<SSkinEasterEgg iSkinID ="2255" iEasterEgg="225502" />	
+	<SSkinEasterEgg iSkinID ="2301" iEasterEgg="230101"/>
+	<SSkinEasterEgg iSkinID ="2301" iEasterEgg="230102"/>
+	<SSkinEasterEgg iSkinID ="2331" iEasterEgg="233101"/>
+	<SSkinEasterEgg iSkinID ="2331" iEasterEgg="233102"/>	
+	<SSkinEasterEgg iSkinID ="2332" iEasterEgg="233101"/>
+	<SSkinEasterEgg iSkinID ="2332" iEasterEgg="233102"/>
+	<SSkinEasterEgg iSkinID ="1771" iEasterEgg="177101"/>
+	<SSkinEasterEgg iSkinID ="1771" iEasterEgg="177102"/>
+	<SSkinEasterEgg iSkinID ="1772" iEasterEgg="177101"/>	
+	<SSkinEasterEgg iSkinID ="1772" iEasterEgg="177102"/>
+	<SSkinEasterEgg iSkinID ="2001" iEasterEgg="200101"/>
+	<SSkinEasterEgg iSkinID ="2001" iEasterEgg="200102"/>
+	<SSkinEasterEgg iSkinID ="2002" iEasterEgg="200101"/>	
+	<SSkinEasterEgg iSkinID ="2002" iEasterEgg="200102"/>	
+	<SSkinEasterEgg iSkinID ="1727" iEasterEgg="172701" />	
+	<SSkinEasterEgg iSkinID ="101812" iEasterEgg="10181201"/>
+	<SSkinEasterEgg iSkinID ="101812" iEasterEgg="10181202"/>	
+	<SSkinEasterEgg iSkinID ="107912" iEasterEgg="10791201" />
+	<SSkinEasterEgg iSkinID ="107912" iEasterEgg="10791202" />
+	<SSkinEasterEgg iSkinID ="107913" iEasterEgg="10791301" />
+	<SSkinEasterEgg iSkinID ="107913" iEasterEgg="10791302" />
+	<SSkinEasterEgg iSkinID ="1211" iEasterEgg="121101"/>	
+	<SSkinEasterEgg iSkinID ="1211" iEasterEgg="121103"/>	
+	<SSkinEasterEgg iSkinID ="104610" iEasterEgg="10461001"/>
+	<SSkinEasterEgg iSkinID ="104610" iEasterEgg="10461002"/>
+	<SSkinEasterEgg iSkinID ="104610" iEasterEgg="10461003"/>
+	<SSkinEasterEgg iSkinID ="104610" iEasterEgg="10461004"/>
+	<SSkinEasterEgg iSkinID ="104610" iEasterEgg="10461005"/>
+	<SSkinEasterEgg iSkinID ="104610" iEasterEgg="10461006"/>
+	<SSkinEasterEgg iSkinID ="104610" iEasterEgg="10461007"/>
+	<SSkinEasterEgg iSkinID ="104713" iEasterEgg="10471301"/>
+	<SSkinEasterEgg iSkinID ="104713" iEasterEgg="10471302"/>
+	<SSkinEasterEgg iSkinID ="104713" iEasterEgg="10471303"/>
+	<SSkinEasterEgg iSkinID ="104713" iEasterEgg="10471304"/>
+	<SSkinEasterEgg iSkinID ="104713" iEasterEgg="10471305"/>
+	<SSkinEasterEgg iSkinID ="104713" iEasterEgg="10471306"/>
+	<SSkinEasterEgg iSkinID ="2169" iEasterEgg="216901"/>	
+	<SSkinEasterEgg iSkinID ="2169" iEasterEgg="216902"/>	
+	<SSkinEasterEgg iSkinID ="2169" iEasterEgg="216903"/>
+	<SSkinEasterEgg iSkinID ="1251" iEasterEgg="125101"/>	
+	<SSkinEasterEgg iSkinID ="1251" iEasterEgg="125102"/>	
+	<SSkinEasterEgg iSkinID ="2321" iEasterEgg="232101"/>	
+	<SSkinEasterEgg iSkinID ="2321" iEasterEgg="232102"/>	
+	<SSkinEasterEgg iSkinID ="1131" iEasterEgg="113101"/>
+	<SSkinEasterEgg iSkinID ="1131" iEasterEgg="113102"/>
+	<SSkinEasterEgg iSkinID ="1751" iEasterEgg="175101"/>
+	<SSkinEasterEgg iSkinID ="1751" iEasterEgg="175102"/>	
+	<SSkinEasterEgg iSkinID ="1752" iEasterEgg="175201"/>
+	<SSkinEasterEgg iSkinID ="1752" iEasterEgg="175202"/>	
+	<SSkinEasterEgg iSkinID ="1961" iEasterEgg="196101"/>
+	<SSkinEasterEgg iSkinID ="1961" iEasterEgg="196102"/>
+	<SSkinEasterEgg iSkinID ="2341" iEasterEgg="234101"/>
+	<SSkinEasterEgg iSkinID ="2341" iEasterEgg="234102"/>
+	<SSkinEasterEgg iSkinID ="2304" iEasterEgg="230401" />	
+	<SSkinEasterEgg iSkinID ="2304" iEasterEgg="230402" />	
+	<SSkinEasterEgg iSkinID ="106312" iEasterEgg="10631201" />	
+	<SSkinEasterEgg iSkinID ="106312" iEasterEgg="10631202" />	
+	<SSkinEasterEgg iSkinID ="1118" iEasterEgg="111801" />	
+	<SSkinEasterEgg iSkinID ="1118" iEasterEgg="111802" />	
+	<SSkinEasterEgg iSkinID ="1118" iEasterEgg="111803" />	
+    </ASkinEasterEggData>
+	  
+	<!--彩蛋语音加载配置-->
+    <SSkinEasterEggSound>
+	<SSkinEasterEggSoundElement iSkin="103310" iTargetSkin="2044" sBNK="vo_egg_103310_2044" />
+	<SSkinEasterEggSoundElement iSkin="2044" iTargetSkin="103310" sBNK="vo_egg_2044_103310" />
+	<SSkinEasterEggSoundElement iSkin="1036" iTargetSkin="1036" sBNK="vo_egg_1036_1036" />
+	<SSkinEasterEggSoundElement iSkin="1036" iTargetSkin="1145" sBNK="vo_egg_1036_1145" />
+	<SSkinEasterEggSoundElement iSkin="1036" iTargetSkin="1187" sBNK="vo_egg_1036_1187" />
+	<SSkinEasterEggSoundElement iSkin="1036" iTargetSkin="1323" sBNK="vo_egg_1036_1323" />
+	<SSkinEasterEggSoundElement iSkin="1036" iTargetSkin="1334" sBNK="vo_egg_1036_1334" />
+	<SSkinEasterEggSoundElement iSkin="1145" iTargetSkin="1145" sBNK="vo_egg_1145_1145" />
+	<SSkinEasterEggSoundElement iSkin="1145" iTargetSkin="1036" sBNK="vo_egg_1145_1036" />
+	<SSkinEasterEggSoundElement iSkin="1145" iTargetSkin="1187" sBNK="vo_egg_1145_1187" />
+	<SSkinEasterEggSoundElement iSkin="1145" iTargetSkin="1323" sBNK="vo_egg_1145_1323" />
+	<SSkinEasterEggSoundElement iSkin="1145" iTargetSkin="1334" sBNK="vo_egg_1145_1334" />
+	<SSkinEasterEggSoundElement iSkin="1187" iTargetSkin="1187" sBNK="vo_egg_1187_1187" />
+	<SSkinEasterEggSoundElement iSkin="1187" iTargetSkin="1036" sBNK="vo_egg_1187_1036" />
+	<SSkinEasterEggSoundElement iSkin="1187" iTargetSkin="1145" sBNK="vo_egg_1187_1145" />
+	<SSkinEasterEggSoundElement iSkin="1187" iTargetSkin="1323" sBNK="vo_egg_1187_1323" />
+	<SSkinEasterEggSoundElement iSkin="1187" iTargetSkin="1334" sBNK="vo_egg_1187_1334" />
+	<SSkinEasterEggSoundElement iSkin="1323" iTargetSkin="1323" sBNK="vo_egg_1323_1323" />
+	<SSkinEasterEggSoundElement iSkin="1323" iTargetSkin="1036" sBNK="vo_egg_1323_1036" />
+	<SSkinEasterEggSoundElement iSkin="1323" iTargetSkin="1145" sBNK="vo_egg_1323_1145" />
+	<SSkinEasterEggSoundElement iSkin="1323" iTargetSkin="1187" sBNK="vo_egg_1323_1187" />
+	<SSkinEasterEggSoundElement iSkin="1323" iTargetSkin="1334" sBNK="vo_egg_1323_1334" />
+	<SSkinEasterEggSoundElement iSkin="1334" iTargetSkin="1334" sBNK="vo_egg_1334_1334" />
+	<SSkinEasterEggSoundElement iSkin="1334" iTargetSkin="1036" sBNK="vo_egg_1334_1036" />
+	<SSkinEasterEggSoundElement iSkin="1334" iTargetSkin="1145" sBNK="vo_egg_1334_1145" />
+	<SSkinEasterEggSoundElement iSkin="1334" iTargetSkin="1187" sBNK="vo_egg_1334_1187" />
+	<SSkinEasterEggSoundElement iSkin="1334" iTargetSkin="1323" sBNK="vo_egg_1334_1323" />
+	<SSkinEasterEggSoundElement iSkin="1229" iTargetSkin="1229" sBNK="vo_egg_1229_1229" />
+	<SSkinEasterEggSoundElement iSkin="1229" iTargetSkin="1036" sBNK="vo_egg_1229_1036" />
+	<SSkinEasterEggSoundElement iSkin="1229" iTargetSkin="1145" sBNK="vo_egg_1229_1145" />
+	<SSkinEasterEggSoundElement iSkin="1229" iTargetSkin="1187" sBNK="vo_egg_1229_1187" />
+	<SSkinEasterEggSoundElement iSkin="1229" iTargetSkin="1323" sBNK="vo_egg_1229_1323" />
+	<SSkinEasterEggSoundElement iSkin="1229" iTargetSkin="1334" sBNK="vo_egg_1229_1334" />
+    <SSkinEasterEggSoundElement iSkin="1568" iTargetSkin="1561" sBNK="vo_egg_1568_1561" />
+	<SSkinEasterEggSoundElement iSkin="1568" iTargetSkin="1797" sBNK="vo_egg_1568_1797" />
+	<SSkinEasterEggSoundElement iSkin="1797" iTargetSkin="1791" sBNK="vo_egg_1797_1791" />
+	<SSkinEasterEggSoundElement iSkin="1797" iTargetSkin="1568" sBNK="vo_egg_1797_1568" />
+	<SSkinEasterEggSoundElement iSkin="1269" iTargetSkin="1269" sBNK="vo_egg_1269_1269" />
+	<SSkinEasterEggSoundElement iSkin="1269" iTargetSkin="1638" sBNK="vo_egg_1269_1638" />
+	<SSkinEasterEggSoundElement iSkin="1269" iTargetSkin="2003" sBNK="vo_egg_1269_2003" />
+	<SSkinEasterEggSoundElement iSkin="1638" iTargetSkin="1638" sBNK="vo_egg_1638_1638" />	
+	<SSkinEasterEggSoundElement iSkin="1638" iTargetSkin="1269" sBNK="vo_egg_1638_1269" />
+	<SSkinEasterEggSoundElement iSkin="1638" iTargetSkin="2003" sBNK="vo_egg_1638_2003" />
+	<SSkinEasterEggSoundElement iSkin="1817" iTargetSkin="1817" sBNK="vo_egg_1817_1817" />
+	<SSkinEasterEggSoundElement iSkin="1817" iTargetSkin="1126" sBNK="vo_egg_1817_1126" />
+	<SSkinEasterEggSoundElement iSkin="1817" iTargetSkin="1268" sBNK="vo_egg_1817_1268" />
+	<SSkinEasterEggSoundElement iSkin="1817" iTargetSkin="1478" sBNK="vo_egg_1817_1478" />
+	<SSkinEasterEggSoundElement iSkin="1817" iTargetSkin="1663" sBNK="vo_egg_1817_1663" />
+	<SSkinEasterEggSoundElement iSkin="2003" iTargetSkin="2003" sBNK="vo_egg_2003_2003" />
+	<SSkinEasterEggSoundElement iSkin="2003" iTargetSkin="1269" sBNK="vo_egg_2003_1269" />
+	<SSkinEasterEggSoundElement iSkin="2003" iTargetSkin="1638" sBNK="vo_egg_2003_1638" />
+    <SSkinEasterEggSoundElement iSkin="1327" iTargetSkin="1798" sBNK="vo_egg_1327_1798" />
+	<SSkinEasterEggSoundElement iSkin="1327" iTargetSkin="1836" sBNK="vo_egg_1327_1836" />
+	<SSkinEasterEggSoundElement iSkin="1327" iTargetSkin="1327" sBNK="vo_egg_1327_1327" />
+	<SSkinEasterEggSoundElement iSkin="1798" iTargetSkin="1327" sBNK="vo_egg_1798_1327" />
+	<SSkinEasterEggSoundElement iSkin="1798" iTargetSkin="1648" sBNK="vo_egg_1798_1648" />
+	<SSkinEasterEggSoundElement iSkin="1836" iTargetSkin="1327" sBNK="vo_egg_1836_1327" />
+	<SSkinEasterEggSoundElement iSkin="1836" iTargetSkin="1836" sBNK="vo_egg_1836_1836" />	
+	<SSkinEasterEggSoundElement iSkin="1189" iTargetSkin="1189" sBNK="vo_egg_1189_1189" />
+	<SSkinEasterEggSoundElement iSkin="1189" iTargetSkin="101710" sBNK="vo_egg_1189_101710" />
+	<SSkinEasterEggSoundElement iSkin="101710" iTargetSkin="101710" sBNK="vo_egg_101710_101710" />
+	<SSkinEasterEggSoundElement iSkin="101710" iTargetSkin="1189" sBNK="vo_egg_101710_1189" />	
+	<SSkinEasterEggSoundElement iSkin="1558" iTargetSkin="1558" sBNK="vo_egg_1558_1558" />
+	<SSkinEasterEggSoundElement iSkin="1618" iTargetSkin="1618" sBNK="vo_egg_1618_1618" />
+	<SSkinEasterEggSoundElement iSkin="1659" iTargetSkin="1659" sBNK="vo_egg_1659_1659" />
+	<SSkinEasterEggSoundElement iSkin="2123" iTargetSkin="2123" sBNK="vo_egg_2123_2123" />
+	<SSkinEasterEggSoundElement iSkin="1856" iTargetSkin="1856" sBNK="vo_egg_1856_1856" />
+	<SSkinEasterEggSoundElement iSkin="1847" iTargetSkin="1897" sBNK="vo_egg_1847_1897" />
+	<SSkinEasterEggSoundElement iSkin="1847" iTargetSkin="2133" sBNK="vo_egg_1847_2133" />
+	<SSkinEasterEggSoundElement iSkin="1847" iTargetSkin="101611" sBNK="vo_egg_1847_101611" />
+	<SSkinEasterEggSoundElement iSkin="1897" iTargetSkin="1847" sBNK="vo_egg_1897_1847" />
+	<SSkinEasterEggSoundElement iSkin="1897" iTargetSkin="2133" sBNK="vo_egg_1897_2133" />
+	<SSkinEasterEggSoundElement iSkin="2133" iTargetSkin="1847" sBNK="vo_egg_2133_1847" />
+	<SSkinEasterEggSoundElement iSkin="2133" iTargetSkin="1897" sBNK="vo_egg_2133_1897" />
+	<SSkinEasterEggSoundElement iSkin="2133" iTargetSkin="101611" sBNK="vo_egg_2133_101611" />
+	<SSkinEasterEggSoundElement iSkin="1663" iTargetSkin="1663" sBNK="vo_egg_1663_1663" />
+	<SSkinEasterEggSoundElement iSkin="1663" iTargetSkin="1478" sBNK="vo_egg_1663_1478" />	
+	<SSkinEasterEggSoundElement iSkin="1663" iTargetSkin="1126" sBNK="vo_egg_1663_1126" />	
+	<SSkinEasterEggSoundElement iSkin="1663" iTargetSkin="1268" sBNK="vo_egg_1663_1268" />
+    <SSkinEasterEggSoundElement iSkin="1663" iTargetSkin="1817" sBNK="vo_egg_1663_1817" />	
+	<SSkinEasterEggSoundElement iSkin="1319" iTargetSkin="1286" sBNK="vo_egg_1319_1286" />	
+    <SSkinEasterEggSoundElement iSkin="1319" iTargetSkin="1639" sBNK="vo_egg_1319_1639" />
+	<SSkinEasterEggSoundElement iSkin="1648" iTargetSkin="1798" sBNK="vo_egg_1648_1798" />
+	<SSkinEasterEggSoundElement iSkin="1945" iTargetSkin="1945" sBNK="vo_egg_1945_1945" />	
+	<SSkinEasterEggSoundElement iSkin="1098" iTargetSkin="1725" sBNK="vo_egg_1098_1725" />
+    <SSkinEasterEggSoundElement iSkin="1098" iTargetSkin="1848" sBNK="vo_egg_1098_1848" />
+    <SSkinEasterEggSoundElement iSkin="1725" iTargetSkin="1098" sBNK="vo_egg_1725_1098" />
+    <SSkinEasterEggSoundElement iSkin="1848" iTargetSkin="1098" sBNK="vo_egg_1848_1098" />
+	<SSkinEasterEggSoundElement iSkin="102610" iTargetSkin="1777" sBNK="vo_egg_102610_1777" />
+	<SSkinEasterEggSoundElement iSkin="102610" iTargetSkin="1578" sBNK="vo_egg_102610_1578" />
+	<SSkinEasterEggSoundElement iSkin="102610" iTargetSkin="102611" sBNK="vo_egg_102610_102611" />
+	<SSkinEasterEggSoundElement iSkin="102611" iTargetSkin="1579" sBNK="vo_egg_102611_1579" />
+	<SSkinEasterEggSoundElement iSkin="102611" iTargetSkin="1778" sBNK="vo_egg_102611_1778" />
+	<SSkinEasterEggSoundElement iSkin="102611" iTargetSkin="102610" sBNK="vo_egg_102611_102610" />
+	<SSkinEasterEggSoundElement iSkin="1777" iTargetSkin="102610" sBNK="vo_egg_1777_102610" />
+	<SSkinEasterEggSoundElement iSkin="1777" iTargetSkin="1578" sBNK="vo_egg_1777_1578" />
+	<SSkinEasterEggSoundElement iSkin="1777" iTargetSkin="1778" sBNK="vo_egg_1777_1778" />
+	<SSkinEasterEggSoundElement iSkin="1778" iTargetSkin="102611" sBNK="vo_egg_1778_102611" />
+	<SSkinEasterEggSoundElement iSkin="1778" iTargetSkin="1579" sBNK="vo_egg_1778_1579" />
+	<SSkinEasterEggSoundElement iSkin="1778" iTargetSkin="1777" sBNK="vo_egg_1778_1777" />
+	<SSkinEasterEggSoundElement iSkin="1578" iTargetSkin="1777" sBNK="vo_egg_1578_1777" />
+	<SSkinEasterEggSoundElement iSkin="1578" iTargetSkin="102610" sBNK="vo_egg_1578_102610" />
+	<SSkinEasterEggSoundElement iSkin="1578" iTargetSkin="1579" sBNK="vo_egg_1578_1579" />
+	<SSkinEasterEggSoundElement iSkin="1579" iTargetSkin="1778" sBNK="vo_egg_1579_1778" />
+	<SSkinEasterEggSoundElement iSkin="1579" iTargetSkin="102611" sBNK="vo_egg_1579_102611" />
+	<SSkinEasterEggSoundElement iSkin="1579" iTargetSkin="1578" sBNK="vo_egg_1579_1578" />
+	<SSkinEasterEggSoundElement iSkin="1258" iTargetSkin="1955" sBNK="vo_egg_1258_1955" />
+	<SSkinEasterEggSoundElement iSkin="1955" iTargetSkin="1258" sBNK="vo_egg_1955_1258" />
+	<SSkinEasterEggSoundElement iSkin="1298" iTargetSkin="1559" sBNK="vo_egg_1298_1559" />
+	<SSkinEasterEggSoundElement iSkin="1559" iTargetSkin="1298" sBNK="vo_egg_1559_1298" />
+	<SSkinEasterEggSoundElement iSkin="1559" iTargetSkin="101710" sBNK="vo_egg_1955_101710" />
+	<SSkinEasterEggSoundElement iSkin="1109" iTargetSkin="1857" sBNK="vo_egg_1109_1857" />
+    <SSkinEasterEggSoundElement iSkin="1109" iTargetSkin="1109" sBNK="vo_egg_1109_1109" />
+    <SSkinEasterEggSoundElement iSkin="1677" iTargetSkin="1319" sBNK="vo_egg_1677_1319" />
+    <SSkinEasterEggSoundElement iSkin="1857" iTargetSkin="1109" sBNK="vo_egg_1857_1109" />
+    <SSkinEasterEggSoundElement iSkin="1857" iTargetSkin="1857" sBNK="vo_egg_1857_1857" />
+    <SSkinEasterEggSoundElement iSkin="2134" iTargetSkin="2143" sBNK="vo_egg_2134_2143" />
+	<SSkinEasterEggSoundElement iSkin="2134" iTargetSkin="2153" sBNK="vo_egg_2134_2153" />
+	<SSkinEasterEggSoundElement iSkin="2134" iTargetSkin="2163" sBNK="vo_egg_2134_2163" />
+	<SSkinEasterEggSoundElement iSkin="2143" iTargetSkin="2134" sBNK="vo_egg_2143_2134" />
+	<SSkinEasterEggSoundElement iSkin="2153" iTargetSkin="2134" sBNK="vo_egg_2153_2134" />
+	<SSkinEasterEggSoundElement iSkin="2153" iTargetSkin="2163" sBNK="vo_egg_2153_2163" />
+	<SSkinEasterEggSoundElement iSkin="2163" iTargetSkin="2143" sBNK="vo_egg_2163_2143" />
+	<SSkinEasterEggSoundElement iSkin="2163" iTargetSkin="2153" sBNK="vo_egg_2163_2153" />
+	<SSkinEasterEggSoundElement iSkin="2163" iTargetSkin="2134" sBNK="vo_egg_2163_2134" />
+	<SSkinEasterEggSoundElement iSkin="100112" iTargetSkin="1158" sBNK="vo_egg_100112_1158" />
+	<SSkinEasterEggSoundElement iSkin="100112" iTargetSkin="1148" sBNK="vo_egg_100112_1148" />
+	<SSkinEasterEggSoundElement iSkin="1158" iTargetSkin="100112" sBNK="vo_egg_1158_100112" />
+	<SSkinEasterEggSoundElement iSkin="1158" iTargetSkin="1148" sBNK="vo_egg_1158_1148" />
+	<SSkinEasterEggSoundElement iSkin="1088" iTargetSkin="1634" sBNK="vo_egg_1088_1634" />
+	<SSkinEasterEggSoundElement iSkin="1634" iTargetSkin="1088" sBNK="vo_egg_1634_1088" />
+	<SSkinEasterEggSoundElement iSkin="102110" iTargetSkin="107910" sBNK="vo_egg_102110_107910" />	
+	<SSkinEasterEggSoundElement iSkin="107910" iTargetSkin="102110" sBNK="vo_egg_107910_102110" />
+	<SSkinEasterEggSoundElement iSkin="1689" iTargetSkin="1857" sBNK="vo_egg_1689_1857" />	
+	<SSkinEasterEggSoundElement iSkin="1259" iTargetSkin="2155" sBNK="vo_egg_1259_2155" />
+	<SSkinEasterEggSoundElement iSkin="1259" iTargetSkin="2115" sBNK="vo_egg_1259_2115" />
+	<SSkinEasterEggSoundElement iSkin="2115" iTargetSkin="2155" sBNK="vo_egg_2115_2155" />
+	<SSkinEasterEggSoundElement iSkin="2115" iTargetSkin="1259" sBNK="vo_egg_2115_1259" />
+	<SSkinEasterEggSoundElement iSkin="2155" iTargetSkin="1259" sBNK="vo_egg_2155_1259" />
+	<SSkinEasterEggSoundElement iSkin="2155" iTargetSkin="2115" sBNK="vo_egg_2155_2115" />
+	<SSkinEasterEggSoundElement iSkin="1866" iTargetSkin="2174" sBNK="vo_egg_1866_2174" />
+	<SSkinEasterEggSoundElement iSkin="2174" iTargetSkin="1866" sBNK="vo_egg_2174_1866" />
+	<SSkinEasterEggSoundElement iSkin="1437" iTargetSkin="1976" sBNK="vo_egg_1437_1976" />
+	<SSkinEasterEggSoundElement iSkin="1976" iTargetSkin="1437" sBNK="vo_egg_1976_1437" />
+	<SSkinEasterEggSoundElement iSkin="1957" iTargetSkin="1718" sBNK="vo_egg_1957_1718" />
+	<SSkinEasterEggSoundElement iSkin="1957" iTargetSkin="1196" sBNK="vo_egg_1957_1196" />
+	<SSkinEasterEggSoundElement iSkin="1958" iTargetSkin="1718" sBNK="vo_egg_1958_1718" />
+	<SSkinEasterEggSoundElement iSkin="1958" iTargetSkin="1196" sBNK="vo_egg_1958_1196" />
+	<SSkinEasterEggSoundElement iSkin="100510" iTargetSkin="1649" sBNK="vo_egg_100510_1649" />
+	<SSkinEasterEggSoundElement iSkin="100512" iTargetSkin="101813" sBNK="vo_egg_100512_101813" />
+	<SSkinEasterEggSoundElement iSkin="100512" iTargetSkin="102615" sBNK="vo_egg_100512_102615" />	
+	<SSkinEasterEggSoundElement iSkin="101813" iTargetSkin="100512" sBNK="vo_egg_101813_100512" />
+	<SSkinEasterEggSoundElement iSkin="101813" iTargetSkin="102615" sBNK="vo_egg_101813_102615" />
+	<SSkinEasterEggSoundElement iSkin="1649" iTargetSkin="100510" sBNK="vo_egg_1649_100510" />	
+	<SSkinEasterEggSoundElement iSkin="105311" iTargetSkin="106110" sBNK="vo_egg_105311_106110" />
+	<SSkinEasterEggSoundElement iSkin="106110" iTargetSkin="105311" sBNK="vo_egg_106110_105311" />
+	<SSkinEasterEggSoundElement iSkin="2136" iTargetSkin="101712" sBNK="vo_egg_2136_101712" />
+	<SSkinEasterEggSoundElement iSkin="2136" iTargetSkin="1587" sBNK="vo_egg_2136_1587" />
+	<SSkinEasterEggSoundElement iSkin="1587" iTargetSkin="2136" sBNK="vo_egg_1587_2136" />
+	<SSkinEasterEggSoundElement iSkin="1587" iTargetSkin="101712" sBNK="vo_egg_1587_101712" />
+	<SSkinEasterEggSoundElement iSkin="101712" iTargetSkin="2136" sBNK="vo_egg_101712_2136" />
+	<SSkinEasterEggSoundElement iSkin="101712" iTargetSkin="1587" sBNK="vo_egg_101712_1587" />
+	<SSkinEasterEggSoundElement iSkin="2145" iTargetSkin="2175" sBNK="vo_egg_2145_2175" />
+	<SSkinEasterEggSoundElement iSkin="2145" iTargetSkin="1349" sBNK="vo_egg_2145_1349" />
+	<SSkinEasterEggSoundElement iSkin="621451" iTargetSkin="2175" sBNK="vo_egg_2145_2175" />
+	<SSkinEasterEggSoundElement iSkin="621451" iTargetSkin="1349" sBNK="vo_egg_2145_1349" />		
+	<SSkinEasterEggSoundElement iSkin="2175" iTargetSkin="2145" sBNK="vo_egg_2175_2145" />
+	<SSkinEasterEggSoundElement iSkin="2175" iTargetSkin="1349" sBNK="vo_egg_2175_1349" />
+	<SSkinEasterEggSoundElement iSkin="2175" iTargetSkin="621451" sBNK="vo_egg_2175_2145" />	
+	<SSkinEasterEggSoundElement iSkin="1349" iTargetSkin="2145" sBNK="vo_egg_1349_2145" />
+	<SSkinEasterEggSoundElement iSkin="1349" iTargetSkin="2175" sBNK="vo_egg_1349_2175" />
+	<SSkinEasterEggSoundElement iSkin="1349" iTargetSkin="621451" sBNK="vo_egg_1349_2145" />	
+	<SSkinEasterEggSoundElement iSkin="104011" iTargetSkin="104712" sBNK="vo_egg_104011_104712" />	
+	<SSkinEasterEggSoundElement iSkin="104011" iTargetSkin="105511" sBNK="vo_egg_104011_105511" />	
+	<SSkinEasterEggSoundElement iSkin="104712" iTargetSkin="104011" sBNK="vo_egg_104712_104011" />	
+	<SSkinEasterEggSoundElement iSkin="104712" iTargetSkin="105511" sBNK="vo_egg_104712_105511" />	
+	<SSkinEasterEggSoundElement iSkin="105511" iTargetSkin="104712" sBNK="vo_egg_105511_104712" />	
+	<SSkinEasterEggSoundElement iSkin="105511" iTargetSkin="104011" sBNK="vo_egg_105511_104011" />			
+	<SSkinEasterEggSoundElement iSkin="1678" iTargetSkin="1976" sBNK="vo_egg_1678_1976" />	
+	<SSkinEasterEggSoundElement iSkin="1678" iTargetSkin="1437" sBNK="vo_egg_1678_1437" />	
+	<SSkinEasterEggSoundElement iSkin="2224" iTargetSkin="101812" sBNK="vo_egg_2224_101812" />	
+	<SSkinEasterEggSoundElement iSkin="2224" iTargetSkin="1727" sBNK="vo_egg_2224_1727" />	
+	<SSkinEasterEggSoundElement iSkin="106511" iTargetSkin="1957" sBNK="vo_egg_106511_1957" />	
+	<SSkinEasterEggSoundElement iSkin="61065111" iTargetSkin="1957" sBNK="vo_egg_106511_1957" />	
+	<SSkinEasterEggSoundElement iSkin="106511" iTargetSkin="2055" sBNK="vo_egg_106511_2055" />	
+	<SSkinEasterEggSoundElement iSkin="61065111" iTargetSkin="2055" sBNK="vo_egg_106511_2055" />	
+	<SSkinEasterEggSoundElement iSkin="106511" iTargetSkin="620551" sBNK="vo_egg_106511_2055" />	
+	<SSkinEasterEggSoundElement iSkin="61065111" iTargetSkin="620551" sBNK="vo_egg_106511_2055" />			
+	<SSkinEasterEggSoundElement iSkin="106512" iTargetSkin="1958" sBNK="vo_egg_106512_1958" />	
+	<SSkinEasterEggSoundElement iSkin="106512" iTargetSkin="2056" sBNK="vo_egg_106512_2056" />	
+	<SSkinEasterEggSoundElement iSkin="1917"  iTargetSkin="1858" sBNK="vo_egg_1917_1858" />
+	<SSkinEasterEggSoundElement iSkin="1917"  iTargetSkin="1739" sBNK="vo_egg_1917_1739" />
+	<SSkinEasterEggSoundElement iSkin="1917"  iTargetSkin="2167" sBNK="vo_egg_1917_2167" />
+	<SSkinEasterEggSoundElement iSkin="1858"  iTargetSkin="1739" sBNK="vo_egg_1858_1739" />
+	<SSkinEasterEggSoundElement iSkin="1858"  iTargetSkin="2167" sBNK="vo_egg_1858_2167" />
+	<SSkinEasterEggSoundElement iSkin="1739"  iTargetSkin="1858" sBNK="vo_egg_1739_1858" />
+	<SSkinEasterEggSoundElement iSkin="2167"  iTargetSkin="1858" sBNK="vo_egg_2167_1858" />
+	<SSkinEasterEggSoundElement iSkin="2167"  iTargetSkin="1739" sBNK="vo_egg_2167_1739" />
+	<SSkinEasterEggSoundElement iSkin="1107"  iTargetSkin="1658" sBNK="vo_egg_1107_1658" />
+	<SSkinEasterEggSoundElement iSkin="1816"  iTargetSkin="1107" sBNK="vo_egg_1816_1646" />
+	<SSkinEasterEggSoundElement iSkin="1646"  iTargetSkin="1107" sBNK="vo_egg_1646_1107" />
+	<SSkinEasterEggSoundElement iSkin="1658"  iTargetSkin="1188" sBNK="vo_egg_1658_1188" />
+	<SSkinEasterEggSoundElement iSkin="1188"  iTargetSkin="1658" sBNK="vo_egg_1188_1658" />	
+	<SSkinEasterEggSoundElement iSkin="105312"  iTargetSkin="109010" sBNK="vo_egg_105312_109010" />	
+	<SSkinEasterEggSoundElement iSkin="105312"  iTargetSkin="2166" sBNK="vo_egg_105312_2166" />		
+	<SSkinEasterEggSoundElement iSkin="109010"  iTargetSkin="105312" sBNK="vo_egg_109010_105312" />		
+	<SSkinEasterEggSoundElement iSkin="109010"  iTargetSkin="2166" sBNK="vo_egg_109010_2166" />		
+	<SSkinEasterEggSoundElement iSkin="2166"  iTargetSkin="105312" sBNK="vo_egg_2166_105312" />			
+	<SSkinEasterEggSoundElement iSkin="2166"  iTargetSkin="109010" sBNK="vo_egg_2166_109010" />		
+	<SSkinEasterEggSoundElement iSkin="105211"  iTargetSkin="108410" sBNK="vo_egg_105211_108410" />
+	<SSkinEasterEggSoundElement iSkin="105211"  iTargetSkin="2008" sBNK="vo_egg_105211_2008" />
+	<SSkinEasterEggSoundElement iSkin="2008"  iTargetSkin="105211" sBNK="vo_egg_2008_105211" />
+	<SSkinEasterEggSoundElement iSkin="2008"  iTargetSkin="108410" sBNK="vo_egg_2008_108410" />	
+	<SSkinEasterEggSoundElement iSkin="108410"  iTargetSkin="2008" sBNK="vo_egg_108410_2008" />
+	<SSkinEasterEggSoundElement iSkin="108410"  iTargetSkin="105211" sBNK="vo_egg_108410_105211" />	
+	<SSkinEasterEggSoundElement iSkin="1978"  iTargetSkin="105313" sBNK="vo_egg_1978_105313" />
+	<SSkinEasterEggSoundElement iSkin="105313"  iTargetSkin="1978" sBNK="vo_egg_105313_1978" />	
+	<SSkinEasterEggSoundElement iSkin="102111"  iTargetSkin="2263" sBNK="vo_egg_102111_2263" />
+	<SSkinEasterEggSoundElement iSkin="102111"  iTargetSkin="2273" sBNK="vo_egg_102111_2273" />
+	<SSkinEasterEggSoundElement iSkin="102111"  iTargetSkin="2283" sBNK="vo_egg_102111_2283" />
+	<SSkinEasterEggSoundElement iSkin="105614"  iTargetSkin="2273" sBNK="vo_egg_105614_2273" />
+	<SSkinEasterEggSoundElement iSkin="1669"  iTargetSkin="2273" sBNK="vo_egg_1669_2273" />
+	<SSkinEasterEggSoundElement iSkin="2263"  iTargetSkin="2273" sBNK="vo_egg_2263_2273" />
+	<SSkinEasterEggSoundElement iSkin="2263"  iTargetSkin="2283" sBNK="vo_egg_2263_2283" />
+	<SSkinEasterEggSoundElement iSkin="2263"  iTargetSkin="102111" sBNK="vo_egg_2263_102111" />	
+	<SSkinEasterEggSoundElement iSkin="2263"  iTargetSkin="2169" sBNK="vo_egg_2263_2169" />
+	<SSkinEasterEggSoundElement iSkin="2273"  iTargetSkin="2263" sBNK="vo_egg_2273_2263" />
+	<SSkinEasterEggSoundElement iSkin="2273"  iTargetSkin="2283" sBNK="vo_egg_2273_2283" />
+	<SSkinEasterEggSoundElement iSkin="2273"  iTargetSkin="102111" sBNK="vo_egg_2273_102111" />	
+	<SSkinEasterEggSoundElement iSkin="2273"  iTargetSkin="1669" sBNK="vo_egg_2273_1669" />
+	<SSkinEasterEggSoundElement iSkin="2273"  iTargetSkin="105614" sBNK="vo_egg_2273_105614" />	
+	<SSkinEasterEggSoundElement iSkin="2273"  iTargetSkin="2169" sBNK="vo_egg_2273_2169" />
+	<SSkinEasterEggSoundElement iSkin="2283"  iTargetSkin="2273" sBNK="vo_egg_2283_2273" />
+	<SSkinEasterEggSoundElement iSkin="2283"  iTargetSkin="2263" sBNK="vo_egg_2283_2263" />
+	<SSkinEasterEggSoundElement iSkin="2283"  iTargetSkin="102111" sBNK="vo_egg_2283_102111" />		
+	<SSkinEasterEggSoundElement iSkin="108012"  iTargetSkin="1388" sBNK="vo_egg_108012_1388" />
+	<SSkinEasterEggSoundElement iSkin="1388"  iTargetSkin="108012" sBNK="vo_egg_1388_108012" />
+	<SSkinEasterEggSoundElement iSkin="103910"  iTargetSkin="2214" sBNK="vo_egg_103910_2214" />
+	<SSkinEasterEggSoundElement iSkin="103910"  iTargetSkin="1838" sBNK="vo_egg_103910_1838" />
+	<SSkinEasterEggSoundElement iSkin="1838"  iTargetSkin="2214" sBNK="vo_egg_1838_2214" />
+	<SSkinEasterEggSoundElement iSkin="1838"  iTargetSkin="103910" sBNK="vo_egg_1838_103910" />
+	<SSkinEasterEggSoundElement iSkin="2214"  iTargetSkin="1838" sBNK="vo_egg_2214_1838" />
+	<SSkinEasterEggSoundElement iSkin="2214"  iTargetSkin="103910" sBNK="vo_egg_2214_103910" />	
+	<SSkinEasterEggSoundElement iSkin="1041"  iTargetSkin="1851" sBNK="vo_egg_1041_1851" />	
+	<SSkinEasterEggSoundElement iSkin="1851"  iTargetSkin="1041" sBNK="vo_egg_1851_1041" />	
+	<SSkinEasterEggSoundElement iSkin="1851"  iTargetSkin="1901" sBNK="vo_egg_1851_1901" />	
+	<SSkinEasterEggSoundElement iSkin="1721"  iTargetSkin="1041" sBNK="vo_egg_1721_1041" />	
+	<SSkinEasterEggSoundElement iSkin="101714"  iTargetSkin="2234" sBNK="vo_egg_101714_2234" />
+	<SSkinEasterEggSoundElement iSkin="101714"  iTargetSkin="2255" sBNK="vo_egg_101714_2255" />
+	<SSkinEasterEggSoundElement iSkin="2234"  iTargetSkin="101714" sBNK="vo_egg_2234_101714" />
+	<SSkinEasterEggSoundElement iSkin="2234"  iTargetSkin="2255" sBNK="vo_egg_2234_2255" />
+	<SSkinEasterEggSoundElement iSkin="2255"  iTargetSkin="2234" sBNK="vo_egg_2255_2234" />
+	<SSkinEasterEggSoundElement iSkin="2255"  iTargetSkin="101714" sBNK="vo_egg_2255_101714" />
+	<SSkinEasterEggSoundElement iSkin="2301"  iTargetSkin="1631" sBNK="vo_egg_2301_1631" />	
+	<SSkinEasterEggSoundElement iSkin="1727"  iTargetSkin="2224" sBNK="vo_egg_1727_2224" />
+	<SSkinEasterEggSoundElement iSkin="101812"  iTargetSkin="2224" sBNK="vo_egg_101812_2224" />
+	<SSkinEasterEggSoundElement iSkin="101812"  iTargetSkin="1727" sBNK="vo_egg_101812_1727" />		
+	<SSkinEasterEggSoundElement iSkin="107912"  iTargetSkin="1419" sBNK="vo_egg_107912_1419" />
+	<SSkinEasterEggSoundElement iSkin="107912"  iTargetSkin="2195" sBNK="vo_egg_107912_2195" />
+	<SSkinEasterEggSoundElement iSkin="107913"  iTargetSkin="1419" sBNK="vo_egg_107913_1419" />
+	<SSkinEasterEggSoundElement iSkin="107913"  iTargetSkin="2195" sBNK="vo_egg_107913_2195" />
+	<SSkinEasterEggSoundElement iSkin="1211"  iTargetSkin="1601" sBNK="vo_egg_1211_1601" />	
+	<SSkinEasterEggSoundElement iSkin="1211"  iTargetSkin="1251" sBNK="vo_egg_1211_1251" />	
+	<SSkinEasterEggSoundElement iSkin="104610"  iTargetSkin="104713" sBNK="vo_egg_104610_104713" />	
+	<SSkinEasterEggSoundElement iSkin="104713"  iTargetSkin="104610" sBNK="vo_egg_104713_104610" />	
+	<SSkinEasterEggSoundElement iSkin="2169"  iTargetSkin="2263" sBNK="vo_egg_2169_2263" />	
+	<SSkinEasterEggSoundElement iSkin="1251"  iTargetSkin="1211" sBNK="vo_egg_1251_1211" />	
+	<SSkinEasterEggSoundElement iSkin="1251"  iTargetSkin="1601" sBNK="vo_egg_1251_1601" />	
+	<SSkinEasterEggSoundElement iSkin="2321"  iTargetSkin="2091" sBNK="vo_egg_2321_2091" />	
+	<SSkinEasterEggSoundElement iSkin="2321"  iTargetSkin="2141" sBNK="vo_egg_2321_2141" />		
+	<SSkinEasterEggSoundElement iSkin="2331"  iTargetSkin="1601" sBNK="vo_egg_2331_1601" />	
+	<SSkinEasterEggSoundElement iSkin="2001"  iTargetSkin="2081" sBNK="vo_egg_2001_2081" />
+	<SSkinEasterEggSoundElement iSkin="2001"  iTargetSkin="1971" sBNK="vo_egg_2001_1971" />
+	<SSkinEasterEggSoundElement iSkin="1771"  iTargetSkin="2281" sBNK="vo_egg_1771_2281" />
+	<SSkinEasterEggSoundElement iSkin="1131"  iTargetSkin="1651" sBNK="vo_egg_1131_1651" />	
+	<SSkinEasterEggSoundElement iSkin="1131"  iTargetSkin="2021" sBNK="vo_egg_1131_2021" />	
+	<SSkinEasterEggSoundElement iSkin="1751"  iTargetSkin="2281" sBNK="vo_egg_1751_2281" />	
+	<SSkinEasterEggSoundElement iSkin="1961"  iTargetSkin="1951" sBNK="vo_egg_1961_1951" />	
+	<SSkinEasterEggSoundElement iSkin="2341"  iTargetSkin="2231" sBNK="vo_egg_2341_2231" />	
+	<SSkinEasterEggSoundElement iSkin="2304"  iTargetSkin="106312" sBNK="vo_egg_2304_106312" />
+	<SSkinEasterEggSoundElement iSkin="106312"  iTargetSkin="2304" sBNK="vo_egg_106312_2304" />
+	<SSkinEasterEggSoundElement iSkin="1118"  iTargetSkin="103310" sBNK="vo_egg_1118_103310" />
+	<SSkinEasterEggSoundElement iSkin="1118"  iTargetSkin="2044" sBNK="vo_egg_1118_2044" />
+    </SSkinEasterEggSound>
+
+	<!--彩蛋语音一对多加载配置-->
+    <SSkinEasterEggMoreTargetSound>
+		<!--<SSkinEasterEggMoreTargetSoundElement iSkin="1221" arrayiTargetSkin="1101;1111" sBNK="vo_egg_101812_1727" />-->
+		<SSkinEasterEggMoreTargetSoundElement iSkin="2263" arrayiTargetSkin="2273;2283" sBNK="vo_2263_trispawn_01" />
+		<SSkinEasterEggMoreTargetSoundElement iSkin="2273" arrayiTargetSkin="2263;2283" sBNK="vo_2273_trispawn_01" />
+		<SSkinEasterEggMoreTargetSoundElement iSkin="2283" arrayiTargetSkin="2263;2273" sBNK="vo_2283_trispawn_01" />		
+	</SSkinEasterEggMoreTargetSound>
+	
+	<!-- 单位定制彩蛋，匹配ID(英雄ID) iType表示彩蛋类型（类型用于活动控制）-->
+	<EntityCustomEasterEgg iType="5" Dict="EntityCustomEasterEggElement.iID">
+		<EntityCustomEasterEggElement iID="4" arrayiIdList="104101;104102" arraysBnkList="BattleEggMessage_001"/>
+		<EntityCustomEasterEggElement iID="11" arrayiIdList="9001" arraysBnkList="BattleEggMessage_001"/>
+		<EntityCustomEasterEggElement iID="18" arrayiIdList="9002" arraysBnkList="BattleEggMessage_001"/>
+		<EntityCustomEasterEggElement iID="21" arrayiIdList="121101;121103" arraysBnkList="BattleEggMessage_001"/>
+		<EntityCustomEasterEggElement iID="25" arrayiIdList="125101;125102" arraysBnkList="BattleEggMessage_001"/>
+		<EntityCustomEasterEggElement iID="23" arrayiIdList="9003" arraysBnkList="BattleEggMessage_001"/>
+		<EntityCustomEasterEggElement iID="31" arrayiIdList="9004" arraysBnkList="BattleEggMessage_001"/>
+        <EntityCustomEasterEggElement iID="47" arrayiIdList="147101;147102" arraysBnkList="BattleEggMessage_001"/>		
+		<EntityCustomEasterEggElement iID="52" arrayiIdList="9005" arraysBnkList="BattleEggMessage_001"/>		
+        <EntityCustomEasterEggElement iID="53" arrayiIdList="153101;153102;153103" arraysBnkList="BattleEggMessage_001"/>						
+        <EntityCustomEasterEggElement iID="56" arrayiIdList="560001;560002;560003;560004" arraysBnkList="BattleEggMessage_001"/>		
+		<EntityCustomEasterEggElement iID="63" arrayiIdList="9006" arraysBnkList="BattleEggMessage_001"/>
+        <EntityCustomEasterEggElement iID="69" arrayiIdList="169101;169102;169103;169104" arraysBnkList="BattleEggMessage_001"/>	
+		<EntityCustomEasterEggElement iID="71" arrayiIdList="9007;9013;9014;9015;9016;9017" arraysBnkList="BattleEggMessage_001"/>
+		<EntityCustomEasterEggElement iID="79" arrayiIdList="9008;9021;9022;9023;9024;9025" arraysBnkList="BattleEggMessage_001"/>
+		<EntityCustomEasterEggElement iID="85" arrayiIdList="185102;185103" arraysBnkList="BattleEggMessage_001"/>
+        <EntityCustomEasterEggElement iID="90" arrayiIdList="190701;190702;190703;190704;190705" arraysBnkList="BattleEggMessage_001"/>		
+		<EntityCustomEasterEggElement iID="101" arrayiIdList="9009;9012" arraysBnkList="BattleEggMessage_001"/>
+		<EntityCustomEasterEggElement iID="105" arrayiIdList="9010;9018;9019" arraysBnkList="BattleEggMessage_001"/>
+        <EntityCustomEasterEggElement iID="114" arrayiIdList="214101;214102;214103" arraysBnkList="BattleEggMessage_001"/>
+		<EntityCustomEasterEggElement iID="115" arrayiIdList="215101" arraysBnkList="BattleEggMessage_001"/>
+		<EntityCustomEasterEggElement iID="116" arrayiIdList="216101" arraysBnkList="BattleEggMessage_001"/>
+		<EntityCustomEasterEggElement iID="113" arrayiIdList="213101;213102" arraysBnkList="BattleEggMessage_001"/>
+		<EntityCustomEasterEggElement iID="109" arrayiIdList="209101" arraysBnkList="BattleEggMessage_001"/>
+        <EntityCustomEasterEggElement iID="121" arrayiIdList="221101;221102" arraysBnkList="BattleEggMessage_001"/>
+		<EntityCustomEasterEggElement iID="84" arrayiIdList="184101;184102" arraysBnkList="BattleEggMessage_001"/>
+		<EntityCustomEasterEggElement iID="130" arrayiIdList="230101;230102" arraysBnkList="BattleEggMessage_001"/>
+		<EntityCustomEasterEggElement iID="132" arrayiIdList="232101;232102" arraysBnkList="BattleEggMessage_001"/>	
+		<EntityCustomEasterEggElement iID="133" arrayiIdList="233101;233102" arraysBnkList="BattleEggMessage_001"/>	
+		<EntityCustomEasterEggElement iID="13" arrayiIdList="113101;113102" arraysBnkList="BattleEggMessage_001"/>		
+		<EntityCustomEasterEggElement iID="75" arrayiIdList="175101;175102" arraysBnkList="BattleEggMessage_001"/>	
+		<EntityCustomEasterEggElement iID="96" arrayiIdList="196101;196102" arraysBnkList="BattleEggMessage_001"/>	
+		<EntityCustomEasterEggElement iID="100" arrayiIdList="200101;200102" arraysBnkList="BattleEggMessage_001"/>
+		<EntityCustomEasterEggElement iID="77" arrayiIdList="177101;177102" arraysBnkList="BattleEggMessage_001"/>	
+		<EntityCustomEasterEggElement iID="134" arrayiIdList="234101;234102" arraysBnkList="BattleEggMessage_001"/>	
+		
+    </EntityCustomEasterEgg>
+	
+	<!--	GM相关的一些参数 iMaxAssistMoney最大可增加的游走经济 iStepAddAssistMoney单次增加的游走经济-->
+	<PublicGM iMaxAssistMoney="1500" iStepAddAssistMoney="300"/>
+	
+	<!-- 野怪拉脱规则：出圈加速，进圈后受到伤害打断脱战，不会返回原点
+	     iOnOff         表示开关，0关，大于0开
+         iProtectTime   表示进圈后N秒内受到伤害打断脱战
+		 iInterruptTime 表示打断脱战效果的冷却
+         iOutDis        表示圈的范围 -->
+	<AMonsterOutFight Dict="MonsterData.iMonsterID" iOnOff="1" iProtectTime="5000" iInterruptTime="60000">
+		<MonsterData iMonsterID="2004" iOutDis="4"/>
+		<MonsterData iMonsterID="2005" iOutDis="4"/>
+	</AMonsterOutFight>
+	<NoCrossAnima sGroupAnima="" sSingleAnim="jump"/>
+	<!--训练营new角标：分号隔开按钮，每个分号内第一个数字为按钮编号；第二个表示版本编号（默认为0。如果检测到编号>0且大于本地记录的值，则显示new） -->
+	<TrainCampNewMark sMarkButton="7,1;8,1;15,1;18,1;22,1" />
+	<SoldierScaleReplaceMap>
+		<SoldierScaleReplace iSoliderID="2010" iAlternativeId="99983" fScale="0.65" />
+	</SoldierScaleReplaceMap>
+	<!-- 不删除UI_keyskill的133特殊轮盘节点 -->
+	<DontRemoveCurveLink iEnabled="1"/>
+<SkillDamageConf iSkillId="1730;220;820;2020;2030;4210;7427;7417;8532;12160;930" fSkillDmgRate="57888.9" iSyncSkillBytes="1"></SkillDamageConf>
+</root>

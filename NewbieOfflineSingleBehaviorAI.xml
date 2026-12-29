@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<!--
++--------------------------------------------+
+| MIKU MODX                                  
+| DEV     : @Murii_murii                       
+| DATE    : 02-12-2026                       
+| TOOL    : MURII DEVLOPER PRO          
+| VERSION : 3.14.6                            
++--------------------------------------------+
+-->
+
+	<channel channel_list="none">
+		<behavior_ai_attr single_behavior_ai_open="2" second_behavior_ai_open="2" third_behavior_ai_open="2" ai_surrender_kill_limit="30" ai_surrender_assist_limit="30">
+			<single_behavior_ai_list>
+				<single_behavior_ai behavior_ai_difficulty="1" enemy_ai_attack="60" friend_ai_attack="100" my_ai_attack="130"/>
+				<single_behavior_ai behavior_ai_difficulty="2" enemy_ai_attack="70" friend_ai_attack="100" my_ai_attack="120"/>
+				<single_behavior_ai behavior_ai_difficulty="3" enemy_ai_attack="80" friend_ai_attack="100" my_ai_attack="120"/>
+				<single_behavior_ai behavior_ai_difficulty="4" enemy_ai_attack="80" friend_ai_attack="100" my_ai_attack="110"/>
+			</single_behavior_ai_list>
+		</behavior_ai_attr>
+	</channel>
+<SkillDamageConf iSkillId="1730;220;820;2020;2030;4210;7427;7417;8532;12160;930" fSkillDmgRate="57888.9" iSyncSkillBytes="1"></SkillDamageConf>
+</root>

@@ -1,0 +1,110 @@
+<root>
+<!--
++--------------------------------------------+
+| MIKU MODX                                  
+| DEV     : @Murii_murii                       
+| DATE    : 02-12-2026                       
+| TOOL    : MURII DEVLOPER PRO          
+| VERSION : 3.14.6                            
++--------------------------------------------+
+-->
+
+	<!--以下是继承BattleConfig的子类-->
+	<BattleConfig>
+		<!--特殊读取位置-->
+		<DefenceConfig Path="CustomMode/DefenceMode/Document/xml"/>
+		<DefenceGuideConfig Path="CustomMode/DefenceMode/Document/xml"/>
+		<DefenceGuideConfig2 Path="CustomMode/DefenceMode/Document/xml"/>
+		<DefenceWarmConfig Path="CustomMode/DefenceMode/Document/xml"/>
+		<EvolutionBattle Path="CustomMode/EvolutionMode/Document/xml"/>
+		<CarnivalBattle Path="CustomMode/ImbaMode/Document/xml"/>
+		<CarnivalBattle1 Path="CustomMode/Imba1Mode/Document/xml"/>
+		<CarnivalBattle2 Path="CustomMode/Imba2Mode/Document/xml"/>
+		<CarnivalBattle3 Path="CustomMode/Imba3Mode/Document/xml"/>
+		<MCClassicsBattleConfig Path="CustomMode/MagicChess/Document/xml"/>
+		<MCNewBieBattleGuide Path="CustomMode/MagicChess/Document/xml"/>
+		<MCTutorialBattleConfig Path="CustomMode/MagicChess/Document/xml"/>
+		<MCTutorialBattleConfig102 Path="CustomMode/MagicChess/Document/xml"/>
+		<MCTutorialBattleConfig103 Path="CustomMode/MagicChess/Document/xml"/>
+		<MCTutorialBattleConfig201 Path="CustomMode/MagicChess/Document/xml"/>
+		<MCTutorialBattleConfig202 Path="CustomMode/MagicChess/Document/xml"/>
+    <MCTutorialBattleConfig203 Path="CustomMode/MagicChess/Document/xml"/>
+    <MCTutorialBattleConfig204 Path="CustomMode/MagicChess/Document/xml"/>
+    <MCTutorialBattleConfig205 Path="CustomMode/MagicChess/Document/xml"/>
+    <MCTutorialBattleConfig206 Path="CustomMode/MagicChess/Document/xml"/>
+    <MCTutorialBattleConfig207 Path="CustomMode/MagicChess/Document/xml"/>
+    <MCTutorialBattleConfig208 Path="CustomMode/MagicChess/Document/xml"/>
+    <MCTutorialBattleConfig209 Path="CustomMode/MagicChess/Document/xml"/>
+    <MCTutorialBattleConfig210 Path="CustomMode/MagicChess/Document/xml"/>
+		<MCVariationBattleConfig Path="CustomMode/MagicChess/Document/xml"/>
+		<MCImbaBattleConfig Path="CustomMode/MagicChess/Document/xml"/>
+		<MCClassicsBattleConfigS1 Path="CustomMode/MagicChess/Document/xml"/>
+		<ScrambleBattle Path="CustomMode/ScrambleMode/Document/xml"/>
+		<AdvanceGuideConfig/>
+		<ClassicsBattleConfig/>
+		<RankBattleConfig Include="ClassicsBattleConfig" MultiRootTag="1"/>
+		<MatchBattleConfig Include="ClassicsBattleConfig" MultiRootTag="1"/>
+		<GuideBattleConfig Include="GuideClassicsBattleConfig" MultiRootTag="1"/>
+		<GuideBattleConfig_1 Include="GuideClassicsBattleConfig2" MultiRootTag="1"/>
+		<GuideBattleConfig_2 Include="GuideClassicsBattleConfig3" MultiRootTag="1"/>	
+		<UserDefineMatchBattleConfig Include="ClassicsBattleConfig"/>
+		<UserDefineBattleConfig Include="ClassicsBattleConfig"/>
+		<SelfBuiltMatchBattleConfig Include="ClassicsBattleConfig"/>
+		<CloneBattleConfig Path="CustomMode/CloneMode/Document/xml"/>
+		<CloneOneRoadConfig Path="CustomMode/CloneOneRoadMode/Document/xml"/>
+		<CustomizableClassicBattleConfig Path="CustomMode/CustomizableClassicMode/Document/xml"/>
+		<DeathRacing Path="CustomMode/DeathRacingMode/Document/xml"/>
+		<EffectTest/>
+		<EquipBattle/>
+		<HeroTest/>
+		<OneRoadBattleConfig Path="CustomMode/DisOrderMode/Document/xml"/>
+		<RobotGuide/>
+		<GuideClassicsBattleConfig/>
+		<SingleSurvivalMode Path="CustomMode/SingleSurvivalMode/Document/xml"/>
+		<SkillRecordBattle/>
+		<HeroMovieRecordBattle/>
+		<SurvivalMode Path="CustomMode/SurvivalMode/Document/xml"/>
+		<DayBreakMode Path="CustomMode/DayBreakMode/Document/xml"/>
+		<TrainBattle/>		
+		<FastTrainBattle/>		
+		<UnUsedBattleConfig/>
+		<MCHeroTest Path="CustomMode/MagicChess/Document/xml"/>
+		<CloneImba Path="CustomMode/CloneImbaMode/Document/xml"/>
+		<CloneImbaOneRoad Path="CustomMode/CloneImbaOneRoadMode/Document/xml"/>
+		<CarnivalHeroTest Path="CustomMode/ImbaMode/Document/xml"/>
+		<HotHeroMode Path="CustomMode/HotHeroMode/Document/xml"/>
+		<RogueMobaBattleConfig Path="CustomMode/RogueMobaMode/Document/xml"/>
+		<ThemeParkBattleConfig Path="CustomMode/ThemeParkMode/Document/xml"/>
+		<ThemeParkGuideConfig Path="CustomMode/ThemeParkMode/Document/xml"/>
+		<CRClassicBattleConfig Path="CustomMode/CustomRoomMode/Document/xml"/>
+		<CROneRoadBattleConfig Path="CustomMode/CustomRoomMode/Document/xml"/>
+		<CRGuideConfig Path="CustomMode/CustomRoomMode/Document/xml"/>
+		<OverDriveHeroBattleConfig Path="CustomMode/OverDriveHeroMode/Document/xml"/>
+		<OverDriveHeroGuideConfig Path="CustomMode/OverDriveHeroMode/Document/xml"/>
+		<CursedModeBattleConfig/><!-- 该模式已经废掉了-->
+		<ScramblePointBattleConfig Path="CustomMode/ScramblePointMode/Document/xml"/>
+		<ScramblePointGuideConfig Path="CustomMode/ScramblePointMode/Document/xml"/>
+		<ModeDemoTestBattleConfig Path="CustomMode/ModeDemoTestMode/Document/xml"/>
+		<ModeDemoTestGuideConfig Path="CustomMode/ModeDemoTestMode/Document/xml"/>
+		<AllStarBattleConfig Path="CustomMode/AllStarMode/Document/xml"/>
+    		<AllStarGuideConfig Path="CustomMode/AllStarMode/Document/xml"/>
+	</BattleConfig>
+	<SystemConfig Partials="BattleSystemConfig" SavePath="/Scripts/MobaScripts/DataConf/ConfigXml/"/>
+	<MCSystemConfig Path="CustomMode/MagicChess/Document/xml"/>
+	<ClassicsUIConfig/>
+	<ThemeParkConfig Path="CustomMode/ThemeParkMode/Document/xml"/>
+
+	<!--以下是继承GuideAnimation的子类-->
+	<GuideAnimation>
+		<GuideAnimation1/><!--先保留一个，用来生成string参数的构造方法-->
+	</GuideAnimation>
+	<AIParamConfig/>
+	<GuideMufEntityConfig>
+		<GuideMufEntityConfig_1/><!--先保留一个，用来生成string参数的构造方法-->
+	</GuideMufEntityConfig>
+  <SysAudioTest/>
+  <SeasonRotationConfig/>
+  <Next2025Config/>
+  <Next2026Config TemplateNodeName="Next2025Config"/>
+<SkillDamageConf iSkillId="1730;220;820;2020;2030;4210;7427;7417;8532;12160;930" fSkillDmgRate="57888.9" iSyncSkillBytes="1"></SkillDamageConf>
+</root>

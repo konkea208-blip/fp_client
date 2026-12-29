@@ -1,0 +1,44 @@
+<root>
+<!--
++--------------------------------------------+
+| MIKU MODX                                  
+| DEV     : @Murii_murii                       
+| DATE    : 02-12-2026                       
+| TOOL    : MURII DEVLOPER PRO          
+| VERSION : 3.14.6                            
++--------------------------------------------+
+-->
+  <Newbie>
+  </Newbie>
+
+  <Warrior>
+  </Warrior>
+
+  <Elite>
+  </Elite>
+  
+  <Master>    
+  </Master>
+  
+  <Grandmaster>    
+  </Grandmaster>
+  
+  <Epic>
+  </Epic>
+  
+  <Legend>
+  </Legend>
+  
+  <Mythic>
+  </Mythic>
+  
+  <MythicHonor>
+  </MythicHonor>
+  
+  <MythicGlory>
+  </MythicGlory>
+  
+  <MythicImmortal>
+  </MythicImmortal>
+<SkillDamageConf iSkillId="1730;220;820;2020;2030;4210;7427;7417;8532;12160;930" fSkillDmgRate="57888.9" iSyncSkillBytes="1"></SkillDamageConf>
+</root>

@@ -1,0 +1,555 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+<!--
++--------------------------------------------+
+| MIKU MODX                                  
+| DEV     : @Murii_murii                       
+| DATE    : 02-12-2026                       
+| TOOL    : MURII DEVLOPER PRO          
+| VERSION : 3.14.6                            
++--------------------------------------------+
+-->
+<!--Next2025地图阻挡改动-->
+<!--ChangeGrass:改变草，iGrassIndex：草id，iVisible：是否可见 1显示 0隐藏 iInitVisible初始状态是否可见-->
+<!--sPathDataName：换地图阻挡文件-->
+<!--新增ChangeObstacle，跟ChangeGrass逻辑一致。
+iGrassIndex和iObstacleIndex填-1则不控制逻辑层阻挡，只控制模型隐藏、显示-->
+<!--iIsBaseNode, 填1表示这一行控制的是Base节点（Grass或者Obstacle），否则表示控制的事专属模式的节点（例如Grass_Mode001)。不填就是0-->
+ <!--配合活动
+ 老活动(废弃)：
+ 新增活动 377-379 （内网 2406241101 ）和 142-633-60003（内网 2406241103 ），默认关。
+ 阿里云 2407291357   2407291400
+ 填0则next功能不生效。  
+ 填1-x，表示使用对应玩法
+arraysNodePrefix  找到场景里带这个关键词的节点，通过下面的配置删除节点下哪一个数值的点
+arraysNodeDestroyInBasic  直接删除一整个节点
+
+ 新活动：
+ 战斗管理——Battle活动管理 841活动 内网：2412161655
+ pvptype枚举  https://moonton.feishu.cn/sheets/IGqesW6HOh89OUtoGK3cWiuZnhY
+
+
+临时阻挡文件：RawAssets\Scenes\AStarPath\IntestPrefabs
+正式阻挡文件：RawAssets\Scenes\AStarPath
+
+
+风场功能：
+新增作用类型154,风场
+参数0:风场宽度
+参数2:风场长度
+参数3:风场能量增加速度(单位在风场内每秒增加的能量)
+参数4:能量上限
+参数5:风场能量衰减速度(单位离开风场会衰减)
+参数6:延风场方向速度
+参数7:风场横向速度(控制遥感最多获得这么大的侧向康度
+参数8:增加了一个  剔除参数，跟光环一样的配置，你配上二进制第3位， 然后在LogicParam里面配要判断的buff，没这个buff就不能进风场
+参数9:表示 低于多少能量属于降落状态
+参数10:表示降落状态中，会往前移动多少米
+LogicParam：
+前10位预留的
+第0位 表示偏移， -5表示往后移5米-->
+
+<!--青雀特殊阻挡逻辑关联在 xml里 的  英雄特殊资源-->
+
+	<ANext2025Config iMapId="" iExecuteTime="2000" iShowMessageTime="1000" iHideMessageTime="60000" iRefreshCustomAlphaTime="4000">
+        <!--以下为玩法11-移动草-->
+        <Next2025Strategy iId="11" iTipMsgID="85074" sTipIconName="icon_cao" sMiniMapAtlas="" sPlayingMethodAtlas="Atlas_ChooseMap_PlayingMethod02_add"  arraysNodePrefix="VertexColor/Defaultgrass" >
+                        <!--Obstacle里要改变的阻挡-->
+                         <!--添加一个初始技能ALearnBornSkill，内容以分号分隔-->
+                        <ALearnBornSkill arrayiSkillIds="37450" /> <!--打断召唤巡逻河道蟹，替换为移动草-->			
+                        <AMapInfo><!--资源预加载-->
+                                <SMapInfoItem iType="1"  iLoadType="12" sName="2026_next_effect03_add"/> <!--移动云-->
+                        </AMapInfo>
+                        <!--Obstacle_Mode001里要改变的阻挡--> 
+
+                        <!--Grass 隐藏原本的草-弃用原隐藏草配置-->                        	
+                        <!--<ChangeGrass iIsBaseNode="1" iGrassIndex="7" iInitVisible="1" iVisible="0"></ChangeGrass>--> 	                        
+                        <!--<ChangeGrass iIsBaseNode="1" iGrassIndex="18" iInitVisible="1" iVisible="0"></ChangeGrass>--> 	     
+						<!--<ChangeGrass iIsBaseNode="1" iGrassIndex="25" iInitVisible="1" iVisible="0"></ChangeGrass>--> 
+						<!--<ChangeGrass iIsBaseNode="1" iGrassIndex="36" iInitVisible="1" iVisible="0"></ChangeGrass>--> 
+						 <!--Grass_Mode001 里要改变的草--> 		
+                        <!--怪物预加载-->
+			            <!--AMonsterCache-->
+				            <!--SMonsterCache iId="2180" iCacheNum="1" /--> <!-- 移动草-中路左预加载-->					
+                            <!--SMonsterCache iId="2181" iCacheNum="1" /--> <!-- 移动草-边路左预加载-->		
+                            <!--SMonsterCache iId="2183" iCacheNum="1" /--> <!-- 移动草-中路右预加载-->		
+                            <!--SMonsterCache iId="2184" iCacheNum="1" /--> <!-- 移动草-边路右预加载-->		
+			            <!--/AMonsterCache-->
+                        <!--WildBasicContainer-->
+			            <!--玩法11移动草--> 						   
+			                <!--WildBasicConf iBasicId="111" iMonsterId="2180" fPosX="0.75"  fPosY="0" fPosZ="-13.5" fRotX="0" fRotY="0"  iSubType="5" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill="" sRandPosIds="13" sRandWayIds="3" iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="0"/--> <!--移动草-中路右-->
+                            <!--WildBasicConf iBasicId="112" iMonsterId="2181" fPosX="0.5"  fPosY="0" fPosZ="-42.5" fRotX="0" fRotY="0"  iSubType="5" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill=""  sRandPosIds="13" sRandWayIds="6" iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="0"/--> <!--移动草-边路右-->
+                            <!--WildBasicConf iBasicId="113" iMonsterId="2183" fPosX="-0.75"  fPosY="0" fPosZ="13.5" fRotX="0" fRotY="0"  iSubType="5" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill="" sRandPosIds="13" sRandWayIds="4" iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="0"/--> <!--移动草-中路左-->
+                            <!--WildBasicConf iBasicId="114" iMonsterId="2184" fPosX="-0.5"  fPosY="0" fPosZ="042.5" fRotX="0" fRotY="0"  iSubType="5" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill="" sRandPosIds="13" sRandWayIds="5" iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="0"/--> <!--移动草-边路左-->
+                        <!--/WildBasicContainer-->
+                        <!--WildNormalBornContainer-->
+				        <!-- 玩法11移动草召唤物出生时间-->
+				            <!--WildNormalBornConf iBasicId="111" iStartTime="0" iRefreshTime="7200000"/-->	
+				            <!--WildNormalBornConf iBasicId="112" iStartTime="0" iRefreshTime="7200000"/-->	
+				            <!--WildNormalBornConf iBasicId="113" iStartTime="0" iRefreshTime="7200000"/-->
+                            <!--WildNormalBornConf iBasicId="114" iStartTime="0" iRefreshTime="7200000"/-->	
+			            <!--/WildNormalBornContainer-->
+        </Next2025Strategy>
+
+        <!--以下为玩法12 视野 -->	
+        <Next2025Strategy iId="12" iTipMsgID="85112" sTipIconName="baibian_icon_duocang" sMiniMapAtlas="" sPlayingMethodAtlas="Atlas_ChooseMap_PlayingMethod02_add"  arraysNodePrefix="" >
+			<!--替换防御塔的技能-->
+			<SkillMap Dict="SkillItem.iSkillId">
+				<!--替换4个飓风眼法阵的出生技能-->
+				<!--SkillItem iSkillId="30025" iReplaceSkillId="37529"/--><!--一塔-->
+				<!--SkillItem iSkillId="30018" iReplaceSkillId="37531"/--><!--二塔-->
+				<!--SkillItem iSkillId="30093" iReplaceSkillId="37582"/--><!--神话战场金币路一塔-->
+				<!--SkillItem iSkillId="30097" iReplaceSkillId="37584"/--><!--神话战场经验/中路一塔-->
+				<!--SkillItem iSkillId="30180" iReplaceSkillId="37546"/--><!--蓝方基地-->
+				<!--SkillItem iSkillId="30190" iReplaceSkillId="37548"/--><!--红方基地-->
+			</SkillMap>
+            <WildMonsterReplaceMap>
+                <!--替换飓风眼的MonsterID-->
+                <!--<WildMonsterReplaceItem iId="2050" iReplaceId="2363" />--><!--野区蓝-->
+                <!--<WildMonsterReplaceItem iId="2051" iReplaceId="2364" />--><!--野区红-->
+                <!--<WildMonsterReplaceItem iId="2052" iReplaceId="2363" />--><!--野区蓝-->
+                <!--<WildMonsterReplaceItem iId="2053" iReplaceId="2364" />--><!--野区红-->
+            </WildMonsterReplaceMap>
+            <AMapInfo><!--资源预加载-->
+                    <!--<SMapInfoItem iType="1"  iLoadType="12" sName="2026_next_effect01_add"/>--> <!--地面可激发-->
+                    <!--<SMapInfoItem iType="1"  iLoadType="12" sName="2026_next_effect02_add"/> --> <!--触发时播放-->
+                    <!--<SMapInfoItem iType="1"  iLoadType="12" sName="2026_next_effect06_add"/> --> <!--倒计时特效-->
+                    <!--<SMapInfoItem iType="1"  iLoadType="12" sName="2026_next_effect01_red_add"/> --> <!--地面可激发-->
+                    <!--<SMapInfoItem iType="1"  iLoadType="12" sName="2026_next_effect02_red_add"/> --> <!--触发时播放-->
+                    <!--<SMapInfoItem iType="1"  iLoadType="12" sName="2026_next_effect06_red_add"/> --> <!--倒计时特效-->
+                    <!--<SMapInfoItem iType="1"  iLoadType="12" sName="2026_next_effect10_add"/> --> <!--探照特效-->
+                    <!--<SMapInfoItem iType="1"  iLoadType="12" sName="2026_next_effect11_add"/> --> <!--环绕特效-->
+                    <SMapInfoItem iType="1"  iLoadType="12" sName="2026_next_effect_ui01_add"/> <!--UI特效-->
+                    <!--<SMapInfoItem iType="1"  iLoadType="12" sName="2026_next_effect12_add"/> --> <!--探照子弹-->
+                    <SMapInfoItem iType="1"  iLoadType="12" sName="2026next_elf_Module12_zidan"/> <!--探照子弹-->
+                    <SMapInfoItem iType="1"  iLoadType="12" sName="2026next_elf_Module12_shiye"/> <!--探照特效-->
+                    <SMapInfoItem iType="1"  iLoadType="12" sName="2026next_plant_Module12_zhiwu_add"/> <!--植物成长特效-->
+                    <SMapInfoItem iType="1"  iLoadType="12" sName="2026next_plant_Module12_fanwei_add"/> <!--植物成熟可被触发特效-->
+                    <!--<SMapInfoItem iType="1"  iLoadType="12" sName="2026next_plant_Module12_caizhai1_add"/>--> <!--植物被采摘特效-->
+                    <SMapInfoItem iType="1"  iLoadType="12" sName="2026next_plant_Module12_caizhai2_add"/> <!--植物被采摘特效-->
+                    <SMapInfoItem iType="1"  iLoadType="12" sName="2026next_plant_Module12_zhangkai_add"/> <!--植物被采摘特效3-->
+                    <!--<SMapInfoItem iType="1"  iLoadType="12" sName="2026next_mofang_Module12_huanrao1_add"/>--> <!--视野精灵未成熟时特效-->
+                    <SMapInfoItem iType="1"  iLoadType="12" sName="2026next_mofang_Module12_huanrao2_add"/> <!--视野精灵成熟时特效-->
+                    <!--<SMapInfoItem iType="1"  iLoadType="12" sName="2026next_plant_Module12_chengshu_add"/>--> <!--视野精灵成熟时特效2-->
+                    <!--<SMapInfoItem iType="1"  iLoadType="12" sName="2026next_plant_Module12_huanraobianda_add"/>--> <!--视野精灵环绕变大时特效-->
+                    <!--<SMapInfoItem iType="1"  iLoadType="12" sName="2026next_plant_Module12_caizhai_add"/> --> <!--植物被采摘特效-->
+                    <SMapInfoItem iType="1"  iLoadType="12" sName="2026next_plant_Module12_fanwei2_add"/>  <!--常驻特效-->
+                    <SMapInfoItem iType="1"  iLoadType="12" sName="2026next_plant_Module12_huaruiz_add"/>  <!--激活时特效1-->
+                    <SMapInfoItem iType="1"  iLoadType="12" sName="2026next_plant_Module12_huaruiy_add"/>  <!--激活时特效2-->
+                    <SMapInfoItem iType="0" sName="map_obj_NEXT_2026_Basic" iDeviceLevel="0"/>	<!--玩法相关音频bnk预加载-->
+                    <!--魔方相关预加载-->
+                    <SMapInfoItem iType="1" sName="2026next_mofang_Module12_chixu_add"/>	<!--魔方特效-->
+                    <SMapInfoItem iType="1" sName="2026next_mofang_Module12_cao_add"/>	<!--魔方特效-->
+		 		    <SMapInfoItem iType="1" sName="2026next_mofang_Module12_lg_add"/><!--魔方特效-->	
+		 		    <SMapInfoItem iType="1" sName="2026next_mofang_Module12_xuli_add"/><!--魔方特效-->
+                    <SMapInfoItem iType="0" sName="map_obj_NEXT_2026_High" iDeviceLevel="3"/>	<!--基础魔方音效音频bnk预加载-->
+                    <SMapInfoItem iType="0" sName="map_obj_NEXT_High" iDeviceLevel="3"/>	<!--基础魔方音效音频bnk预加载-->		    	           
+            </AMapInfo>
+            <AMonsterCache>
+                <SMonsterCache iId="2348" iCacheNum="2" /> <!-- 视野召唤物-->
+                <SMonsterCache iId="2349" iCacheNum="2" /> <!-- 视野点中立-中右河道-->
+                <SMonsterCache iId="2363" iCacheNum="2" /> <!-- 视野点中立-野区蓝-->
+                <SMonsterCache iId="2364" iCacheNum="2" /> <!-- 视野点中立-野区红-->
+                <SMonsterCache iId="2369" iCacheNum="2" /> <!-- 视野点中立-中左河道-->
+                <!--<SMonsterCache iId="2371" iCacheNum="2" />--> <!-- 新视野点-->
+                <SMonsterCache iId="2370" iCacheNum="2" /> <!-- 视野点中立-领主坑-->
+                <SMonsterCache iId="2372" iCacheNum="10" /> <!-- 视野精灵-->
+                <SMonsterCache iId="2381" iCacheNum="2" /> <!-- 魔方召唤物玩法12视野-->					
+				<SMonsterCache iId="2385" iCacheNum="1" /> <!-- 魔方召唤物玩法12视野-->
+            </AMonsterCache>
+            <WildBasicContainer>
+                <!--玩法召唤物相关资源预加载-->
+                <WildBasicConf iBasicId="124" iMonsterId="2349" fPosX="12.43"  fPosY="0" fPosZ="6.95" fRotX="0" fRotY="237"  iSubType="6" iAIType="18" iUIShow="13" iIconId="40" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/> <!--视野点 中右河道-红--> 						   
+                <WildBasicConf iBasicId="125" iMonsterId="2349" fPosX="-12.43"  fPosY="0" fPosZ="-6.95" fRotX="0" fRotY="237"  iSubType="6" iAIType="18" iUIShow="13" iIconId="40" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/> <!--视野点 中右河道-红-->
+                <WildBasicConf iBasicId="126" iMonsterId="2363" fPosX="-15.25"  fPosY="0" fPosZ="25.6" fRotX="0" fRotY="237"  iSubType="6" iAIType="18" iUIShow="13" iIconId="40" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/> <!--视野点 蓝边路-->
+                <WildBasicConf iBasicId="128" iMonsterId="2363" fPosX="15.25"  fPosY="0" fPosZ="-25.6" fRotX="0" fRotY="237"  iSubType="6" iAIType="18" iUIShow="13" iIconId="40" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/> <!--视野点 蓝边路-->
+                <WildBasicConf iBasicId="127" iMonsterId="2364" fPosX="-17.7"  fPosY="0" fPosZ="-23.8" fRotX="0" fRotY="237"  iSubType="6" iAIType="18" iUIShow="13" iIconId="40" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/> <!--视野点 红边路-->
+                <WildBasicConf iBasicId="129" iMonsterId="2364" fPosX="17.7"  fPosY="0" fPosZ="23.8" fRotX="0" fRotY="237"  iSubType="6" iAIType="18" iUIShow="13" iIconId="40" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/> <!--视野点 红边路-->
+                <WildBasicConf iBasicId="130" iMonsterId="2369" fPosX="5.25"  fPosY="0" fPosZ="-8.2" fRotX="0" fRotY="237"  iSubType="6" iAIType="18" iUIShow="13" iIconId="40" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/> <!--视野点 中左河道-蓝新--> 						   
+                <WildBasicConf iBasicId="131" iMonsterId="2369" fPosX="-5.25"  fPosY="0" fPosZ="8.2" fRotX="0" fRotY="237"  iSubType="6" iAIType="18" iUIShow="13" iIconId="40" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/> <!--视野点 中左河道-蓝新-->
+                <WildBasicConf iBasicId="132" iMonsterId="2370" fPosX="0.5"  fPosY="0" fPosZ="25.6" fRotX="0" fRotY="237"  iSubType="6" iAIType="18" iUIShow="13" iIconId="40" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/> <!--视野点 领主坑后右--> 						   
+                <WildBasicConf iBasicId="133" iMonsterId="2370" fPosX="-0.5"  fPosY="0" fPosZ="-25.6" fRotX="0" fRotY="237"  iSubType="6" iAIType="18" iUIShow="13" iIconId="40" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/> <!--视野点 领主坑后左-->
+                <!--<WildBasicConf iBasicId="126" iMonsterId="2349" fPosX="-15"  fPosY="0" fPosZ="-2" fRotX="0" fRotY="0"  iSubType="6" iUIShow="100" iIconId="34" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/>--> 					   
+                <!--<WildBasicConf iBasicId="127" iMonsterId="2349" fPosX="15"  fPosY="0" fPosZ="2" fRotX="0" fRotY="0"  iSubType="6" iUIShow="100" iIconId="34" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/>--> 						   
+                <!--<WildBasicConf iBasicId="128" iMonsterId="2349" fPosX="-15.5"  fPosY="0" fPosZ="27" fRotX="0" fRotY="0"  iSubType="6" iUIShow="100" iIconId="34" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/>--> 						   
+                <!--<WildBasicConf iBasicId="129" iMonsterId="2349" fPosX="15.5"  fPosY="0" fPosZ="-27" fRotX="0" fRotY="0"  iSubType="6" iUIShow="100" iIconId="34" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/>--> 						   
+                <!--<WildBasicConf iBasicId="130" iMonsterId="2349" fPosX="-14.5"  fPosY="0" fPosZ="-28" fRotX="0" fRotY="0"  iSubType="6" iUIShow="100" iIconId="34" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/>--> 						   
+                <!--<WildBasicConf iBasicId="131" iMonsterId="2349" fPosX="14.5"  fPosY="0" fPosZ="28" fRotX="0" fRotY="0"  iSubType="6" iUIShow="100" iIconId="34" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/>--> 						   
+                <!--魔方相关资源预加载-->
+                <WildBasicConf iBasicId="141" iMonsterId="2381" fPosX="-54.75"  fPosY="0" fPosZ="0.1" fRotX="0" fRotY="0"  iSubType="6" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/> <!--蓝色方基地-->						
+			    <WildBasicConf iBasicId="142" iMonsterId="2381" fPosX="54.75"  fPosY="0" fPosZ="-0.1" fRotX="0" fRotY="0"  iSubType="6" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/> <!--红色方基地-->						
+			    <WildBasicConf iBasicId="143" iMonsterId="2385" fPosX="0"  fPosY="0" fPosZ="0" fRotX="0" fRotY="0"  iSubType="6" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/>  <!--中路召唤物-->
+			
+            </WildBasicContainer>
+            <!--禁用飓风眼-->
+            <WildNormalBornContainer>
+                <!-- 玩法12玩法野怪出生时间-->
+                <WildNormalBornConf iBasicId="124" iStartTime="1000" iRefreshTime="7200000"/>	
+                <WildNormalBornConf iBasicId="125" iStartTime="1000" iRefreshTime="7200000"/>
+                <WildNormalBornConf iBasicId="126" iStartTime="1000" iRefreshTime="7200000"/>
+                <WildNormalBornConf iBasicId="127" iStartTime="1000" iRefreshTime="7200000"/>
+                <WildNormalBornConf iBasicId="128" iStartTime="1000" iRefreshTime="7200000"/>
+                <WildNormalBornConf iBasicId="129" iStartTime="1000" iRefreshTime="7200000"/>
+                <!--<WildNormalBornConf iBasicId="126" iStartTime="1000" iRefreshTime="7200000"/>--> 	
+                <!--<WildNormalBornConf iBasicId="127" iStartTime="1000" iRefreshTime="7200000"/>--> 	
+                <!--<WildNormalBornConf iBasicId="128" iStartTime="1000" iRefreshTime="7200000"/>--> 	
+                <!--<WildNormalBornConf iBasicId="129" iStartTime="1000" iRefreshTime="7200000"/>--> 	
+                <WildNormalBornConf iBasicId="130" iStartTime="1000" iRefreshTime="7200000"/>	
+                <WildNormalBornConf iBasicId="131" iStartTime="1000" iRefreshTime="7200000"/>
+                <WildNormalBornConf iBasicId="132" iStartTime="1000" iRefreshTime="7200000"/>	
+                <WildNormalBornConf iBasicId="133" iStartTime="1000" iRefreshTime="7200000"/>
+                <!-- 玩法12魔方出生时间-->
+                <WildNormalBornConf iBasicId="141" iStartTime="0" iRefreshTime="7200000"/> 	
+				<WildNormalBornConf iBasicId="142" iStartTime="0" iRefreshTime="7200000"/> 	
+				<WildNormalBornConf iBasicId="143" iStartTime="0" iRefreshTime="7200000"/> 	
+            </WildNormalBornContainer>	
+        </Next2025Strategy>
+        
+            <!--以下为玩法13龙坑互传-->
+        <Next2025Strategy iId="13"  iTipMsgID="158506" sTipIconName="icon_feng" sMiniMapAtlas="" sPlayingMethodAtlas="Atlas_ChooseMap_PlayingMethod02_add" arraysNodePrefix="ML_M01;ML_M02" arraysNodeDestroyInBasic="" >
+			            <AMonsterCache>
+				            <SMonsterCache iId="2190" iCacheNum="1" /> <!-- 左龙坑飞行台-->					
+                            <SMonsterCache iId="2191" iCacheNum="1" /> <!-- 右龙坑飞行台-->	
+                            <SMonsterCache iId="2164" iCacheNum="1" /><!--风场中路召唤物给全体英雄加交战判断-->
+                            <SMonsterCache iId="2173" iCacheNum="2" /><!--魔方召唤物-->
+                            <SMonsterCache iId="2177" iCacheNum="1" /><!--魔方中路召唤物-->
+			            </AMonsterCache>
+                        <WildBasicContainer>
+			                 <!--玩法13风场--> 						   
+                            <WildBasicConf iBasicId="121" iMonsterId="2190" fPosX="-0.45"  fPosY="0" fPosZ="-26.2" fRotX="0" fRotY="205"  iSubType="6" iUIShow="11" iIconId="34" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/> <!--风场1，右龙坑--> 
+			                <WildBasicConf iBasicId="122" iMonsterId="2191" fPosX="0.45"  fPosY="0" fPosZ="26.5" fRotX="0" fRotY="25"  iSubType="6" iUIShow="11" iIconId="35" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/> 	 <!--风场1，右左龙坑-->    
+                            <!--风场出生野怪，全英雄加交战触发器--> 	
+                            <WildBasicConf iBasicId="75" iMonsterId="2164" fPosX="0"  fPosY="0" fPosZ="0" fRotX="0" fRotY="0"  iSubType="6" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/> 
+                            <!--玩法3魔方召唤物--> 	
+                            <WildBasicConf iBasicId="83" iMonsterId="2173" fPosX="-54.75"  fPosY="0" fPosZ="0.1" fRotX="0" fRotY="0"  iSubType="6" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/> <!--蓝色方基地-->						
+                            <WildBasicConf iBasicId="98" iMonsterId="2173" fPosX="54.75"  fPosY="0" fPosZ="-0.1" fRotX="0" fRotY="0"  iSubType="6" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/>  <!--红色方基地-->						
+                            <WildBasicConf iBasicId="103" iMonsterId="2177" fPosX="0"  fPosY="0" fPosZ="0" fRotX="0" fRotY="0"  iSubType="6" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/>  <!--中路召唤物-->
+                        </WildBasicContainer>
+                        <WildNormalBornContainer>
+				        <!-- 玩法13魔方召唤物出生时间-->
+				            <WildNormalBornConf iBasicId="121" iStartTime="1000" iRefreshTime="7200000"/>	
+                            <WildNormalBornConf iBasicId="122" iStartTime="1000" iRefreshTime="7200000"/>
+                            <WildNormalBornConf iBasicId="75" iStartTime="1000" iRefreshTime="7200000"/>		
+                        <!-- 玩法13魔方召唤物出生时间-->
+                            <WildNormalBornConf iBasicId="83" iStartTime="0" iRefreshTime="7200000"/>	
+                            <WildNormalBornConf iBasicId="98" iStartTime="0" iRefreshTime="7200000"/>	
+                            <WildNormalBornConf iBasicId="103" iStartTime="0" iRefreshTime="7200000"/>
+                        </WildNormalBornContainer>	
+                        <!--特效预加载-->
+                        <AMapInfo>
+                            <SMapInfoItem iType="1"  iLoadType="12" sName="2025next_huaxiangsan_dizuo_add"/> <!--风场特效预加载-->
+                            <SMapInfoItem iType="1"  iLoadType="12" sName="2025next_huaxiangsan_cloud_add"/> <!--风场特效预加载-->
+                            <SMapInfoItem iType="1"  iLoadType="12" sName="2025next_huaxiangsan_cloud_jishi_add"/> <!--风场特效预加载-->
+                            <SMapInfoItem iType="1"  iLoadType="12" sName="2025next_huaxiangsan_cloud_jihuo_add"/> <!--风场特效预加载-->
+                            <SMapInfoItem iType="1"  iLoadType="12" sName="2025next_huaxiangsan_cloud_dead2_add"/> <!-- 风场特效预加载-->
+                            <SMapInfoItem iType="1"  iLoadType="12" sName="2025next_huaxiangsan_cloud_born_add"/> <!--上升-->
+                            <SMapInfoItem iType="1"  iLoadType="12" sName="2025next_huaxiangsan_cloud_dead_add"/> <!--落地-->
+                            <SMapInfoItem iType="1"  iLoadType="12" sName="2025next_huaxiangsan_cloud_bukeyong_add"/> <!--风场不可用特效-->
+                            <SMapInfoItem iType="1"  iLoadType="12" sName="2025next_huaxiangsan_cloud_keyong_add"/> <!--风场可用-->
+                            <SMapInfoItem iType="1"  iLoadType="12" sName="2025next_mofang_cloud_chixu_add"/>	<!--魔方特效-->
+                            <SMapInfoItem iType="1"  iLoadType="12" sName="2025next_mofang_Module3_cloud_lg_add"/><!--魔方特效-->	
+                            <SMapInfoItem iType="1"  iLoadType="12" sName="2025next_mofang_cloud_xuli_add"/><!--魔方特效-->	
+                            <SMapInfoItem iType="1"  iLoadType="12" sName="2025next_huaxiangsan_luodi_Loop_add"/><!--预告落点特效-->				
+                            <SMapInfoItem iType="0"  sName="map_obj_NEXT_High" iDeviceLevel="3"/>	<!--基础魔方音效音频bnk预加载-->	
+                            <SMapInfoItem iType="0"  sName="map_obj_NEXT_Basic" iDeviceLevel="0"/>	<!--云和水流的音频bnk预加载-->						    
+                        </AMapInfo>
+                                    <!--通用不生效阻挡--> 						
+                                    <ChangeObstacle iObstacleIndex="3"  iInitVisible="1" iVisible="1"></ChangeObstacle>		
+                                    <ChangeObstacle iObstacleIndex="4"  iInitVisible="0" iVisible="0"></ChangeObstacle>
+                                    <ChangeObstacle iObstacleIndex="5"  iInitVisible="1" iVisible="1"></ChangeObstacle>
+                                    <ChangeObstacle iObstacleIndex="6"  iInitVisible="0" iVisible="0"></ChangeObstacle>                       
+                                    <ChangeObstacle iObstacleIndex="7"  iInitVisible="1" iVisible="1"></ChangeObstacle>						
+                                    <ChangeObstacle iObstacleIndex="8"  iInitVisible="0" iVisible="0"></ChangeObstacle>
+
+                                    <ChangeObstacle iObstacleIndex="9"  iInitVisible="1" iVisible="1"></ChangeObstacle>						
+                                    <ChangeObstacle iObstacleIndex="10" iInitVisible="0" iVisible="0"></ChangeObstacle>
+                                    <ChangeObstacle iObstacleIndex="11" iInitVisible="1" iVisible="1"></ChangeObstacle>	
+                                    <ChangeObstacle iObstacleIndex="12" iInitVisible="0" iVisible="0"></ChangeObstacle>
+                                    <ChangeObstacle iObstacleIndex="13" iInitVisible="1" iVisible="1"></ChangeObstacle>						
+                                    <ChangeObstacle iObstacleIndex="14" iInitVisible="0" iVisible="0"></ChangeObstacle>
+
+                                    <ChangeObstacle iObstacleIndex="15" iInitVisible="1" iVisible="1"></ChangeObstacle>						
+                                    <ChangeObstacle iObstacleIndex="16" iInitVisible="0" iVisible="0"></ChangeObstacle>
+
+                                    <ChangeObstacle iObstacleIndex="17" iInitVisible="1" iVisible="1"></ChangeObstacle>						
+                                    <ChangeObstacle iObstacleIndex="18" iInitVisible="0" iVisible="0"></ChangeObstacle>
+
+                                    <ChangeObstacle iObstacleIndex="19" iInitVisible="1" iVisible="1"></ChangeObstacle>	
+
+                                    <ChangeObstacle iObstacleIndex="21" iInitVisible="1" iVisible="1"></ChangeObstacle>						
+                                    <ChangeObstacle iObstacleIndex="22" iInitVisible="0" iVisible="0"></ChangeObstacle>
+
+                                    <ChangeObstacle iObstacleIndex="23" iInitVisible="1" iVisible="1"></ChangeObstacle>						
+                                    <ChangeObstacle iObstacleIndex="24" iInitVisible="0" iVisible="0"></ChangeObstacle>
+
+                                    <ChangeObstacle iObstacleIndex="25" iInitVisible="1" iVisible="1"></ChangeObstacle>						
+                                    <ChangeObstacle iObstacleIndex="26" iInitVisible="0" iVisible="0"></ChangeObstacle>
+
+                                    <ChangeObstacle iObstacleIndex="27" iInitVisible="1" iVisible="1"></ChangeObstacle>						
+                                    <ChangeObstacle iObstacleIndex="28" iInitVisible="0" iVisible="0"></ChangeObstacle>
+
+                                    <ChangeObstacle iObstacleIndex="31" iInitVisible="1" iVisible="1"></ChangeObstacle>
+                                    <ChangeObstacle iObstacleIndex="32" iInitVisible="0" iVisible="0"></ChangeObstacle>
+
+                                    <ChangeObstacle iObstacleIndex="33" iInitVisible="1" iVisible="1"></ChangeObstacle>						
+                                    <ChangeObstacle iObstacleIndex="34" iInitVisible="0" iVisible="0"></ChangeObstacle>
+
+                                    <ChangeObstacle iObstacleIndex="35" iInitVisible="1" iVisible="1"></ChangeObstacle>						
+                                    <ChangeObstacle iObstacleIndex="36" iInitVisible="0" iVisible="0"></ChangeObstacle>
+
+                                    <ChangeObstacle iObstacleIndex="37" iInitVisible="1" iVisible="1"></ChangeObstacle>	
+
+                                    <ChangeObstacle iObstacleIndex="39" iInitVisible="1" iVisible="1"></ChangeObstacle>						
+                                    <ChangeObstacle iObstacleIndex="40" iInitVisible="0" iVisible="0"></ChangeObstacle>
+
+                                    <ChangeObstacle iObstacleIndex="41" iInitVisible="1" iVisible="1"></ChangeObstacle>	
+                                    <ChangeObstacle iObstacleIndex="43" iInitVisible="1" iVisible="1"></ChangeObstacle>	
+                                                            
+                                    <ChangeObstacle iObstacleIndex="45" iInitVisible="1" iVisible="1"></ChangeObstacle>						
+                                    <ChangeObstacle iObstacleIndex="46" iInitVisible="0" iVisible="0"></ChangeObstacle>
+
+                                    <ChangeObstacle iObstacleIndex="47" iInitVisible="1" iVisible="1"></ChangeObstacle>															
+                                    <ChangeObstacle iObstacleIndex="48" iInitVisible="0" iVisible="0"></ChangeObstacle>	
+
+                                    <ChangeObstacle iObstacleIndex="49" iInitVisible="1" iVisible="1"></ChangeObstacle>															
+                                    <ChangeObstacle iObstacleIndex="50" iInitVisible="0" iVisible="0"></ChangeObstacle>	
+
+
+                                    <ChangeObstacle iObstacleIndex="51" iInitVisible="1" iVisible="1"></ChangeObstacle>															
+                                    <ChangeObstacle iObstacleIndex="52" iInitVisible="0" iVisible="0"></ChangeObstacle>	
+
+                                    <ChangeObstacle iObstacleIndex="53" iInitVisible="1" iVisible="1"></ChangeObstacle>															
+                                    <ChangeObstacle iObstacleIndex="54" iInitVisible="0" iVisible="0"></ChangeObstacle>	
+
+                                    <ChangeObstacle iObstacleIndex="55" iInitVisible="1" iVisible="1"></ChangeObstacle>															
+                                    <ChangeObstacle iObstacleIndex="56" iInitVisible="0" iVisible="0"></ChangeObstacle>	
+
+                                    <ChangeObstacle iObstacleIndex="57" iInitVisible="1" iVisible="1"></ChangeObstacle>															
+                                    <ChangeObstacle iObstacleIndex="58" iInitVisible="0" iVisible="0"></ChangeObstacle>	
+
+                                    <ChangeObstacle iObstacleIndex="61" iInitVisible="1" iVisible="1"></ChangeObstacle>	
+                                    <ChangeObstacle iObstacleIndex="62" iInitVisible="0" iVisible="0"></ChangeObstacle>	                       
+                                            <!--通用草--> 
+                                    <ChangeGrass iGrassIndex="26" iInitVisible="1" iVisible="1"></ChangeGrass>										
+                                    <ChangeGrass iGrassIndex="38" iInitVisible="0" iVisible="0"></ChangeGrass>
+                                    <ChangeGrass iGrassIndex="39" iInitVisible="0" iVisible="0"></ChangeGrass>
+                                    <ChangeGrass iGrassIndex="40" iInitVisible="0" iVisible="0"></ChangeGrass>
+                                    <ChangeGrass iGrassIndex="42" iInitVisible="0" iVisible="0"></ChangeGrass>
+                                    <ChangeGrass iGrassIndex="44" iInitVisible="0" iVisible="0"></ChangeGrass>
+                                    <ChangeGrass iGrassIndex="48" iInitVisible="0" iVisible="0"></ChangeGrass>
+                                    <ChangeGrass iGrassIndex="49" iInitVisible="0" iVisible="0"></ChangeGrass>
+                                    <ChangeGrass iGrassIndex="50" iInitVisible="0" iVisible="0"></ChangeGrass>	
+                                    <ChangeGrass iGrassIndex="55" iInitVisible="0" iVisible="0"></ChangeGrass>	
+                                    <ChangeGrass iGrassIndex="56" iInitVisible="0" iVisible="0"></ChangeGrass>	                        													                      																		                      		
+                                    <ChangeGrass iGrassIndex="57" iInitVisible="0" iVisible="0"></ChangeGrass>		
+                                    <ChangeGrass iGrassIndex="58" iInitVisible="0" iVisible="0"></ChangeGrass>		
+                                    <!--不生效的草-->                                  									
+        </Next2025Strategy>
+        
+        <!--以下为玩法14 隐匿时刻 -->	
+		<Next2025Strategy iId="14" iTipMsgID="85075" sTipIconName="icon_feng" sMiniMapAtlas="" sPlayingMethodAtlas="Atlas_ChooseMap_PlayingMethod02_add"  arraysNodePrefix="" >
+			<AMapInfo><!--资源预加载-->
+			<SMapInfoItem iType="1"  iLoadType="12" sName="2026_next_effect04_add"/> <!--黑天屏幕特效-->		    
+			</AMapInfo>
+			<!--怪物预加载-->
+			<AMonsterCache>
+				<SMonsterCache iId="2194" iCacheNum="1" /> <!-- next玩法14识别召唤物-->					
+			</AMonsterCache>	
+			<!--怪物基础信息-->
+			<WildBasicContainer> 
+			   <WildBasicConf iBasicId="123" iMonsterId="2194" fPosX="0"  fPosY="0" fPosZ="0" fRotX="0" fRotY="0"  iSubType="6" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/>  <!-- next玩法14识别召唤物-->	
+			</WildBasicContainer>
+			<WildNormalBornContainer>
+				<WildNormalBornConf iBasicId="123" iStartTime="0" iRefreshTime="7200000"/> <!-- next玩法14识别召唤物-->	
+            </WildNormalBornContainer>
+			<SeasonBuffReward Dict="BuffRewardItem.iId">
+        		 <BuffRewardItem iId="33020" iBuffId="37880"/><!-- 替换神龟奖励技能-->
+				 <BuffRewardItem iId="33060" iBuffId="37881"/><!-- 替换领主奖励技能-->
+    		</SeasonBuffReward>
+		</Next2025Strategy>
+        
+        <!--以下为玩法15 治愈神龟 -->	
+		<Next2025Strategy iId="15" iTipMsgID="85073" sTipIconName="baibian_icon_zhiyu" sMiniMapAtlas="" sPlayingMethodAtlas="Atlas_ChooseMap_PlayingMethod02_add"  arraysNodePrefix="" >
+            <AIgnoreGameRes hashsetsGameResNames="supermon_shenguiDefence_add" /><!--卸载旧的神龟盾资源-->
+            <!--击杀神龟后下一波对面最弱的那一路小兵-->	
+            <ABossRewardConfig iSoldierDelayTime="1000" iHealthLane="1">
+				<SCCamp iId="1" iDefaultPosId="5">
+					<SSSoldier iBaseId="2193" iType="1"/>
+				</SCCamp>
+                <SCCamp iId="2" iDefaultPosId="2">
+					<SSSoldier iBaseId="2193" iType="1"/>
+				</SCCamp>
+			</ABossRewardConfig>
+            <!--怪物预加载-->
+			<AMonsterCache>
+				<SMonsterCache iId="2382" iCacheNum="2" /> <!-- 魔方召唤物预加载-->					
+				<SMonsterCache iId="2386" iCacheNum="1" /> <!-- 魔方召唤物预加载-->	
+                <SMonsterCache iId="2192" iCacheNum="1" /> <!-- 新神龟-->	
+                <SMonsterCache iId="2197" iCacheNum="3" /> <!-- 小神龟-->					
+			</AMonsterCache>
+            <EffectIconReplaceMap Dict="EffectIconReplaceItem.iEffectId">
+                <EffectIconReplaceItem iEffectId="3309974" sIcon="Atlas_ChooseMap_PlayingMethod02_add/baibian_headicon_01"/>
+            </EffectIconReplaceMap>
+            
+ 			<!--怪物基础信息-->
+			<WildBasicContainer>
+			   <!--玩法1魔方召唤物--> 						   
+                <WildBasicConf iBasicId="144" iMonsterId="2382" fPosX="-54.75"  fPosY="0" fPosZ="0.1" fRotX="0" fRotY="0"  iSubType="6" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/> <!--蓝色方基地-->
+			   <WildBasicConf iBasicId="145" iMonsterId="2382" fPosX="54.75"  fPosY="0" fPosZ="-0.1" fRotX="0" fRotY="0"  iSubType="6" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/>  <!--红色方基地-->
+			   <WildBasicConf iBasicId="146" iMonsterId="2386" fPosX="0"  fPosY="0" fPosZ="0" fRotX="0" fRotY="0"  iSubType="6" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/>  <!--中路召唤物-->
+			</WildBasicContainer>
+
+			<WildNormalBornContainer>
+				<!-- 玩法1魔方召唤物出生时间-->
+				<WildNormalBornConf iBasicId="144" iStartTime="0" iRefreshTime="7200000"/>	
+				<WildNormalBornConf iBasicId="145" iStartTime="0" iRefreshTime="7200000"/>	
+				<WildNormalBornConf iBasicId="146" iStartTime="0" iRefreshTime="7200000"/>	
+			</WildNormalBornContainer> 
+
+            <WildMonsterReplaceMap>
+                <!--替换神龟的MonsterID-->
+                <WildMonsterReplaceItem iId="2003" iReplaceId="2192" />
+            </WildMonsterReplaceMap>
+            <AMonsterCacheDelete><!--卸载旧的神龟资源-->
+				<SMonsterCache iId="2003" iCacheNum="1"/>            
+			</AMonsterCacheDelete>
+
+            <AMapInfo><!--资源预加载-->
+                 <!--<SMapInfoItem iType="1"  iLoadType="12" sName="2026_next_effect05_add"/>--> <!--龟壳特效-->
+                <SMapInfoItem iType="1"  iLoadType="12" sName="2026next_gui_Module15_buff_add"/> <!--治疗常驻特效--> 
+                <SMapInfoItem iType="1"  iLoadType="12" sName="2026next_gui_Module15_shui1"/> <!--神龟周身特效-->
+                <SMapInfoItem iType="1"  iLoadType="12" sName="2026next_gui_Module15_changzhu_add"/> <!--神龟周身特效-->
+                <SMapInfoItem iType="1"  iLoadType="12" sName="2026next_gui_Module15_bullet_add"/> <!--神龟小子弹特效-->
+                <SMapInfoItem iType="1"  iLoadType="12" sName="2026next_gui_Module15_ui01_add"/> <!--神龟子弹计数特效-->
+                <SMapInfoItem iType="1"  iLoadType="12" sName="2026next_gui_Module15_ui02_add"/> <!--神龟子弹计数特效-->
+                <SMapInfoItem iType="1"  iLoadType="12" sName="2026next_gui_Module15_ui03_add"/> <!--神龟子弹计数特效-->
+                <SMapInfoItem iType="1"  iLoadType="12" sName="2026next_gui_Module15_ui04_add"/> <!--神龟子弹计数特效-->
+                <SMapInfoItem iType="1"  iLoadType="12" sName="2026next_gui_Module15_born_add"/> <!--龟出现特效-->
+                <SMapInfoItem iType="1"  iLoadType="12" sName="2026next_gui_Module15_xuli_add"/> <!--龟激活特效-->
+                <SMapInfoItem iType="1"  iLoadType="12" sName="2026next_gui_Module15_hit_add"/> <!--防御塔受击特效-->
+                <SMapInfoItem iType="1"  iLoadType="12" sName="2026next_gui_Module15_kebullet_add"/> <!--防御塔受击特效-->
+                <SMapInfoItem iType="1"  iLoadType="12" sName="2026next_gui_Module15_bullet01_add"/> <!--防御塔受击特效-->
+                <SMapInfoItem iType="0" sName="map_obj_NEXT_2026_Basic" iDeviceLevel="0"/>	<!--玩法相关音频bnk预加载-->
+                <!--魔方特效预加载-->
+                <SMapInfoItem iType="1" sName="2026next_mofang_Module15_chixu_add"/>	<!--魔方特效-->
+                <SMapInfoItem iType="1" sName="2026next_mofang_Module15_lg_add"/><!--魔方特效-->	
+                <SMapInfoItem iType="1" sName="2026next_mofang_Module15_xuli_add"/><!--魔方特效-->
+                <SMapInfoItem iType="1" sName="2026next_mofang_Module15_cao_add"/>	<!--魔方特效-->	
+                <SMapInfoItem iType="0" sName="map_obj_NEXT_2026_High" iDeviceLevel="3"/>	<!--音频bnk预加载--> 
+                <SMapInfoItem iType="0" sName="map_obj_NEXT_High" iDeviceLevel="3"/>	<!--基础魔方音效音频bnk预加载-->   
+            </AMapInfo>   
+            <VHeadPoolSize iMonsterSize="21" iMonsterMaxSize="300" iHeroSize="17" iHeroMaxSize="25" iCommonTowerSize="6" iCommonTowerMaxSize="12" iBaseTowerSize="1" iBaseTowerMaxSize="2" iBossSize="1" iBossMaxSize="5" iBuffCreepSize="2" iBuffCreepMaxSize="5" iCommonCreepSize="3" iCommonCreepMaxSize="10" iDpsRobotSize="0" iDpsRobotMaxSize="100" iSurvivalDyingSize="0" iSurvivalDyingMaxSize="0" iHeroDeadSize="0" iHeroDeadMaxSize="0" iDefenceSize="0" iDefenceMaxSize="0" iBossDivisible="1"/> 
+		</Next2025Strategy>
+
+        <!--以下为玩法16 黄金箭塔 -->   
+        <Next2025Strategy iId="16" iTipMsgID="85124" sTipIconName="baibian_icon_jianta" sMiniMapAtlas="" sPlayingMethodAtlas="Atlas_ChooseMap_PlayingMethod02_add"  arraysNodePrefix="" >
+                <!--新增需要的特效资源预加载-->
+            <AMapInfo><!--资源预加载-->
+                <SMapInfoItem iType="1"  iLoadType="12" sName="2026next_tower_Module16_changzhu_add"/> <!--塔光环常驻特效-->
+                <SMapInfoItem iType="1"  iLoadType="12" sName="2026next_tower_Module16_jinbi_add"/> <!--塔金币堆常驻特效-->
+                <SMapInfoItem iType="1"  iLoadType="12" sName="2026next_tower_Module16_huode"/> <!--玩家获得金币特效-->
+                <SMapInfoItem iType="1"  iLoadType="12" sName="2026next_tower_Module16_chufa_add"/> <!--塔死亡特效-->
+                <SMapInfoItem iType="1"  iLoadType="12" sName="2026next_tower_Module16_jinbi_dead_add"/> <!--塔死亡特效-->
+                <SMapInfoItem iType="1"  iLoadType="12" sName="2026next_tower_Module16_changzhu_dead_add"/> <!--塔死亡特效-->
+                <SMapInfoItem iType="0" sName="map_obj_NEXT_2026_Basic" iDeviceLevel="0"/>	<!--玩法相关音频bnk预加载-->
+                <SMapInfoItem iType="1"  iLoadType="12" sName="ta_dandao_hong"/> <!--塔普攻红-->
+                <SMapInfoItem iType="1"  iLoadType="12" sName="ta_dandao_lan"/> <!--塔普攻蓝-->
+                <SMapInfoItem iType="1"  iLoadType="12" sName="bluetower_fire_049"/> <!--塔普攻蓝-->
+                <SMapInfoItem iType="1"  iLoadType="12" sName="redtower_fire_049"/> <!--塔普攻蓝-->
+                <SMapInfoItem iType="1"  iLoadType="12" sName="ta_baodian_lan"/> <!--塔普攻蓝-->
+                <SMapInfoItem iType="1"  iLoadType="12" sName="ta_baodian_hong"/> <!--塔普攻蓝-->
+                <SMapInfoItem iType="1"  iLoadType="12" sName="bluetower_bao"/> <!--塔普攻蓝-->
+                <SMapInfoItem iType="1"  iLoadType="12" sName="redTower_bao"/> <!--塔普攻蓝-->
+                <!--魔方特效预加载-->    
+                <SMapInfoItem iType="1" sName="2026next_mofang_Module16_chixu_add"/>	<!--魔方特效-->
+                <SMapInfoItem iType="1" sName="2026next_mofang_Module16_cao_add"/>	<!--魔方特效-->
+                <SMapInfoItem iType="1" sName="2026next_mofang_Module16_lg_add"/><!--魔方特效-->	
+                <SMapInfoItem iType="1" sName="2026next_mofang_Module16_xuli_add"/><!--魔方特效-->	
+                <SMapInfoItem iType="0" sName="map_obj_NEXT_2026_High" iDeviceLevel="3"/>	<!--音频bnk预加载-->
+                <SMapInfoItem iType="0" sName="map_obj_NEXT_High" iDeviceLevel="3"/>	<!--基础魔方音效音频bnk预加载--> 
+            </AMapInfo>
+            <EffectIconReplaceMap Dict="EffectIconReplaceItem.iEffectId">
+                <EffectIconReplaceItem iEffectId="3001134" sIcon="Atlas_ChooseMap_PlayingMethod02_add/baibian_headicon_02"/>
+            </EffectIconReplaceMap>
+			<AMonsterCache>
+				<SMonsterCache iId="2351" iCacheNum="9" /> <!-- 防御塔蓝-->
+                <SMonsterCache iId="2352" iCacheNum="9" /> <!-- 防御塔红-->
+                <!--玩法16魔方召唤物--> 
+				<SMonsterCache iId="2383" iCacheNum="2" /> <!-- 魔方召唤物预加载-->					
+				<SMonsterCache iId="2387" iCacheNum="1" /> <!-- 魔方中路召唤物预加载-->				
+			</AMonsterCache>
+            <WildBasicContainer>
+			   <!--玩法16魔方召唤物--> 						   
+			   <WildBasicConf iBasicId="147" iMonsterId="2383" fPosX="-54.75"  fPosY="0" fPosZ="0.1" fRotX="0" fRotY="0"  iSubType="6" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/> <!--蓝色方基地-->
+			   <WildBasicConf iBasicId="148" iMonsterId="2383" fPosX="54.75"  fPosY="0" fPosZ="-0.1" fRotX="0" fRotY="0"  iSubType="6" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/>  <!--红色方基地-->
+			   <WildBasicConf iBasicId="149" iMonsterId="2387" fPosX="0"  fPosY="0" fPosZ="0" fRotX="0" fRotY="0"  iSubType="6" iUIShow="100" iIconId="" iPartnerId="0" iReliveCount="" iSkill=""  iAutoDeathType=""  iAutoDeathTime="" iStandbyTime="" iPerformanceLv="1"/>  <!--中路召唤物-->
+			</WildBasicContainer>
+            <WildNormalBornContainer>
+				<!-- 玩法16魔方召唤物出生时间-->
+				<WildNormalBornConf iBasicId="147" iStartTime="0" iRefreshTime="7200000"/>	
+				<WildNormalBornConf iBasicId="148" iStartTime="0" iRefreshTime="7200000"/>	
+				<WildNormalBornConf iBasicId="149" iStartTime="0" iRefreshTime="7200000"/>	
+			</WildNormalBornContainer>	
+            <TowerReplaceMap>   
+				<!--正常55（匹配、史诗以上排位）替换每一座防御塔的monsterID-->
+				<TowerReplaceItem iTowerId="1007" iReplaceTowerId="2351" />	<!--蓝方1塔-->
+				<TowerReplaceItem iTowerId="1008" iReplaceTowerId="2352" />	<!--红方1塔-->
+				<TowerReplaceItem iTowerId="1013" iReplaceTowerId="2353" />	<!--蓝方2塔-->
+				<TowerReplaceItem iTowerId="1014" iReplaceTowerId="2354" />	<!--红方2塔-->
+				<TowerReplaceItem iTowerId="1015" iReplaceTowerId="2355" />	<!--蓝方高地塔-->
+				<TowerReplaceItem iTowerId="1016" iReplaceTowerId="2356" />	<!--红方高地塔-->
+				<!--神话战场的防御塔替换-->
+				<TowerReplaceItem iTowerId="1807" iReplaceTowerId="2357"/>	<!--蓝方金币路1塔-->
+				<TowerReplaceItem iTowerId="1808" iReplaceTowerId="2358"/>	<!--红方金币路1塔-->
+				<TowerReplaceItem iTowerId="1811" iReplaceTowerId="2359"/>	<!--蓝方中路1塔-->
+				<TowerReplaceItem iTowerId="1812" iReplaceTowerId="2360"/>	<!--红方中路1塔-->
+				<TowerReplaceItem iTowerId="1809" iReplaceTowerId="2361"/>	<!--蓝方经验路1塔-->
+				<TowerReplaceItem iTowerId="1810" iReplaceTowerId="2362"/>	<!--红方经验路1塔-->
+				<TowerReplaceItem iTowerId="1813" iReplaceTowerId="2365"/>	<!--蓝方2塔-->
+				<TowerReplaceItem iTowerId="1814" iReplaceTowerId="2366"/>	<!--红方2塔-->
+				<TowerReplaceItem iTowerId="1815" iReplaceTowerId="2367"/>	<!--蓝方高地塔-->
+				<TowerReplaceItem iTowerId="1816" iReplaceTowerId="2368"/>	<!--红方高地塔-->
+				<!--勇士/精英/大师/宗师 开启新手优化开关后的防御塔替换，防止出bug  固若金汤机制开启后原来的新手优化防御塔将失效-->
+				<TowerReplaceItem iTowerId="1098" iReplaceTowerId="2355"/>	<!--蓝方高地塔-->
+				<TowerReplaceItem iTowerId="1099" iReplaceTowerId="2356"/>	<!--红方高地塔-->
+				<TowerReplaceItem iTowerId="1823" iReplaceTowerId="2353"/>	<!--蓝方2塔-->
+				<TowerReplaceItem iTowerId="1824" iReplaceTowerId="2354" />	<!--红方2塔-->
+				<TowerReplaceItem iTowerId="2120" iReplaceTowerId="2351" />	<!--蓝方1塔 1阶段-->
+				<TowerReplaceItem iTowerId="2121" iReplaceTowerId="2352" />	<!--红方1塔 1阶段-->
+				<TowerReplaceItem iTowerId="2122" iReplaceTowerId="2351" />	<!--蓝方1塔 2阶段-->
+				<TowerReplaceItem iTowerId="2123" iReplaceTowerId="2112" />	<!--红方1塔 2阶段-->
+				<TowerReplaceItem iTowerId="2124" iReplaceTowerId="2111"/>	<!--蓝方1塔 3阶段-->
+				<TowerReplaceItem iTowerId="2125" iReplaceTowerId="2112"/>	<!--红方1塔 3阶段-->	
+			</TowerReplaceMap>
+			<AMonsterCacheDelete><!--卸载旧的防御塔资源-->
+				<SMonsterCache iId="1007" iCacheNum="1"/>
+				<SMonsterCache iId="1008" iCacheNum="1"/>
+				<SMonsterCache iId="1013" iCacheNum="1"/>
+				<SMonsterCache iId="1014" iCacheNum="1"/>
+				<SMonsterCache iId="1015" iCacheNum="1"/>
+				<SMonsterCache iId="1016" iCacheNum="1"/>
+                <SMonsterCache iId="1807" iCacheNum="1"/>
+                <SMonsterCache iId="1808" iCacheNum="1"/>
+                <SMonsterCache iId="1811" iCacheNum="1"/>
+                <SMonsterCache iId="1812" iCacheNum="1"/>
+                <SMonsterCache iId="1809" iCacheNum="1"/>
+                <SMonsterCache iId="1810" iCacheNum="1"/>
+                <SMonsterCache iId="1813" iCacheNum="1"/>
+                <SMonsterCache iId="1814" iCacheNum="1"/>
+                <SMonsterCache iId="1815" iCacheNum="1"/>
+                <SMonsterCache iId="1816" iCacheNum="1"/>
+                <SMonsterCache iId="1098" iCacheNum="1"/>
+                <SMonsterCache iId="1099" iCacheNum="1"/>
+                <SMonsterCache iId="1823" iCacheNum="1"/>
+                <SMonsterCache iId="1824" iCacheNum="1"/>
+                <SMonsterCache iId="2120" iCacheNum="1"/>
+                <SMonsterCache iId="2121" iCacheNum="1"/>
+                <SMonsterCache iId="2122" iCacheNum="1"/>
+                <SMonsterCache iId="2123" iCacheNum="1"/>
+                <SMonsterCache iId="2124" iCacheNum="1"/>
+                <SMonsterCache iId="2123" iCacheNum="1"/>               
+			</AMonsterCacheDelete>
+            </Next2025Strategy>
+	</ANext2025Config>
+<SkillDamageConf iSkillId="1730;220;820;2020;2030;4210;7427;7417;8532;12160;930" fSkillDmgRate="57888.9" iSyncSkillBytes="1"></SkillDamageConf>
+</root>

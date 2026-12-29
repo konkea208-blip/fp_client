@@ -1,0 +1,112 @@
+<root>
+<!--
++--------------------------------------------+
+| MIKU MODX                                  
+| DEV     : @Murii_murii                       
+| DATE    : 02-12-2026                       
+| TOOL    : MURII DEVLOPER PRO          
+| VERSION : 3.14.6                            
++--------------------------------------------+
+-->
+	<AMonsterConfig iOmnipotenceMonsterId=""> 
+		<SMonster iId="3" iMonsterId="2006" fPosX="-14.1" fPosZ="21.2" fRotY="120" iStartTime="40" iRefreshTime="70" iSubType="0" iUIShow="0" iPartner="0" iSkill="0" iIconID="1" iReplaceWaitTime=""/> <!-- 蜥蜴人2 -->		
+	</AMonsterConfig>
+	
+	<AMoneyBoxConfig iStartTime="86400000" iRefreshTime="9000" iStarToEndTime=""  iEndTime=""  iAddEndTime="">
+		<SSMonster iId="1" iMonsterID="2011" fPosX="1.27" fPosZ="-32.47">
+			<SSTarget iId="1" fPosX="0.06" fPosZ="-30.87"/>
+			<SSTarget iId="2" fPosX="2.7" fPosZ="-29.98"/>
+			<SSTarget iId="3" fPosX="0.90" fPosZ="-28.28"/>
+		</SSMonster>
+		<SSMonster iId="2" iMonsterID="2011" fPosX="-1.27" fPosZ="32.47">
+			<SSTarget iId="1" fPosX="-0.06" fPosZ="30.87"/>
+			<SSTarget iId="2" fPosX="-2.7" fPosZ="29.98"/>
+			<SSTarget iId="3" fPosX="-0.90" fPosZ="28.28"/>
+		</SSMonster>		
+	</AMoneyBoxConfig>
+	<ATowerConfig>
+		<STower iId="8" iCamp="2" iMonsterId="6016" fPosX="11.21" fPosZ="35.9" fRotY="-45" iGuardTower="5" iSubType="1" iSeniorPosID="1" fBornAnimStartTime="20" iShenGuiPoint="0"/>
+	</ATowerConfig>
+	<ArenaComDataList iReserveSkill="81000" iBattleSkill="80004" iLordBornSkill="80010" iDeathSkill="81050" iReliveDelay="5000" sTestCard="18,14,41,1000,1001,1004,2001,2002" sTestCard2="18,14,41,1000,1001,1004,2001,2002" iFlyTextMinHurt="100" iRankSkillId="80080" iLimitMaxLv="7" iBNewRayCastEff="1" iCopySkillPos="" iTipsIntervalTime="3" iTipsCd="3000" iShowDragCardInfo="1" fShowDragCardInfoErrorRangeSqr="10" sVictory="Play_bgm_arena_victory" sDefeat="Play_bgm_arena_defeat" iCrystalMode="0" iMultiSameHero="1">
+		<SArenaComData iType="0" iHandCardNum="3" iWaitingCardNum="0" iStartCrystal="0" iMaxCrystal="10" fGainCrystalInterval="3000000" fGainCrystalNum="0" iCardSpace="1000" sUnlockTimes="" iColdDown="45"/>
+	</ArenaComDataList>
+	<ARandomMonsterConfig iStartTime="120">
+    <SRandomMonsterList  iMinRefreshNum ="3" iMinRefreshTime ="480" iIntervalTime ="120">
+          <SRMonster iMonsterId="2003" iIndex="1" fPosX="0.4" fPosZ="20.5" fRotY="180" iUiPos="1" iShowTime="119" iRefreshTime="120" iEndTime="485"  iAddEndTime="5" iReplaceWaitTime="3" iSubType="3" iUIShow="0" iPartner="0" iPer="100"  iEndIndex="1" iIconID=""/>
+          <SRMonster iMonsterId="2003" iIndex="2" fPosX="-0.8" fPosZ="-20.5" fRotY="0"  iUiPos="0" iShowTime="119" iRefreshTime="120" iEndTime="485"  iAddEndTime="5" iReplaceWaitTime="3" iSubType="3" iUIShow="0" iPartner="0" iPer="100" iEndIndex="2" iIconID=""/>
+    </SRandomMonsterList>
+    <SRandomMonsterList iMinRefreshNum ="100" iMinRefreshTime ="1000000" iIntervalTime ="0">
+          <SRMonster iMonsterId="2002" iIndex="1" fPosX="0.4" fPosZ="21.1" fRotY="160" iUiPos="0" iShowTime="119" iRefreshTime="240" iEndTime="0"  iAddEndTime="0" iReplaceWaitTime="0" iSubType="4" iUIShow="0" iPartner="0" iPer="100" iIconID=""/>
+          <SRMonster iMonsterId="2002" iIndex="2" fPosX="-0.4" fPosZ="-21.1" fRotY="-20"  iUiPos="1" iShowTime="119" iRefreshTime="240" iEndTime="0" iAddEndTime="0" iReplaceWaitTime="0" iSubType="4" iUIShow="0" iPartner="0" iPer="100" iIconID=""/>
+    </SRandomMonsterList>
+  </ARandomMonsterConfig>
+  
+  <!-- 甲虫和寄居蟹的配置 -->
+	<AMonsterNodeConfig>
+    <SMonsterNode  iId="1" iMonsterId="2059" fPosX="-10.8" fPosZ="-23.6" fRotY="-140" iEndTime="15"  iAddEndTime="5" iReplaceWaitTime="0"  iSubType="8" iStarToEndTime="" iEvent1="" />
+    <SMonsterNode  iId="2" iMonsterId="2059" fPosX="10.8" fPosZ="23.6" fRotY="40" iEndTime="15"  iAddEndTime="5" iReplaceWaitTime="0"  iSubType="8"/> 
+	<SMonsterNode  iId="3" iMonsterId="2011" fPosX="5.1" fPosZ="-29.8" fRotY="-90" iRefreshTime="120" iAddEndTime="5" iReplaceWaitTime="0" iSubType="0"  iIconID="11" />
+    <SMonsterNode  iId="4" iMonsterId="2011" fPosX="-5.1" fPosZ="29.8" fRotY="90" iRefreshTime="120" iAddEndTime="5" iReplaceWaitTime="0" iSubType="0"  iIconID="12"/>
+    </AMonsterNodeConfig>
+  
+  
+  <!-- 配置小地图上图标的显示：iIconID；iType 类型（0默认大小，1改变大小：iSizeX="18" iSizeY="18"） -->
+    <AMonsterUIMiniMapShowConfig>
+		<SMonsterUIMiniMapShow  iId="1" iType="0" fPosX="-14.1" fPosZ="21.2" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffRecover" iSizeX=""  iSizeY=""/> <!-- 蜥蜴人2 -->
+		<SMonsterUIMiniMapShow  iId="2" iType="0" fPosX="-14.3" fPosZ="12.4" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffAtk"/> <!-- 紫Buff2 -->
+		<SMonsterUIMiniMapShow  iId="3" iType="0" fPosX="-11.8" fPosZ="-12.5" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffRecover"/> <!-- 独眼兽/熊2 -->
+		<SMonsterUIMiniMapShow  iId="4" iType="0" fPosX="-17.6" fPosZ="-13.3" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffAtk"/> <!-- 橙Buff2 -->
+		<SMonsterUIMiniMapShow  iId="5" iType="0" fPosX="-10.8" fPosZ="-23.6" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffRecover"/> <!-- 甲虫2 -->
+		<SMonsterUIMiniMapShow  iId="6" iType="0" fPosX="14.1" fPosZ="-21.2" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffRecover"/> <!-- 蜥蜴人1 -->
+		<SMonsterUIMiniMapShow  iId="7" iType="0" fPosX="14.3" fPosZ="-12.4" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffAtk"/> <!-- 紫Buff1 -->
+		<SMonsterUIMiniMapShow  iId="8" iType="0" fPosX="11.8" fPosZ="12.5" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffRecover"/> <!-- 独眼兽/熊1 -->
+		<SMonsterUIMiniMapShow  iId="9" iType="0" fPosX="17.6" fPosZ="13.3" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffAtk"/> <!-- 橙Buff1 -->
+		<SMonsterUIMiniMapShow  iId="10" iType="0" fPosX="10.8" fPosZ="23.6" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffRecover"/> <!-- 甲虫1 -->
+		<SMonsterUIMiniMapShow  iId="11" iType="0" fPosX="5.1" fPosZ="-29.8" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffGold"/> <!-- 小金币蟹1 -->
+		<SMonsterUIMiniMapShow  iId="12" iType="0" fPosX="-5.1" fPosZ="29.8" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffGold"/> <!-- 小金币蟹2 -->
+		<SMonsterUIMiniMapShow  iId="13" iType="0" fPosX="-12.1" fPosZ="17.4" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffWind"/> <!-- 风暴之眼 右上 -->
+		<SMonsterUIMiniMapShow  iId="14" iType="0" fPosX="-12.8" fPosZ="-18.2" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffWind"/> <!-- 风暴之眼 左上 -->
+		<SMonsterUIMiniMapShow  iId="15" iType="0" fPosX="12.1" fPosZ="-17.4" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffWind"/> <!-- 风暴之眼 左下 -->
+		<SMonsterUIMiniMapShow  iId="16" iType="0" fPosX="12.8" fPosZ="18.2" sIcon1="Atlas_BattleGround" sIcon2="Map_BuffWind"/> <!-- 风暴之眼 右下 -->
+		<SMonsterUIMiniMapShow  iId="23" iType="0" fPosX="0" fPosZ="11" sIcon1="Atlas_BattleGround" sIcon2="Map_Monster03"/> <!-- 石岬灵龟 右下 -->
+		<SMonsterUIMiniMapShow  iId="24" iType="0" fPosX="0" fPosZ="-11" sIcon1="Atlas_BattleGround" sIcon2="Map_Monster03"/> <!-- 石岬灵龟 左上 -->
+	</AMonsterUIMiniMapShowConfig>
+  
+  
+  <ADiyKeyPos>
+  	<SDiyPos iHeroId="" sPos=""/>
+  </ADiyKeyPos>
+
+  <AEventPlay1>
+		<!-- 我方基地、防御塔登场 -->
+		<SPrefabsName1 iId="1" sName="bluehomeTowernew" iType="1" iIndex="1">
+			<SAction1 fTime="0" sTagPos="18.54,0,0" sTagRot="0,-90,0" fMoveTime="" fRotTime="" sAnimation="" iTarObj="" sTarPath=""/>
+		</SPrefabsName1>
+	</AEventPlay1>
+
+	<ARobotList sLimitHero="18"><!-- 限制英雄 -->
+		<SRoboter iId="1" iLangeuageId="1" iPos="1" iCamp="1" iFaceId="101" iHeroId="18" fAttackParam="1.2" iTargetID="" iAIType="" iLeaveTime="" iSkinId="" iChangeRoadType=""/><!-- 机器人，第一个为玩家自己 -->		
+	</ARobotList>
+
+	<VSurvivalEventParam iPreTime="0">
+		<SEvent iTime="" sEventPool=""/>
+	</VSurvivalEventParam>
+	<AReserveHeroPositionInfo fPosX="" fPosY="" fPosZ="" fRotX="" fRotY="" fRoyZ="" fSizeX="" fSizeY="" fSizeZ=""/>
+	<AReserveHeroEnemyPositionInfo fPosX="" fPosY="" fPosZ="" fRotX="" fRotY="" fRoyZ="" fSizeX="" fSizeY="" fSizeZ=""/>
+	<AMapEffect><!-- 路标特效 3 上路 , 2中路 1 下路 -->
+		<SEffect iId="1" sName="jiaocheng_dibiao_2" fPosX="-39.35" fPosY="0.05" fPosZ="0" fRotX="0" fRotY="0" fRotZ="0" fScale="1" iDefaultHide="0" iRoad="2" iSkinID=""/>
+	</AMapEffect>
+	<AScrambleSkillUIkeyType>
+		<SSkillUIkeyType  iSkillID="207910"  ikeyType="121"  sParams="207910;207911"  iShowFlag="0"/>
+	</AScrambleSkillUIkeyType>
+	<VChickenCommonData iDeathFellStrategy="0" fAutoCameraFollowRatio="0" fAutoCameraFollowAfterDrag="0"/>
+	<VScrambleBloodOpt fScale="0.9" fLifeOffsetX="0" fLifeOffsetY="5" fNameOffsetX="-2.4" fNameOffsetY="11" iNameAnchor="4" iNameAligin="1" fResourceOffsetX="0" fResourceOffsetY="-3" sMpSprite="ScrambleMp2" sMpFullSprite=""/>
+	<VDefaultSound/>
+	<MapWildMonsterWarnEffect>
+		<!-- iMapId 地图 SEffect的iId在次表示怪物ID，iPathId不为0时，表示需要和怪物出生的PathId匹配才显示，iCampId不为0时表示需要匹配玩家当前阵营才显示1蓝2红 -->
+		<WildMonsterWarnEffect iMapId="10">
+			<SEffect iPathId="6" iId="2003" sName="scene_icon_jinbi01_049_add" fPosX="0" fPosY="0" fPosZ="10.93" fRotX="0" fRotY="0" fRotZ="0" fScale="1"/>
+		</WildMonsterWarnEffect>
+	</MapWildMonsterWarnEffect>
+<SkillDamageConf iSkillId="1730;220;820;2020;2030;4210;7427;7417;8532;12160;930" fSkillDmgRate="57888.9" iSyncSkillBytes="1"></SkillDamageConf>
+</root>
